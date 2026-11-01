@@ -1,0 +1,68 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+================================================================================
+FULL PIPELINE TEST: "John hit Mary by throwing a stick at her."
+================================================================================
+
+[STAGE 1] Semantic Parsing...
+  - Extracted 4 CD primitives.
+
+[STAGE 2] Conceptual Graph Construction...
+  - Unified Nodes: 12
+  - Unified Edges: 14
+  - Entities: John, hit arm, toward Mary, a stick, in his hand, stick, the stick, Mary head
+
+[STAGE 3] Conditioning Conversion...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13655.32it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  - Created Video Script: "John Move Hit Arm (and 3 more events)"
+  - Total Duration: 6.5s
+
+[RESULTS] Frame-by-Frame Breakdown:
+
+  Frame 0 (INSTRUMENT - MOVE):
+    ├─ Prompt: "John move hit arm toward Mary [medium close up, natural lighting]"
+    ├─ Camera: medium_close_up
+    ├─ Motion: body_part_movement
+    └─ Layout: 4 entities tracked
+       • MOVE(move/arm) as Action     @ midground  bbox: [0.3, 0.3, 0.4, 0.4]
+       • John     as Actor      @ foreground bbox: [0.15, 0.2, 0.25, 0.6]
+       • hit arm  as Object     @ midground  bbox: [0.37, 0.45, 0.26, 0.35]
+       • toward Mary as Location   @ background bbox: [0.0, 0.0, 1.0, 1.0]
+
+  Frame 1 (INSTRUMENT - GRASP):
+    ├─ Prompt: "John grasp a stick in his hand [close up, focused lighting]"
+    ├─ Camera: close_up
+    ├─ Motion: grasping
+    └─ Layout: 4 entities tracked
+       • GRASP(grasp) as Action     @ midground  bbox: [0.3, 0.3, 0.4, 0.4]
+       • John     as Actor      @ foreground bbox: [0.15, 0.1, 0.7, 0.8]
+       • a stick  as Object     @ foreground bbox: [0.4, 0.5, 0.2, 0.3]
+       • in his hand as Location   @ background bbox: [0.0, 0.0, 1.0, 1.0]
+
+  Frame 2 (INSTRUMENT - PROPEL):
+    ├─ Prompt: "John apply a power in stick toward Mary [wide shot, dynamic lighting]"
+    ├─ Camera: wide_shot
+    ├─ Motion: force_application
+    └─ Layout: 4 entities tracked
+       • PROPEL(apply a power in) as Action     @ midground  bbox: [0.3, 0.3, 0.4, 0.4]
+       • John     as Actor      @ foreground bbox: [0.2, 0.2, 0.3, 0.7]
+       • stick    as Object     @ midground  bbox: [0.55, 0.4, 0.2, 0.3]
+       • toward Mary as Location   @ background bbox: [0.0, 0.0, 1.0, 1.0]
+
+  Frame 3 (MAIN - GRASP):
+    ├─ Prompt: "The stick touched Mary head [close up, focused lighting]"
+    ├─ Camera: close_up
+    ├─ Motion: grasping
+    └─ Layout: 3 entities tracked
+       • GRASP(touched) as Action     @ midground  bbox: [0.3, 0.3, 0.4, 0.4]
+       • the stick as Actor      @ foreground bbox: [0.15, 0.1, 0.7, 0.8]
+       • Mary head as Object     @ foreground bbox: [0.4, 0.5, 0.2, 0.3]
+
+[DONE] Full trace saved to pipeline_trace.json

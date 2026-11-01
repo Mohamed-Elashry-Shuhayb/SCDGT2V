@@ -1,0 +1,1089 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+██████████████████████████████████████████████████████████████████████
+  SCDG-T2V: Semantically Grounded Text-to-Video Pipeline
+  Stage 1→3 Implementation + Test Suite
+██████████████████████████████████████████████████████████████████████
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11345.19it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+═════════════════ SCDG-T2V FULL PIPELINE TEST SUITE ═════════════════
+  Testing 15 cases across all 11 CD primitives
+
+
+══════════════════ ✓ PASS  ATRANS — Simple transfer ══════════════════
+
+  Input   : John gives Mary a book in the kitchen.
+  Events  : 3
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : GRASP
+  │  Actor     : John
+  │  Object    : book in the kitchen
+  │  Recipient : Mary
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 85%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : ATRANS
+  │  Actor     : John
+  │  Object    : book in the kitchen
+  │  Recipient : Mary
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 85%
+
+  ┌─ Event 3 ────────────────────────────────────────
+  │  Primitive : PTRANS
+  │  Actor     : John
+  │  Object    : book in the kitchen
+  │  Recipient : Mary
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 85%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : The warm golden lighting of the kitchen casts a cozy glow on the rusti
+  │  Simplified  : John gives book in the kitchen to Mary.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : grasping
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : The warm, golden lighting of the afternoon sun casts a cozy glow on th
+  │  Simplified  : John gives book in the kitchen to Mary.
+  │  Camera      : dolly_in
+  │  Lighting    : warm_golden
+  │  Motion      : object_exchange
+  │  Duration    : 3.0s
+
+  ┌─ Video Frame 3 ───────────────────────────────────
+  │  Structured  : A warm, golden light pours into the kitchen as John stands beside the 
+  │  Simplified  : John gives book in the kitchen to Mary.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : locomotion
+  │  Duration    : 5.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.897
+  │  Event 2 SRPS: 0.897
+  │  Event 3 SRPS: 0.897
+  │  Avg SRPS    : 0.897
+
+  Timing  : parse=5.6ms  cg=0.5ms  cond=309.4ms  total=21881.4ms
+
+════════════════════ ✓ PASS  ATRANS — With motive ════════════════════
+
+  Input   : John sends the letter to Sarah because she needs it for the exam.
+  Events  : 3
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : ATRANS
+  │  Actor     : John
+  │  Object    : letter
+  │  Recipient : to Sarah
+  │  Motive    : she it for the exam
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 100%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : PTRANS
+  │  Actor     : John
+  │  Object    : letter
+  │  Recipient : to Sarah
+  │  Motive    : she it for the exam
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 100%
+
+  ┌─ Event 3 ────────────────────────────────────────
+  │  Primitive : UNKNOWN
+  │  Actor     : she
+  │  Object    : it
+  │  Recipient : exam
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 85%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : John sits at his cluttered desk, surrounded by stacks of dusty books a
+  │  Simplified  : John sends letter to to Sarah because she it for the exam.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : object_exchange
+  │  Duration    : 3.0s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : A dimly lit, cluttered study room. Shelves lined with stacks of dusty 
+  │  Simplified  : John sends letter to to Sarah because she it for the exam.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : locomotion
+  │  Duration    : 5.0s
+
+  ┌─ Video Frame 3 ───────────────────────────────────
+  │  Structured  : She stands before a cluttered, dimly lit study, stacks of dusty textbo
+  │  Simplified  : She needs it to exam.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : undefined
+  │  Duration    : 3.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.900
+  │  Event 2 SRPS: 0.900
+  │  Event 3 SRPS: 0.433
+  │  Avg SRPS    : 0.744
+
+  Timing  : parse=3.9ms  cg=0.2ms  cond=20.2ms  total=16665.0ms
+
+═════════════════════ ✓ PASS  PTRANS — Movement ═════════════════════
+
+  Input   : Mary runs quickly to the park.
+  Events  : 2
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : MOVE
+  │  Actor     : Mary
+  │  Object    : —
+  │  Recipient : park
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : quickly
+  │  Confidence: 70%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : PTRANS
+  │  Actor     : Mary
+  │  Object    : —
+  │  Recipient : park
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : quickly
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : A sun-drenched afternoon, with the warm glow of a setting sun casting 
+  │  Simplified  : Mary runs to park quickly.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : body_part_movement
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : A narrow, winding path unfolds before Mary, lined with tall oak trees 
+  │  Simplified  : Mary runs to park quickly.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : locomotion
+  │  Duration    : 5.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.950
+  │  Event 2 SRPS: 0.950
+  │  Avg SRPS    : 0.950
+
+  Timing  : parse=3.3ms  cg=0.1ms  cond=11.9ms  total=9300.8ms
+
+═══════════════════ ✓ PASS  MTRANS — Communication ═══════════════════
+
+  Input   : David tells Alice about the meeting urgently.
+  Events  : 2
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : SPEAK
+  │  Actor     : David
+  │  Object    : Alice
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : urgently
+  │  Confidence: 70%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : MTRANS
+  │  Actor     : David
+  │  Object    : Alice
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : urgently
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : David's face tapers into a tight, urgent line as he leans forward, his
+  │  Simplified  : David tells Alice urgently.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : vocal
+  │  Duration    : 4.0s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : David's frantic voice echoes through the dimly lit alleyway, the flick
+  │  Simplified  : David tells Alice urgently.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blues
+  │  Motion      : conversational
+  │  Duration    : 4.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.573
+  │  Event 2 SRPS: 0.573
+  │  Avg SRPS    : 0.573
+
+  Timing  : parse=3.5ms  cg=0.1ms  cond=11.6ms  total=10732.2ms
+
+═════════════════════ ✓ PASS  MBUILD — Cognitive ═════════════════════
+
+  Input   : The student thinks carefully about the problem.
+  Events  : 1
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : MBUILD
+  │  Actor     : student
+  │  Object    : problem
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : carefully
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : The student sits at a cluttered wooden desk, surrounded by stacks of d
+  │  Simplified  : Student thinks problem carefully.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : static_with_expression
+  │  Duration    : 2.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.950
+  │  Avg SRPS    : 0.950
+
+  Timing  : parse=3.5ms  cg=0.1ms  cond=6.8ms  total=5511.5ms
+
+═══════════════════════ ✓ PASS  PROPEL — Force ═══════════════════════
+
+  Input   : John kicks the ball toward the goal.
+  Events  : 3
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : MOVE
+  │  Actor     : John
+  │  Object    : ball
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : PROPEL
+  │  Actor     : John
+  │  Object    : ball
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 3 ────────────────────────────────────────
+  │  Primitive : PTRANS
+  │  Actor     : John
+  │  Object    : ball
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : A worn, weathered basketball court, with faded lines and a hint of gri
+  │  Simplified  : John kicks ball.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : body_part_movement
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : The dimly lit, industrial gymnasium's worn concrete floor gleams with 
+  │  Simplified  : John kicks ball.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : force_application
+  │  Duration    : 2.0s
+
+  ┌─ Video Frame 3 ───────────────────────────────────
+  │  Structured  : The dimly lit, abandoned warehouse creaks with every movement, its pee
+  │  Simplified  : John kicks ball.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : locomotion
+  │  Duration    : 5.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 1.000
+  │  Event 2 SRPS: 1.000
+  │  Event 3 SRPS: 1.000
+  │  Avg SRPS    : 1.000
+
+  Timing  : parse=3.6ms  cg=0.2ms  cond=11.5ms  total=16641.7ms
+
+══════════════════════ ✓ PASS  MOVE — Body part ══════════════════════
+
+  Input   : Mary waves her hand at David.
+  Events  : 3
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : MOVE
+  │  Actor     : Mary
+  │  Object    : her hand
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : at David
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : ATTEND
+  │  Actor     : Mary
+  │  Object    : her hand
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : at David
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 3 ────────────────────────────────────────
+  │  Primitive : MTRANS
+  │  Actor     : Mary
+  │  Object    : her hand
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : at David
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : Mary stands on the edge of a serene lake at dusk, the water's surface 
+  │  Simplified  : Mary waves her hand at David.
+  │  Camera      : tracking_shot
+  │  Lighting    : soft_misty
+  │  Motion      : body_part_movement
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : A warm, golden light spills onto the serene lake shore as Mary stands 
+  │  Simplified  : Mary waves her hand at David.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : directed_attention
+  │  Duration    : 2.5s
+
+  ┌─ Video Frame 3 ───────────────────────────────────
+  │  Structured  : Mary stands at the edge of a serene lake, surrounded by tall trees and
+  │  Simplified  : Mary waves her hand at David.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : conversational
+  │  Duration    : 4.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.950
+  │  Event 2 SRPS: 0.950
+  │  Event 3 SRPS: 0.950
+  │  Avg SRPS    : 0.950
+
+  Timing  : parse=3.4ms  cg=0.2ms  cond=57.8ms  total=17563.8ms
+
+══════════════════════ ✓ PASS  INGEST — Eating ══════════════════════
+
+  Input   : Alice eats the food slowly at the table.
+  Events  : 3
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : GRASP
+  │  Actor     : Alice
+  │  Object    : food
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : at table
+  │  Manner    : slowly
+  │  Confidence: 70%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : MOVE
+  │  Actor     : Alice
+  │  Object    : food
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : at table
+  │  Manner    : slowly
+  │  Confidence: 70%
+
+  ┌─ Event 3 ────────────────────────────────────────
+  │  Primitive : INGEST
+  │  Actor     : Alice
+  │  Object    : food
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : at table
+  │  Manner    : slowly
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : A warm, golden light pours over the rustic wooden table, casting a coz
+  │  Simplified  : Alice eats food slowly at table.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : grasping
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : A warm, golden light spills across the worn wooden table, where a simp
+  │  Simplified  : Alice eats food slowly at table.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : body_part_movement
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 3 ───────────────────────────────────
+  │  Structured  : A warm, golden light pours in through the window, casting a cozy glow 
+  │  Simplified  : Alice eats food slowly at table.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : consumption
+  │  Duration    : 3.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.700
+  │  Event 2 SRPS: 0.700
+  │  Event 3 SRPS: 0.700
+  │  Avg SRPS    : 0.700
+
+  Timing  : parse=3.4ms  cg=0.2ms  cond=21.3ms  total=20512.8ms
+
+════════════════════ ✓ PASS  GRASP — Manipulation ════════════════════
+
+  Input   : John grabs the key from the bag.
+  Events  : 2
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : MOVE
+  │  Actor     : John
+  │  Object    : key from the bag
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : GRASP
+  │  Actor     : John
+  │  Object    : key from the bag
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : John's slender fingers wrap around the worn leather strap of his bag, 
+  │  Simplified  : John grabs key from the bag.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : body_part_movement
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : A dimly lit, cluttered study with old bookshelves and a large, worn ar
+  │  Simplified  : John grabs key from the bag.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : grasping
+  │  Duration    : 1.5s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.885
+  │  Event 2 SRPS: 0.885
+  │  Avg SRPS    : 0.885
+
+  Timing  : parse=3.3ms  cg=0.1ms  cond=8.6ms  total=10589.9ms
+
+════════════════════ ✓ PASS  ATTEND — Perception ════════════════════
+
+  Input   : Mary watches the game carefully.
+  Events  : 2
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : ATTEND
+  │  Actor     : Mary
+  │  Object    : game
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : carefully
+  │  Confidence: 70%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : MTRANS
+  │  Actor     : Mary
+  │  Object    : game
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : carefully
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : Mary sits on a worn, wooden couch, surrounded by dusty, vintage video 
+  │  Simplified  : Mary watches game carefully.
+  │  Camera      : static_shot
+  │  Lighting    : warm_golden
+  │  Motion      : directed_attention
+  │  Duration    : 2.5s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : Mary sits comfortably on a worn, velvet couch, surrounded by fading ph
+  │  Simplified  : Mary watches game carefully.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : conversational
+  │  Duration    : 4.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.950
+  │  Event 2 SRPS: 0.950
+  │  Avg SRPS    : 0.950
+
+  Timing  : parse=3.3ms  cg=0.2ms  cond=37.9ms  total=10452.2ms
+
+═════════════════════ ✓ PASS  SPEAK — Utterance ═════════════════════
+
+  Input   : David whispers to Mary in the library.
+  Events  : 2
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : SPEAK
+  │  Actor     : David
+  │  Object    : —
+  │  Recipient : Mary
+  │  Motive    : —
+  │  Location  : in library
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : MTRANS
+  │  Actor     : David
+  │  Object    : —
+  │  Recipient : Mary
+  │  Motive    : —
+  │  Location  : in library
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : David's lips brush against Mary's ear in the dimly lit library, the so
+  │  Simplified  : David whispers to Mary in library.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : vocal
+  │  Duration    : 4.0s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : David sits hunched over a dusty old book, his face illuminated only by
+  │  Simplified  : David whispers to Mary in library.
+  │  Camera      : tracking_shot
+  │  Lighting    : soft_pink
+  │  Motion      : conversational
+  │  Duration    : 4.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.800
+  │  Event 2 SRPS: 0.800
+  │  Avg SRPS    : 0.800
+
+  Timing  : parse=3.0ms  cg=0.1ms  cond=11.0ms  total=10644.1ms
+
+════════════════ ✓ PASS  Multi-event — Temporal chain ════════════════
+
+  Input   : John gives Mary a book. Then she reads it quietly in the library. Later David te
+  Events  : 6
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : GRASP
+  │  Actor     : John
+  │  Object    : book
+  │  Recipient : Mary
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 85%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : ATRANS
+  │  Actor     : John
+  │  Object    : book
+  │  Recipient : Mary
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 85%
+
+  ┌─ Event 3 ────────────────────────────────────────
+  │  Primitive : PTRANS
+  │  Actor     : John
+  │  Object    : book
+  │  Recipient : Mary
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 85%
+
+  ┌─ Event 4 ────────────────────────────────────────
+  │  Primitive : ATTEND
+  │  Actor     : she
+  │  Object    : it
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : in library
+  │  Manner    : quietly
+  │  Confidence: 70%
+
+  ┌─ Event 5 ────────────────────────────────────────
+  │  Primitive : SPEAK
+  │  Actor     : David
+  │  Object    : John
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 6 ────────────────────────────────────────
+  │  Primitive : MTRANS
+  │  Actor     : David
+  │  Object    : John
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : Mary sits in a worn, wooden armchair, surrounded by stacks of dusty to
+  │  Simplified  : John gives book to Mary.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : grasping
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : In a cozy, dimly lit library, rows of old bookshelves tower above John
+  │  Simplified  : John gives book to Mary.
+  │  Camera      : tracking_shot
+  │  Lighting    : soft_pink
+  │  Motion      : object_exchange
+  │  Duration    : 3.0s
+
+  ┌─ Video Frame 3 ───────────────────────────────────
+  │  Structured  : A quiet, dimly lit study, with rows of old bookshelves lining the wall
+  │  Simplified  : John gives book to Mary.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : locomotion
+  │  Duration    : 5.0s
+
+  ┌─ Video Frame 4 ───────────────────────────────────
+  │  Structured  : She sits at a wooden desk in the dimly lit library, surrounded by towe
+  │  Simplified  : She reads it quietly in library.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : directed_attention
+  │  Duration    : 2.5s
+
+  ┌─ Video Frame 5 ───────────────────────────────────
+  │  Structured  : A dimly lit, rustic cabin stands at the edge of a serene lake. The woo
+  │  Simplified  : David tells John.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : vocal
+  │  Duration    : 4.0s
+
+  ┌─ Video Frame 6 ───────────────────────────────────
+  │  Structured  : The warm glow of the afternoon sun casts a golden light on the worn wo
+  │  Simplified  : David tells John.
+  │  Camera      : dolly_in
+  │  Lighting    : soft_golden
+  │  Motion      : conversational
+  │  Duration    : 4.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 1.000
+  │  Event 2 SRPS: 1.000
+  │  Event 3 SRPS: 1.000
+  │  Event 4 SRPS: 0.291
+  │  Event 5 SRPS: 0.455
+  │  Event 6 SRPS: 0.455
+  │  Avg SRPS    : 0.700
+
+  Timing  : parse=7.1ms  cg=0.3ms  cond=71.2ms  total=33890.9ms
+
+═════════════════ ✓ PASS  Multi-event — Causal chain ═════════════════
+
+  Input   : Alice runs to the store because she needs food. Then she buys water and gives it
+  Events  : 7
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : MOVE
+  │  Actor     : Alice
+  │  Object    : —
+  │  Recipient : store
+  │  Motive    : she food
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 85%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : PTRANS
+  │  Actor     : Alice
+  │  Object    : —
+  │  Recipient : store
+  │  Motive    : she food
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 85%
+
+  ┌─ Event 3 ────────────────────────────────────────
+  │  Primitive : UNKNOWN
+  │  Actor     : she
+  │  Object    : food
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 4 ────────────────────────────────────────
+  │  Primitive : ATRANS
+  │  Actor     : she
+  │  Object    : water
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 5 ────────────────────────────────────────
+  │  Primitive : GRASP
+  │  Actor     : —
+  │  Object    : it
+  │  Recipient : to Bob
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 6 ────────────────────────────────────────
+  │  Primitive : ATRANS
+  │  Actor     : —
+  │  Object    : it
+  │  Recipient : to Bob
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Event 7 ────────────────────────────────────────
+  │  Primitive : PTRANS
+  │  Actor     : —
+  │  Object    : it
+  │  Recipient : to Bob
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 70%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : Alice sprints down a narrow alleyway, the scent of fresh bread wafting
+  │  Simplified  : Alice runs to store because she food.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : body_part_movement
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : A dusty, old-fashioned street in a quaint French village, lined with c
+  │  Simplified  : Alice runs to store because she food.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : locomotion
+  │  Duration    : 5.0s
+
+  ┌─ Video Frame 3 ───────────────────────────────────
+  │  Structured  : She stands at the edge of a dimly lit, rustic kitchen, surrounded by t
+  │  Simplified  : She needs food.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : undefined
+  │  Duration    : 3.0s
+
+  ┌─ Video Frame 4 ───────────────────────────────────
+  │  Structured  : A dimly lit, rural market stalls filled with the scent of freshly bake
+  │  Simplified  : She buys water.
+  │  Camera      : tracking_shot
+  │  Lighting    : soft_golden
+  │  Motion      : object_exchange
+  │  Duration    : 3.0s
+
+  ┌─ Video Frame 5 ───────────────────────────────────
+  │  Structured  : The dimly lit, rainy night falls upon the worn, wooden dock. The creak
+  │  Simplified  : Gives it to to Bob.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : grasping
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 6 ───────────────────────────────────
+  │  Structured  : A dusty, dimly lit antique shop. The walls are lined with old, worn-ou
+  │  Simplified  : Gives it to to Bob.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : object_exchange
+  │  Duration    : 3.0s
+
+  ┌─ Video Frame 7 ───────────────────────────────────
+  │  Structured  : The dimly lit, cold warehouse is filled with the faint smell of stale 
+  │  Simplified  : Gives it to to Bob.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : locomotion
+  │  Duration    : 5.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.900
+  │  Event 2 SRPS: 0.900
+  │  Event 3 SRPS: 0.358
+  │  Event 4 SRPS: 0.358
+  │  Event 5 SRPS: 0.244
+  │  Event 6 SRPS: 0.244
+  │  Event 7 SRPS: 0.244
+  │  Avg SRPS    : 0.464
+
+  Timing  : parse=5.7ms  cg=0.3ms  cond=70.1ms  total=41557.5ms
+
+════════════════════ ✓ PASS  Complex — All roles ════════════════════
+
+  Input   : John urgently sends Mary the important document in the office because she needs 
+  Events  : 3
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : ATRANS
+  │  Actor     : John
+  │  Object    : important document in the office
+  │  Recipient : Mary
+  │  Motive    : she it for the meeting
+  │  Location  : —
+  │  Manner    : urgently
+  │  Confidence: 100%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : PTRANS
+  │  Actor     : John
+  │  Object    : important document in the office
+  │  Recipient : Mary
+  │  Motive    : she it for the meeting
+  │  Location  : —
+  │  Manner    : urgently
+  │  Confidence: 100%
+
+  ┌─ Event 3 ────────────────────────────────────────
+  │  Primitive : UNKNOWN
+  │  Actor     : she
+  │  Object    : it
+  │  Recipient : meeting
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 85%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : A cluttered office, with papers scattered on the desk and chair pushed
+  │  Simplified  : John sends important document in the office to Mary urgently because s
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : object_exchange
+  │  Duration    : 3.0s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : A cramped, windowless office with worn beige walls and a cluttered des
+  │  Simplified  : John sends important document in the office to Mary urgently because s
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : locomotion
+  │  Duration    : 5.0s
+
+  ┌─ Video Frame 3 ───────────────────────────────────
+  │  Structured  : A dimly lit, cramped conference room with worn, beige walls and a larg
+  │  Simplified  : She needs it to meeting.
+  │  Camera      : low_dolly
+  │  Lighting    : cool_blue
+  │  Motion      : undefined
+  │  Duration    : 3.0s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.819
+  │  Event 2 SRPS: 0.819
+  │  Event 3 SRPS: 0.401
+  │  Avg SRPS    : 0.680
+
+  Timing  : parse=4.2ms  cg=0.2ms  cond=23.2ms  total=15101.5ms
+
+═══════════════ ✓ PASS  Instrumental — Hit by throwing ═══════════════
+
+  Input   : John hit Mary by throwing a stick at her.
+  Events  : 4
+
+  ┌─ Event 1 ────────────────────────────────────────
+  │  Primitive : MOVE
+  │  Actor     : John
+  │  Object    : hit arm
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : toward Mary
+  │  Manner    : —
+  │  Confidence: 100%
+
+  ┌─ Event 2 ────────────────────────────────────────
+  │  Primitive : GRASP
+  │  Actor     : John
+  │  Object    : a stick
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : in his hand
+  │  Manner    : —
+  │  Confidence: 100%
+
+  ┌─ Event 3 ────────────────────────────────────────
+  │  Primitive : PROPEL
+  │  Actor     : John
+  │  Object    : stick
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : toward Mary
+  │  Manner    : —
+  │  Confidence: 100%
+
+  ┌─ Event 4 ────────────────────────────────────────
+  │  Primitive : GRASP
+  │  Actor     : the stick
+  │  Object    : Mary head
+  │  Recipient : —
+  │  Motive    : —
+  │  Location  : —
+  │  Manner    : —
+  │  Confidence: 100%
+
+  ┌─ Video Frame 1 ───────────────────────────────────
+  │  Structured  : The dimly lit corridor stretches out before John, lined with old woode
+  │  Simplified  : John move hit arm toward Mary.
+  │  Camera      : tracking_shot
+  │  Lighting    : cool_blue
+  │  Motion      : body_part_movement
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 2 ───────────────────────────────────
+  │  Structured  : John's calloused fingers wrap around the worn wooden handle of the sti
+  │  Simplified  : John grasp a stick in his hand.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : grasping
+  │  Duration    : 1.5s
+
+  ┌─ Video Frame 3 ───────────────────────────────────
+  │  Structured  : John's hand wraps around the worn wooden stick, his fingers closing ar
+  │  Simplified  : John apply a power in stick toward Mary.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : force_application
+  │  Duration    : 2.0s
+
+  ┌─ Video Frame 4 ───────────────────────────────────
+  │  Structured  : A misty dawn breaks over a serene lake, with soft ripples on the water
+  │  Simplified  : The stick touched Mary head.
+  │  Camera      : tracking_shot
+  │  Lighting    : warm_golden
+  │  Motion      : grasping
+  │  Duration    : 1.5s
+
+  ┌─ SRPS Evaluation ───────────────────────────────────
+  │  Event 1 SRPS: 0.799
+  │  Event 2 SRPS: 0.901
+  │  Event 3 SRPS: 0.950
+  │  Event 4 SRPS: 0.556
+  │  Avg SRPS    : 0.802
+
+  Timing  : parse=3.6ms  cg=0.2ms  cond=60.9ms  total=24972.3ms
+
+════════════════════════════ TEST SUMMARY ════════════════════════════
+
+  Total : 15
+  Pass  : 15
+  Fail  : 0
+
+  CD Primitives detected: 11/11
+  Primitives: ATRANS, ATTEND, GRASP, INGEST, MBUILD, MOVE, MTRANS, PROPEL, PTRANS, SPEAK, UNKNOWN
+
+  Avg SRPS across all tests: 0.803
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 7893.39it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+═════════════════════ GENERATING VISUALIZATIONS ═════════════════════
+
+  Generating: Multi-event — Temporal chain
+    [full_pipeline] → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/Multi-event__Temporal_chain_full.png (508.5 KB)
+    [unified_graph] → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/Multi-event__Temporal_chain_unified.png (256.6 KB)
+
+  Generating: Complex — All roles
+    [full_pipeline] → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/Complex__All_roles_full.png (347.2 KB)
+    [unified_graph] → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/Complex__All_roles_unified.png (179.6 KB)
+
+  Generating: ATRANS — With motive
+    [full_pipeline] → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/ATRANS__With_motive_full.png (316.9 KB)
+    [unified_graph] → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/ATRANS__With_motive_unified.png (153.2 KB)
+
+  Generating: Instrumental — Hit by throwing
+    [full_pipeline] → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/Instrumental__Hit_by_throwing_full.png (350.4 KB)
+    [unified_graph] → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/Instrumental__Hit_by_throwing_unified.png (182.5 KB)
+
+  Generating SRPS visualization...
+    [srps] → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/srps_scores.png (61.1 KB)
+
+  JSON report → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/test_report.json
+
+██████████████████████████████████████████████████████████████████████
+  Pipeline complete. Check output/ for visualizations.
+██████████████████████████████████████████████████████████████████████
+

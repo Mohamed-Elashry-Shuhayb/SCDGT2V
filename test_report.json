@@ -1,0 +1,3322 @@
+[
+  {
+    "label": "ATRANS \u2014 Simple transfer",
+    "passed": true,
+    "result": {
+      "label": "ATRANS \u2014 Simple transfer",
+      "input": "John gives Mary a book in the kitchen.",
+      "parse_time_ms": 3.8022994995117188,
+      "num_events": 1,
+      "entities": {
+        "John": "Person",
+        "Mary": "Person",
+        "book": "Object"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "ATRANS",
+          "actor": "John",
+          "object": "book",
+          "recipient": "Mary",
+          "motive": "",
+          "manner": "",
+          "location": "",
+          "temporal": "in the kitchen",
+          "confidence": 0.85
+        }
+      ],
+      "cg_time_ms": 0.7407665252685547,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 4,
+        "total_edges": 3,
+        "entity_count": 3,
+        "primitives_used": [
+          "ATRANS"
+        ],
+        "avg_confidence": 0.85
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "John": "Person",
+          "Mary": "Person",
+          "book": "Object"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "ATRANS",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "ATRANS(gives)",
+                "type": "Action",
+                "category": "Transfer of abstract relationship (possession, ownership)",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_61409a",
+                "label": "John",
+                "type": "Person",
+                "category": "HumanMale",
+                "kg_id": "Q7560"
+              },
+              {
+                "id": "Object_821f03",
+                "label": "book",
+                "type": "Object",
+                "category": "Artifact",
+                "kg_id": "Q571"
+              },
+              {
+                "id": "Recipient_e39e74",
+                "label": "Mary",
+                "type": "Person",
+                "category": "HumanFemale",
+                "kg_id": "Q7440"
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_61409a",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_821f03",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Recipient_e39e74",
+                "relation": "Recipient",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "interaction",
+              "camera": "medium_shot",
+              "lighting": "natural",
+              "motion_type": "object_exchange",
+              "typical_duration_s": 3.0
+            },
+            "confidence": 0.85
+          }
+        ],
+        "unified_nodes": 4,
+        "unified_edges": 3
+      },
+      "conditioning_time_ms": 0.24652481079101562,
+      "video_script": {
+        "title": "John Gives Book",
+        "total_duration": 3.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "ATRANS",
+            "structured_prompt": "John transfers book to Mary. [medium shot, natural lighting]",
+            "simplified_prompt": "John gives mary book.",
+            "duration_s": 3.0,
+            "confidence": 0.85,
+            "layout": [
+              {
+                "entity": "ATRANS(gives)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "John",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "book",
+                "role": "Object",
+                "type": "Object",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "Mary",
+                "role": "Recipient",
+                "type": "Person",
+                "bbox": [
+                  0.6,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:John",
+              "object:book",
+              "recipient:Mary"
+            ],
+            "embedding_dims": {
+              "actor:John": 81,
+              "object:book": 81,
+              "recipient:Mary": 81
+            },
+            "camera": "medium_shot",
+            "lighting": "natural",
+            "motion": "object_exchange"
+          }
+        ]
+      },
+      "total_pipeline_ms": 4.839658737182617,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 1.0,
+          "recipient": 0.0,
+          "motive": 0.0,
+          "location": 1.0,
+          "manner": 1.0,
+          "SRPS": 0.7
+        }
+      ],
+      "avg_srps": 0.7
+    }
+  },
+  {
+    "label": "ATRANS \u2014 With motive",
+    "passed": true,
+    "result": {
+      "label": "ATRANS \u2014 With motive",
+      "input": "John sends the letter to Sarah because she needs it for the exam.",
+      "parse_time_ms": 0.25081634521484375,
+      "num_events": 1,
+      "entities": {
+        "John": "Person",
+        "letter to Sarah": "Object"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "ATRANS",
+          "actor": "John",
+          "object": "letter to Sarah",
+          "recipient": "",
+          "motive": "she needs it for the exam",
+          "manner": "",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.85
+        }
+      ],
+      "cg_time_ms": 0.14734268188476562,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 4,
+        "total_edges": 3,
+        "entity_count": 2,
+        "primitives_used": [
+          "ATRANS"
+        ],
+        "avg_confidence": 0.85
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "John": "Person",
+          "letter to Sarah": "Object"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "ATRANS",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "ATRANS(sends)",
+                "type": "Action",
+                "category": "Transfer of abstract relationship (possession, ownership)",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_61409a",
+                "label": "John",
+                "type": "Person",
+                "category": "HumanMale",
+                "kg_id": "Q7560"
+              },
+              {
+                "id": "Object_866dd5",
+                "label": "letter to Sarah",
+                "type": "Person",
+                "category": "HumanFemale",
+                "kg_id": "Q7440"
+              },
+              {
+                "id": "Motive_7247a3",
+                "label": "she needs it for the exam",
+                "type": "Concept",
+                "category": "Motive",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_61409a",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_866dd5",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Motive_7247a3",
+                "target": "Action_0",
+                "relation": "Cause",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "interaction",
+              "camera": "medium_shot",
+              "lighting": "natural",
+              "motion_type": "object_exchange",
+              "typical_duration_s": 3.0
+            },
+            "confidence": 0.85
+          }
+        ],
+        "unified_nodes": 4,
+        "unified_edges": 3
+      },
+      "conditioning_time_ms": 0.1671314239501953,
+      "video_script": {
+        "title": "John Sends Letter To Sarah",
+        "total_duration": 3.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "ATRANS",
+            "structured_prompt": "John transfers letter to Sarah to someone because she needs it for the exam. [medium shot, natural lighting]",
+            "simplified_prompt": "John sends letter to sarah because she needs it for the exam.",
+            "duration_s": 3.0,
+            "confidence": 0.85,
+            "layout": [
+              {
+                "entity": "ATRANS(sends)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "John",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "letter to Sarah",
+                "role": "Object",
+                "type": "Person",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "she needs it for the exam",
+                "role": "Motive",
+                "type": "Concept",
+                "bbox": [
+                  0.8,
+                  0.05,
+                  0.18,
+                  0.15
+                ],
+                "depth": "overlay"
+              }
+            ],
+            "embedding_keys": [
+              "actor:John",
+              "object:letter to Sarah",
+              "motive:she needs it for the exam"
+            ],
+            "embedding_dims": {
+              "actor:John": 81,
+              "object:letter to Sarah": 81,
+              "motive:she needs it for the exam": 81
+            },
+            "camera": "medium_shot",
+            "lighting": "natural",
+            "motion": "object_exchange"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.6034374237060547,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 0.6443860762255926,
+          "recipient": 1.0,
+          "motive": 0.27435163058436723,
+          "location": 1.0,
+          "manner": 1.0,
+          "SRPS": 0.8385316821148349
+        }
+      ],
+      "avg_srps": 0.8385316821148349
+    }
+  },
+  {
+    "label": "PTRANS \u2014 Movement",
+    "passed": true,
+    "result": {
+      "label": "PTRANS \u2014 Movement",
+      "input": "Mary runs quickly to the park.",
+      "parse_time_ms": 0.2090930938720703,
+      "num_events": 1,
+      "entities": {
+        "Mary": "Person"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "PTRANS",
+          "actor": "Mary",
+          "object": "",
+          "recipient": "",
+          "motive": "park",
+          "manner": "quickly",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.7
+        }
+      ],
+      "cg_time_ms": 0.14448165893554688,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 4,
+        "total_edges": 3,
+        "entity_count": 1,
+        "primitives_used": [
+          "PTRANS"
+        ],
+        "avg_confidence": 0.7
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "Mary": "Person"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "PTRANS",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "PTRANS(runs)",
+                "type": "Action",
+                "category": "Physical transfer / locomotion of an object or person",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_e39e74",
+                "label": "Mary",
+                "type": "Person",
+                "category": "HumanFemale",
+                "kg_id": "Q7440"
+              },
+              {
+                "id": "Motive_fb4561",
+                "label": "park",
+                "type": "Concept",
+                "category": "Motive",
+                "kg_id": null
+              },
+              {
+                "id": "Manner_558c92",
+                "label": "quickly",
+                "type": "Concept",
+                "category": "Manner",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_e39e74",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Motive_fb4561",
+                "target": "Action_0",
+                "relation": "Cause",
+                "weight": 1.0
+              },
+              {
+                "source": "Manner_558c92",
+                "target": "Action_0",
+                "relation": "Manner",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "movement",
+              "camera": "tracking_shot",
+              "lighting": "ambient",
+              "motion_type": "locomotion",
+              "typical_duration_s": 5.0
+            },
+            "confidence": 0.7
+          }
+        ],
+        "unified_nodes": 4,
+        "unified_edges": 3
+      },
+      "conditioning_time_ms": 0.1308917999267578,
+      "video_script": {
+        "title": "Mary Runs",
+        "total_duration": 5.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "PTRANS",
+            "structured_prompt": "Mary moves in a quickly to  because park. [tracking shot, ambient lighting]",
+            "simplified_prompt": "Mary runs because park.",
+            "duration_s": 5.0,
+            "confidence": 0.7,
+            "layout": [
+              {
+                "entity": "PTRANS(runs)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "Mary",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "park",
+                "role": "Motive",
+                "type": "Concept",
+                "bbox": [
+                  0.8,
+                  0.05,
+                  0.18,
+                  0.15
+                ],
+                "depth": "overlay"
+              },
+              {
+                "entity": "quickly",
+                "role": "Manner",
+                "type": "Concept",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:Mary",
+              "motive:park",
+              "manner:quickly"
+            ],
+            "embedding_dims": {
+              "actor:Mary": 81,
+              "motive:park": 81,
+              "manner:quickly": 81
+            },
+            "camera": "tracking_shot",
+            "lighting": "ambient",
+            "motion": "locomotion"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.5178451538085938,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 1.0,
+          "recipient": 1.0,
+          "motive": 1.0,
+          "location": 1.0,
+          "manner": 0.0,
+          "SRPS": 0.95
+        }
+      ],
+      "avg_srps": 0.95
+    }
+  },
+  {
+    "label": "MTRANS \u2014 Communication",
+    "passed": true,
+    "result": {
+      "label": "MTRANS \u2014 Communication",
+      "input": "David tells Alice about the meeting urgently.",
+      "parse_time_ms": 0.3139972686767578,
+      "num_events": 1,
+      "entities": {
+        "David": "Person",
+        "Alice": "Person",
+        "about the meeting": "Object"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "MTRANS",
+          "actor": "David",
+          "object": "about the meeting",
+          "recipient": "Alice",
+          "motive": "",
+          "manner": "urgently",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.85
+        }
+      ],
+      "cg_time_ms": 0.2353191375732422,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 5,
+        "total_edges": 4,
+        "entity_count": 3,
+        "primitives_used": [
+          "MTRANS"
+        ],
+        "avg_confidence": 0.85
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "David": "Person",
+          "Alice": "Person",
+          "about the meeting": "Object"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "MTRANS",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "MTRANS(tells)",
+                "type": "Action",
+                "category": "Transfer of mental information between actors",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_464e07",
+                "label": "David",
+                "type": "Person",
+                "category": "HumanMale",
+                "kg_id": "Q7560"
+              },
+              {
+                "id": "Object_5cf8dd",
+                "label": "about the meeting",
+                "type": "Event",
+                "category": "Social",
+                "kg_id": "Q214917"
+              },
+              {
+                "id": "Recipient_64489c",
+                "label": "Alice",
+                "type": "Person",
+                "category": "HumanFemale",
+                "kg_id": "Q4115189"
+              },
+              {
+                "id": "Manner_0e9ac5",
+                "label": "urgently",
+                "type": "Concept",
+                "category": "Manner",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_464e07",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_5cf8dd",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Recipient_64489c",
+                "relation": "Recipient",
+                "weight": 1.0
+              },
+              {
+                "source": "Manner_0e9ac5",
+                "target": "Action_0",
+                "relation": "Manner",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "communication",
+              "camera": "two_shot",
+              "lighting": "soft",
+              "motion_type": "conversational",
+              "typical_duration_s": 4.0
+            },
+            "confidence": 0.85
+          }
+        ],
+        "unified_nodes": 5,
+        "unified_edges": 4
+      },
+      "conditioning_time_ms": 0.1583099365234375,
+      "video_script": {
+        "title": "David Tells About The Meeting",
+        "total_duration": 4.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "MTRANS",
+            "structured_prompt": "David communicates with Alice about about the meeting in a urgently. [two shot, soft lighting]",
+            "simplified_prompt": "David tells alice about the meeting.",
+            "duration_s": 4.0,
+            "confidence": 0.85,
+            "layout": [
+              {
+                "entity": "MTRANS(tells)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "David",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "about the meeting",
+                "role": "Object",
+                "type": "Event",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "Alice",
+                "role": "Recipient",
+                "type": "Person",
+                "bbox": [
+                  0.6,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "urgently",
+                "role": "Manner",
+                "type": "Concept",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:David",
+              "object:about the meeting",
+              "recipient:Alice",
+              "manner:urgently"
+            ],
+            "embedding_dims": {
+              "actor:David": 81,
+              "object:about the meeting": 81,
+              "recipient:Alice": 81,
+              "manner:urgently": 81
+            },
+            "camera": "two_shot",
+            "lighting": "soft",
+            "motion": "conversational"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.7381439208984375,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 0.0,
+          "recipient": 0.0,
+          "motive": 0.0,
+          "location": 1.0,
+          "manner": 0.0,
+          "SRPS": 0.39999999999999997
+        }
+      ],
+      "avg_srps": 0.39999999999999997
+    }
+  },
+  {
+    "label": "MBUILD \u2014 Cognitive",
+    "passed": true,
+    "result": {
+      "label": "MBUILD \u2014 Cognitive",
+      "input": "The student thinks carefully about the problem.",
+      "parse_time_ms": 0.18668174743652344,
+      "num_events": 1,
+      "entities": {
+        "student": "Person",
+        "about the problem": "Object"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "MBUILD",
+          "actor": "student",
+          "object": "about the problem",
+          "recipient": "",
+          "motive": "",
+          "manner": "carefully",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.7
+        }
+      ],
+      "cg_time_ms": 0.1590251922607422,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 4,
+        "total_edges": 3,
+        "entity_count": 2,
+        "primitives_used": [
+          "MBUILD"
+        ],
+        "avg_confidence": 0.7
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "student": "Person",
+          "about the problem": "Object"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "MBUILD",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "MBUILD(thinks)",
+                "type": "Action",
+                "category": "Mental construction / cognitive act",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_cd7350",
+                "label": "student",
+                "type": "Person",
+                "category": "Social",
+                "kg_id": "Q48282"
+              },
+              {
+                "id": "Object_088b6d",
+                "label": "about the problem",
+                "type": "Object",
+                "category": "Unknown",
+                "kg_id": null
+              },
+              {
+                "id": "Manner_6e28a5",
+                "label": "carefully",
+                "type": "Concept",
+                "category": "Manner",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_cd7350",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_088b6d",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Manner_6e28a5",
+                "target": "Action_0",
+                "relation": "Manner",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "cognitive",
+              "camera": "close_up",
+              "lighting": "warm",
+              "motion_type": "static_with_expression",
+              "typical_duration_s": 2.0
+            },
+            "confidence": 0.7
+          }
+        ],
+        "unified_nodes": 4,
+        "unified_edges": 3
+      },
+      "conditioning_time_ms": 0.1857280731201172,
+      "video_script": {
+        "title": "Student Thinks About The Problem",
+        "total_duration": 2.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "MBUILD",
+            "structured_prompt": "student mentally constructs about the problem in a carefully. [close up, warm lighting]",
+            "simplified_prompt": "Student thinks about the problem.",
+            "duration_s": 2.0,
+            "confidence": 0.7,
+            "layout": [
+              {
+                "entity": "MBUILD(thinks)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "student",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "about the problem",
+                "role": "Object",
+                "type": "Object",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "carefully",
+                "role": "Manner",
+                "type": "Concept",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:student",
+              "object:about the problem",
+              "manner:carefully"
+            ],
+            "embedding_dims": {
+              "actor:student": 81,
+              "object:about the problem": 81,
+              "manner:carefully": 81
+            },
+            "camera": "close_up",
+            "lighting": "warm",
+            "motion": "static_with_expression"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.5674362182617188,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 0.8524007579586305,
+          "recipient": 1.0,
+          "motive": 1.0,
+          "location": 1.0,
+          "manner": 0.0,
+          "SRPS": 0.9131001894896577
+        }
+      ],
+      "avg_srps": 0.9131001894896577
+    }
+  },
+  {
+    "label": "PROPEL \u2014 Force",
+    "passed": true,
+    "result": {
+      "label": "PROPEL \u2014 Force",
+      "input": "John kicks the ball toward the goal.",
+      "parse_time_ms": 0.2110004425048828,
+      "num_events": 1,
+      "entities": {
+        "John": "Person",
+        "ball toward the goal": "Object"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "PROPEL",
+          "actor": "John",
+          "object": "ball toward the goal",
+          "recipient": "",
+          "motive": "",
+          "manner": "",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.7
+        }
+      ],
+      "cg_time_ms": 0.11587142944335938,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 4,
+        "total_edges": 3,
+        "entity_count": 2,
+        "primitives_used": [
+          "PROPEL"
+        ],
+        "avg_confidence": 0.7
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "John": "Person",
+          "ball toward the goal": "Object"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "PROPEL",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "PROPEL(kicks)",
+                "type": "Action",
+                "category": "Application of physical force to an object",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_61409a",
+                "label": "John",
+                "type": "Person",
+                "category": "HumanMale",
+                "kg_id": "Q7560"
+              },
+              {
+                "id": "Object_2de2c1",
+                "label": "ball toward the goal",
+                "type": "Object",
+                "category": "Toy",
+                "kg_id": "Q46276"
+              },
+              {
+                "id": "Direction_33e76c",
+                "label": "toward the goal",
+                "type": "Concept",
+                "category": "Direction",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_61409a",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_2de2c1",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Direction_33e76c",
+                "relation": "Direction",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "action",
+              "camera": "wide_shot",
+              "lighting": "dynamic",
+              "motion_type": "force_application",
+              "typical_duration_s": 2.0
+            },
+            "confidence": 0.7
+          }
+        ],
+        "unified_nodes": 4,
+        "unified_edges": 3
+      },
+      "conditioning_time_ms": 0.12373924255371094,
+      "video_script": {
+        "title": "John Kicks Ball Toward The Goal",
+        "total_duration": 2.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "PROPEL",
+            "structured_prompt": "John applies force to ball toward the goal. [wide shot, dynamic lighting]",
+            "simplified_prompt": "John kicks ball toward the goal.",
+            "duration_s": 2.0,
+            "confidence": 0.7,
+            "layout": [
+              {
+                "entity": "PROPEL(kicks)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "John",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "ball toward the goal",
+                "role": "Object",
+                "type": "Object",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:John",
+              "object:ball toward the goal"
+            ],
+            "embedding_dims": {
+              "actor:John": 81,
+              "object:ball toward the goal": 81
+            },
+            "camera": "wide_shot",
+            "lighting": "dynamic",
+            "motion": "force_application"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.4851818084716797,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 0.46577800779166567,
+          "recipient": 1.0,
+          "motive": 1.0,
+          "location": 1.0,
+          "manner": 1.0,
+          "SRPS": 0.8664445019479164
+        }
+      ],
+      "avg_srps": 0.8664445019479164
+    }
+  },
+  {
+    "label": "MOVE \u2014 Body part",
+    "passed": true,
+    "result": {
+      "label": "MOVE \u2014 Body part",
+      "input": "Mary waves her hand at David.",
+      "parse_time_ms": 0.23221969604492188,
+      "num_events": 1,
+      "entities": {
+        "Mary waves her": "Person"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "ATRANS",
+          "actor": "Mary waves her",
+          "object": "",
+          "recipient": "",
+          "motive": "",
+          "manner": "",
+          "location": "",
+          "temporal": "at David",
+          "confidence": 0.55
+        }
+      ],
+      "cg_time_ms": 0.09822845458984375,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 2,
+        "total_edges": 1,
+        "entity_count": 1,
+        "primitives_used": [
+          "ATRANS"
+        ],
+        "avg_confidence": 0.55
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "Mary waves her": "Person"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "ATRANS",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "ATRANS(hand)",
+                "type": "Action",
+                "category": "Transfer of abstract relationship (possession, ownership)",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_495fa4",
+                "label": "Mary waves her",
+                "type": "Person",
+                "category": "HumanFemale",
+                "kg_id": "Q7440"
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_495fa4",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "interaction",
+              "camera": "medium_shot",
+              "lighting": "natural",
+              "motion_type": "object_exchange",
+              "typical_duration_s": 3.0
+            },
+            "confidence": 0.55
+          }
+        ],
+        "unified_nodes": 2,
+        "unified_edges": 1
+      },
+      "conditioning_time_ms": 0.09441375732421875,
+      "video_script": {
+        "title": "Mary Waves Her Hand",
+        "total_duration": 3.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "ATRANS",
+            "structured_prompt": "Mary waves her transfers something to someone. [medium shot, natural lighting]",
+            "simplified_prompt": "Mary waves her hand.",
+            "duration_s": 3.0,
+            "confidence": 0.55,
+            "layout": [
+              {
+                "entity": "ATRANS(hand)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "Mary waves her",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:Mary waves her"
+            ],
+            "embedding_dims": {
+              "actor:Mary waves her": 81
+            },
+            "camera": "medium_shot",
+            "lighting": "natural",
+            "motion": "object_exchange"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.4611015319824219,
+      "srps": [
+        {
+          "actor": 0.6565706694547586,
+          "object": 1.0,
+          "recipient": 1.0,
+          "motive": 1.0,
+          "location": 1.0,
+          "manner": 1.0,
+          "SRPS": 0.8797997343091655
+        }
+      ],
+      "avg_srps": 0.8797997343091655
+    }
+  },
+  {
+    "label": "INGEST \u2014 Eating",
+    "passed": true,
+    "result": {
+      "label": "INGEST \u2014 Eating",
+      "input": "Alice eats the food slowly at the table.",
+      "parse_time_ms": 0.2048015594482422,
+      "num_events": 1,
+      "entities": {
+        "Alice": "Person",
+        "food table": "Object"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "INGEST",
+          "actor": "Alice",
+          "object": "food table",
+          "recipient": "",
+          "motive": "",
+          "manner": "slowly",
+          "location": "",
+          "temporal": "at the",
+          "confidence": 0.7
+        }
+      ],
+      "cg_time_ms": 0.11920928955078125,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 4,
+        "total_edges": 3,
+        "entity_count": 2,
+        "primitives_used": [
+          "INGEST"
+        ],
+        "avg_confidence": 0.7
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "Alice": "Person",
+          "food table": "Object"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "INGEST",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "INGEST(eats)",
+                "type": "Action",
+                "category": "Taking in a substance (eating, drinking, absorbing)",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_64489c",
+                "label": "Alice",
+                "type": "Person",
+                "category": "HumanFemale",
+                "kg_id": "Q4115189"
+              },
+              {
+                "id": "Object_439434",
+                "label": "food table",
+                "type": "Place",
+                "category": "Furniture",
+                "kg_id": "Q14748"
+              },
+              {
+                "id": "Manner_f72fbd",
+                "label": "slowly",
+                "type": "Concept",
+                "category": "Manner",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_64489c",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_439434",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Manner_f72fbd",
+                "target": "Action_0",
+                "relation": "Manner",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "consumption",
+              "camera": "close_up",
+              "lighting": "warm",
+              "motion_type": "consumption",
+              "typical_duration_s": 3.0
+            },
+            "confidence": 0.7
+          }
+        ],
+        "unified_nodes": 4,
+        "unified_edges": 3
+      },
+      "conditioning_time_ms": 0.1385211944580078,
+      "video_script": {
+        "title": "Alice Eats Food Table",
+        "total_duration": 3.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "INGEST",
+            "structured_prompt": "Alice consumes food table in a slowly. [close up, warm lighting]",
+            "simplified_prompt": "Alice eats food table.",
+            "duration_s": 3.0,
+            "confidence": 0.7,
+            "layout": [
+              {
+                "entity": "INGEST(eats)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "Alice",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "food table",
+                "role": "Object",
+                "type": "Place",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "slowly",
+                "role": "Manner",
+                "type": "Concept",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:Alice",
+              "object:food table",
+              "manner:slowly"
+            ],
+            "embedding_dims": {
+              "actor:Alice": 81,
+              "object:food table": 81,
+              "manner:slowly": 81
+            },
+            "camera": "close_up",
+            "lighting": "warm",
+            "motion": "consumption"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.4944801330566406,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 0.641688947919748,
+          "recipient": 1.0,
+          "motive": 1.0,
+          "location": 1.0,
+          "manner": 0.0,
+          "SRPS": 0.860422236979937
+        }
+      ],
+      "avg_srps": 0.860422236979937
+    }
+  },
+  {
+    "label": "GRASP \u2014 Manipulation",
+    "passed": true,
+    "result": {
+      "label": "GRASP \u2014 Manipulation",
+      "input": "John grabs the key from the bag.",
+      "parse_time_ms": 0.2675056457519531,
+      "num_events": 1,
+      "entities": {
+        "John": "Person",
+        "key from the bag": "Object"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "GRASP",
+          "actor": "John",
+          "object": "key from the bag",
+          "recipient": "",
+          "motive": "",
+          "manner": "",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.7
+        }
+      ],
+      "cg_time_ms": 0.14352798461914062,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 3,
+        "total_edges": 2,
+        "entity_count": 2,
+        "primitives_used": [
+          "GRASP"
+        ],
+        "avg_confidence": 0.7
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "John": "Person",
+          "key from the bag": "Object"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "GRASP",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "GRASP(grabs)",
+                "type": "Action",
+                "category": "Physical grasping / manipulation of an object",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_61409a",
+                "label": "John",
+                "type": "Person",
+                "category": "HumanMale",
+                "kg_id": "Q7560"
+              },
+              {
+                "id": "Object_d98702",
+                "label": "key from the bag",
+                "type": "Object",
+                "category": "Container",
+                "kg_id": "Q27636"
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_61409a",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_d98702",
+                "relation": "Theme",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "manipulation",
+              "camera": "close_up",
+              "lighting": "focused",
+              "motion_type": "grasping",
+              "typical_duration_s": 1.5
+            },
+            "confidence": 0.7
+          }
+        ],
+        "unified_nodes": 3,
+        "unified_edges": 2
+      },
+      "conditioning_time_ms": 0.141143798828125,
+      "video_script": {
+        "title": "John Grabs Key From The Bag",
+        "total_duration": 1.5,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "GRASP",
+            "structured_prompt": "John grasps key from the bag. [close up, focused lighting]",
+            "simplified_prompt": "John grabs key from the bag.",
+            "duration_s": 1.5,
+            "confidence": 0.7,
+            "layout": [
+              {
+                "entity": "GRASP(grabs)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "John",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "key from the bag",
+                "role": "Object",
+                "type": "Object",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:John",
+              "object:key from the bag"
+            ],
+            "embedding_dims": {
+              "actor:John": 81,
+              "object:key from the bag": 81
+            },
+            "camera": "close_up",
+            "lighting": "focused",
+            "motion": "grasping"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.5867481231689453,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 0.32773676267223106,
+          "recipient": 1.0,
+          "motive": 1.0,
+          "location": 1.0,
+          "manner": 1.0,
+          "SRPS": 0.8319341906680577
+        }
+      ],
+      "avg_srps": 0.8319341906680577
+    }
+  },
+  {
+    "label": "ATTEND \u2014 Perception",
+    "passed": true,
+    "result": {
+      "label": "ATTEND \u2014 Perception",
+      "input": "Mary watches the game carefully.",
+      "parse_time_ms": 0.19979476928710938,
+      "num_events": 1,
+      "entities": {
+        "Mary": "Person",
+        "game": "Object"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "ATTEND",
+          "actor": "Mary",
+          "object": "game",
+          "recipient": "",
+          "motive": "",
+          "manner": "carefully",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.7
+        }
+      ],
+      "cg_time_ms": 0.1285076141357422,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 4,
+        "total_edges": 3,
+        "entity_count": 2,
+        "primitives_used": [
+          "ATTEND"
+        ],
+        "avg_confidence": 0.7
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "Mary": "Person",
+          "game": "Object"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "ATTEND",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "ATTEND(watches)",
+                "type": "Action",
+                "category": "Application of a sense organ to a stimulus",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_e39e74",
+                "label": "Mary",
+                "type": "Person",
+                "category": "HumanFemale",
+                "kg_id": "Q7440"
+              },
+              {
+                "id": "Object_c8d46d",
+                "label": "game",
+                "type": "Event",
+                "category": "Activity",
+                "kg_id": "Q11410"
+              },
+              {
+                "id": "Manner_6e28a5",
+                "label": "carefully",
+                "type": "Concept",
+                "category": "Manner",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_e39e74",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_c8d46d",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Manner_6e28a5",
+                "target": "Action_0",
+                "relation": "Manner",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "perception",
+              "camera": "pov_shot",
+              "lighting": "natural",
+              "motion_type": "directed_attention",
+              "typical_duration_s": 2.5
+            },
+            "confidence": 0.7
+          }
+        ],
+        "unified_nodes": 4,
+        "unified_edges": 3
+      },
+      "conditioning_time_ms": 0.15854835510253906,
+      "video_script": {
+        "title": "Mary Watches Game",
+        "total_duration": 2.5,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "ATTEND",
+            "structured_prompt": "Mary attends to game using someone in a carefully. [pov shot, natural lighting]",
+            "simplified_prompt": "Mary watches game.",
+            "duration_s": 2.5,
+            "confidence": 0.7,
+            "layout": [
+              {
+                "entity": "ATTEND(watches)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "Mary",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "game",
+                "role": "Object",
+                "type": "Event",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "carefully",
+                "role": "Manner",
+                "type": "Concept",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:Mary",
+              "object:game",
+              "manner:carefully"
+            ],
+            "embedding_dims": {
+              "actor:Mary": 81,
+              "object:game": 81,
+              "manner:carefully": 81
+            },
+            "camera": "pov_shot",
+            "lighting": "natural",
+            "motion": "directed_attention"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.5190372467041016,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 1.0,
+          "recipient": 1.0,
+          "motive": 1.0,
+          "location": 1.0,
+          "manner": 0.0,
+          "SRPS": 0.95
+        }
+      ],
+      "avg_srps": 0.95
+    }
+  },
+  {
+    "label": "SPEAK \u2014 Utterance",
+    "passed": true,
+    "result": {
+      "label": "SPEAK \u2014 Utterance",
+      "input": "David whispers to Mary in the library.",
+      "parse_time_ms": 0.21004676818847656,
+      "num_events": 1,
+      "entities": {
+        "David": "Person"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "SPEAK",
+          "actor": "David",
+          "object": "",
+          "recipient": "",
+          "motive": "Mary in the library",
+          "manner": "",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.7
+        }
+      ],
+      "cg_time_ms": 0.09298324584960938,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 3,
+        "total_edges": 2,
+        "entity_count": 1,
+        "primitives_used": [
+          "SPEAK"
+        ],
+        "avg_confidence": 0.7
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "David": "Person"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "SPEAK",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "SPEAK(whispers)",
+                "type": "Action",
+                "category": "Production of sound / vocal utterance",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_464e07",
+                "label": "David",
+                "type": "Person",
+                "category": "HumanMale",
+                "kg_id": "Q7560"
+              },
+              {
+                "id": "Motive_228362",
+                "label": "Mary in the library",
+                "type": "Concept",
+                "category": "Motive",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_464e07",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Motive_228362",
+                "target": "Action_0",
+                "relation": "Cause",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "communication",
+              "camera": "medium_close_up",
+              "lighting": "soft",
+              "motion_type": "vocal",
+              "typical_duration_s": 4.0
+            },
+            "confidence": 0.7
+          }
+        ],
+        "unified_nodes": 3,
+        "unified_edges": 2
+      },
+      "conditioning_time_ms": 0.11992454528808594,
+      "video_script": {
+        "title": "David Whispers",
+        "total_duration": 4.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "SPEAK",
+            "structured_prompt": "David speaks to someone about something because Mary in the library. [medium close up, soft lighting]",
+            "simplified_prompt": "David whispers because mary in the library.",
+            "duration_s": 4.0,
+            "confidence": 0.7,
+            "layout": [
+              {
+                "entity": "SPEAK(whispers)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "David",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "Mary in the library",
+                "role": "Motive",
+                "type": "Concept",
+                "bbox": [
+                  0.8,
+                  0.05,
+                  0.18,
+                  0.15
+                ],
+                "depth": "overlay"
+              }
+            ],
+            "embedding_keys": [
+              "actor:David",
+              "motive:Mary in the library"
+            ],
+            "embedding_dims": {
+              "actor:David": 81,
+              "motive:Mary in the library": 81
+            },
+            "camera": "medium_close_up",
+            "lighting": "soft",
+            "motion": "vocal"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.44989585876464844,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 1.0,
+          "recipient": 1.0,
+          "motive": 0.0,
+          "location": 0.0,
+          "manner": 1.0,
+          "SRPS": 0.85
+        }
+      ],
+      "avg_srps": 0.85
+    }
+  },
+  {
+    "label": "Multi-event \u2014 Temporal chain",
+    "passed": true,
+    "result": {
+      "label": "Multi-event \u2014 Temporal chain",
+      "input": "John gives Mary a book. Then she reads it quietly in the library. Later David tells John about the results.",
+      "parse_time_ms": 0.45561790466308594,
+      "num_events": 3,
+      "entities": {
+        "John": "Person",
+        "Mary": "Person",
+        "book": "Object",
+        "she": "Person",
+        "it": "Object",
+        "David": "Person",
+        "about the results": "Object"
+      },
+      "connectives": [
+        "then",
+        "later"
+      ],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "ATRANS",
+          "actor": "John",
+          "object": "book",
+          "recipient": "Mary",
+          "motive": "",
+          "manner": "",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.85
+        },
+        {
+          "event": 1,
+          "primitive": "ATTEND",
+          "actor": "she",
+          "object": "it",
+          "recipient": "",
+          "motive": "",
+          "manner": "quietly",
+          "location": "",
+          "temporal": "in the library",
+          "confidence": 0.7
+        },
+        {
+          "event": 2,
+          "primitive": "MTRANS",
+          "actor": "David",
+          "object": "about the results",
+          "recipient": "John",
+          "motive": "",
+          "manner": "",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.85
+        }
+      ],
+      "cg_time_ms": 0.3566741943359375,
+      "cg_stats": {
+        "num_events": 3,
+        "total_nodes": 12,
+        "total_edges": 12,
+        "entity_count": 7,
+        "primitives_used": [
+          "MTRANS",
+          "ATRANS",
+          "ATTEND"
+        ],
+        "avg_confidence": 0.7999999999999999
+      },
+      "cg_data": {
+        "num_events": 3,
+        "entities": {
+          "John": "Person",
+          "Mary": "Person",
+          "book": "Object",
+          "she": "Person",
+          "it": "Object",
+          "David": "Person",
+          "about the results": "Object"
+        },
+        "connectives": [
+          "then",
+          "later"
+        ],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "ATRANS",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "ATRANS(gives)",
+                "type": "Action",
+                "category": "Transfer of abstract relationship (possession, ownership)",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_61409a",
+                "label": "John",
+                "type": "Person",
+                "category": "HumanMale",
+                "kg_id": "Q7560"
+              },
+              {
+                "id": "Object_821f03",
+                "label": "book",
+                "type": "Object",
+                "category": "Artifact",
+                "kg_id": "Q571"
+              },
+              {
+                "id": "Recipient_e39e74",
+                "label": "Mary",
+                "type": "Person",
+                "category": "HumanFemale",
+                "kg_id": "Q7440"
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_61409a",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_821f03",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Recipient_e39e74",
+                "relation": "Recipient",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "interaction",
+              "camera": "medium_shot",
+              "lighting": "natural",
+              "motion_type": "object_exchange",
+              "typical_duration_s": 3.0
+            },
+            "confidence": 0.85
+          },
+          {
+            "event_index": 1,
+            "primitive": "ATTEND",
+            "nodes": [
+              {
+                "id": "Action_1",
+                "label": "ATTEND(reads)",
+                "type": "Action",
+                "category": "Application of a sense organ to a stimulus",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_9eb0d0",
+                "label": "she",
+                "type": "Object",
+                "category": "Unknown",
+                "kg_id": null
+              },
+              {
+                "id": "Object_0d149b",
+                "label": "it",
+                "type": "Object",
+                "category": "Unknown",
+                "kg_id": null
+              },
+              {
+                "id": "Manner_57918b",
+                "label": "quietly",
+                "type": "Concept",
+                "category": "Manner",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_9eb0d0",
+                "target": "Action_1",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_1",
+                "target": "Object_0d149b",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Manner_57918b",
+                "target": "Action_1",
+                "relation": "Manner",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "perception",
+              "camera": "pov_shot",
+              "lighting": "natural",
+              "motion_type": "directed_attention",
+              "typical_duration_s": 2.5
+            },
+            "confidence": 0.7
+          },
+          {
+            "event_index": 2,
+            "primitive": "MTRANS",
+            "nodes": [
+              {
+                "id": "Action_2",
+                "label": "MTRANS(tells)",
+                "type": "Action",
+                "category": "Transfer of mental information between actors",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_464e07",
+                "label": "David",
+                "type": "Person",
+                "category": "HumanMale",
+                "kg_id": "Q7560"
+              },
+              {
+                "id": "Object_b6e7ee",
+                "label": "about the results",
+                "type": "Object",
+                "category": "Unknown",
+                "kg_id": null
+              },
+              {
+                "id": "Recipient_61409a",
+                "label": "John",
+                "type": "Person",
+                "category": "HumanMale",
+                "kg_id": "Q7560"
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_464e07",
+                "target": "Action_2",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_2",
+                "target": "Object_b6e7ee",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_2",
+                "target": "Recipient_61409a",
+                "relation": "Recipient",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "communication",
+              "camera": "two_shot",
+              "lighting": "soft",
+              "motion_type": "conversational",
+              "typical_duration_s": 4.0
+            },
+            "confidence": 0.85
+          }
+        ],
+        "unified_nodes": 12,
+        "unified_edges": 12
+      },
+      "conditioning_time_ms": 0.30303001403808594,
+      "video_script": {
+        "title": "John Gives Book (and 2 more events)",
+        "total_duration": 9.5,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "ATRANS",
+            "structured_prompt": "John transfers book to Mary. [medium shot, natural lighting]",
+            "simplified_prompt": "John gives mary book.",
+            "duration_s": 3.0,
+            "confidence": 0.85,
+            "layout": [
+              {
+                "entity": "ATRANS(gives)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "John",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "book",
+                "role": "Object",
+                "type": "Object",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "Mary",
+                "role": "Recipient",
+                "type": "Person",
+                "bbox": [
+                  0.6,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:John",
+              "object:book",
+              "recipient:Mary"
+            ],
+            "embedding_dims": {
+              "actor:John": 81,
+              "object:book": 81,
+              "recipient:Mary": 81
+            },
+            "camera": "medium_shot",
+            "lighting": "natural",
+            "motion": "object_exchange"
+          },
+          {
+            "event": 1,
+            "primitive": "ATTEND",
+            "structured_prompt": "she attends to it using someone in a quietly. [pov shot, natural lighting]",
+            "simplified_prompt": "She reads it.",
+            "duration_s": 2.5,
+            "confidence": 0.7,
+            "layout": [
+              {
+                "entity": "ATTEND(reads)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "she",
+                "role": "Actor",
+                "type": "Object",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "it",
+                "role": "Object",
+                "type": "Object",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "quietly",
+                "role": "Manner",
+                "type": "Concept",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:she",
+              "object:it",
+              "manner:quietly"
+            ],
+            "embedding_dims": {
+              "actor:she": 81,
+              "object:it": 81,
+              "manner:quietly": 81
+            },
+            "camera": "pov_shot",
+            "lighting": "natural",
+            "motion": "directed_attention"
+          },
+          {
+            "event": 2,
+            "primitive": "MTRANS",
+            "structured_prompt": "David communicates with John about about the results. [two shot, soft lighting]",
+            "simplified_prompt": "David tells john about the results.",
+            "duration_s": 4.0,
+            "confidence": 0.85,
+            "layout": [
+              {
+                "entity": "MTRANS(tells)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "David",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "about the results",
+                "role": "Object",
+                "type": "Object",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "John",
+                "role": "Recipient",
+                "type": "Person",
+                "bbox": [
+                  0.6,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              }
+            ],
+            "embedding_keys": [
+              "actor:David",
+              "object:about the results",
+              "recipient:John"
+            ],
+            "embedding_dims": {
+              "actor:David": 81,
+              "object:about the results": 81,
+              "recipient:John": 81
+            },
+            "camera": "two_shot",
+            "lighting": "soft",
+            "motion": "conversational"
+          }
+        ]
+      },
+      "total_pipeline_ms": 1.1653900146484375,
+      "srps": [
+        {
+          "actor": 1.0,
+          "object": 0.5070925528371101,
+          "recipient": 1.0,
+          "motive": 1.0,
+          "location": 1.0,
+          "manner": 1.0,
+          "SRPS": 0.8767731382092775
+        },
+        {
+          "actor": 0.0,
+          "object": 0.12598815766974242,
+          "recipient": 0.0,
+          "motive": 1.0,
+          "location": 1.0,
+          "manner": 0.0,
+          "SRPS": 0.1814970394174356
+        },
+        {
+          "actor": 0.0,
+          "object": 0.4763834872675867,
+          "recipient": 0.2,
+          "motive": 1.0,
+          "location": 1.0,
+          "manner": 1.0,
+          "SRPS": 0.35909587181689673
+        }
+      ],
+      "avg_srps": 0.4724553498145366
+    }
+  },
+  {
+    "label": "Multi-event \u2014 Causal chain",
+    "passed": true,
+    "result": {
+      "label": "Multi-event \u2014 Causal chain",
+      "input": "Alice runs to the store because she needs food. Then she buys water and gives it to Bob.",
+      "parse_time_ms": 0.34880638122558594,
+      "num_events": 2,
+      "entities": {
+        "Alice": "Person",
+        "the": "Person",
+        "store": "Object",
+        "she": "Person",
+        "water and gives it": "Object"
+      },
+      "connectives": [
+        "then"
+      ],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "PTRANS",
+          "actor": "Alice",
+          "object": "store",
+          "recipient": "the",
+          "motive": "she needs food",
+          "manner": "",
+          "location": "",
+          "temporal": "",
+          "confidence": 1.0
+        },
+        {
+          "event": 1,
+          "primitive": "ATRANS",
+          "actor": "she",
+          "object": "water and gives it",
+          "recipient": "",
+          "motive": "Bob",
+          "manner": "",
+          "location": "",
+          "temporal": "",
+          "confidence": 0.85
+        }
+      ],
+      "cg_time_ms": 0.21266937255859375,
+      "cg_stats": {
+        "num_events": 2,
+        "total_nodes": 9,
+        "total_edges": 8,
+        "entity_count": 5,
+        "primitives_used": [
+          "PTRANS",
+          "ATRANS"
+        ],
+        "avg_confidence": 0.925
+      },
+      "cg_data": {
+        "num_events": 2,
+        "entities": {
+          "Alice": "Person",
+          "the": "Person",
+          "store": "Object",
+          "she": "Person",
+          "water and gives it": "Object"
+        },
+        "connectives": [
+          "then"
+        ],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "PTRANS",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "PTRANS(runs)",
+                "type": "Action",
+                "category": "Physical transfer / locomotion of an object or person",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_64489c",
+                "label": "Alice",
+                "type": "Person",
+                "category": "HumanFemale",
+                "kg_id": "Q4115189"
+              },
+              {
+                "id": "Object_8cd892",
+                "label": "store",
+                "type": "Place",
+                "category": "Commercial",
+                "kg_id": "Q213441"
+              },
+              {
+                "id": "Recipient_8fc42c",
+                "label": "the",
+                "type": "Object",
+                "category": "Unknown",
+                "kg_id": null
+              },
+              {
+                "id": "Motive_c931e2",
+                "label": "she needs food",
+                "type": "Concept",
+                "category": "Motive",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_64489c",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_8cd892",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Recipient_8fc42c",
+                "relation": "Recipient",
+                "weight": 1.0
+              },
+              {
+                "source": "Motive_c931e2",
+                "target": "Action_0",
+                "relation": "Cause",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "movement",
+              "camera": "tracking_shot",
+              "lighting": "ambient",
+              "motion_type": "locomotion",
+              "typical_duration_s": 5.0
+            },
+            "confidence": 1.0
+          },
+          {
+            "event_index": 1,
+            "primitive": "ATRANS",
+            "nodes": [
+              {
+                "id": "Action_1",
+                "label": "ATRANS(buys)",
+                "type": "Action",
+                "category": "Transfer of abstract relationship (possession, ownership)",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_9eb0d0",
+                "label": "she",
+                "type": "Object",
+                "category": "Unknown",
+                "kg_id": null
+              },
+              {
+                "id": "Object_8c713b",
+                "label": "water and gives it",
+                "type": "Object",
+                "category": "Liquid",
+                "kg_id": "Q283"
+              },
+              {
+                "id": "Motive_2fc1c0",
+                "label": "Bob",
+                "type": "Concept",
+                "category": "Motive",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_9eb0d0",
+                "target": "Action_1",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_1",
+                "target": "Object_8c713b",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Motive_2fc1c0",
+                "target": "Action_1",
+                "relation": "Cause",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "interaction",
+              "camera": "medium_shot",
+              "lighting": "natural",
+              "motion_type": "object_exchange",
+              "typical_duration_s": 3.0
+            },
+            "confidence": 0.85
+          }
+        ],
+        "unified_nodes": 9,
+        "unified_edges": 8
+      },
+      "conditioning_time_ms": 0.2429485321044922,
+      "video_script": {
+        "title": "Alice Runs Store (and 1 more event)",
+        "total_duration": 8.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "PTRANS",
+            "structured_prompt": "Alice moves to  carrying store because she needs food. [tracking shot, ambient lighting]",
+            "simplified_prompt": "Alice runs the store because she needs food.",
+            "duration_s": 5.0,
+            "confidence": 1.0,
+            "layout": [
+              {
+                "entity": "PTRANS(runs)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "Alice",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "store",
+                "role": "Object",
+                "type": "Place",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "the",
+                "role": "Recipient",
+                "type": "Object",
+                "bbox": [
+                  0.6,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "she needs food",
+                "role": "Motive",
+                "type": "Concept",
+                "bbox": [
+                  0.8,
+                  0.05,
+                  0.18,
+                  0.15
+                ],
+                "depth": "overlay"
+              }
+            ],
+            "embedding_keys": [
+              "actor:Alice",
+              "object:store",
+              "recipient:the",
+              "motive:she needs food"
+            ],
+            "embedding_dims": {
+              "actor:Alice": 81,
+              "object:store": 81,
+              "recipient:the": 81,
+              "motive:she needs food": 81
+            },
+            "camera": "tracking_shot",
+            "lighting": "ambient",
+            "motion": "locomotion"
+          },
+          {
+            "event": 1,
+            "primitive": "ATRANS",
+            "structured_prompt": "she transfers water and gives it to someone because Bob. [medium shot, natural lighting]",
+            "simplified_prompt": "She buys water and gives it because bob.",
+            "duration_s": 3.0,
+            "confidence": 0.85,
+            "layout": [
+              {
+                "entity": "ATRANS(buys)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "she",
+                "role": "Actor",
+                "type": "Object",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "water and gives it",
+                "role": "Object",
+                "type": "Object",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "Bob",
+                "role": "Motive",
+                "type": "Concept",
+                "bbox": [
+                  0.8,
+                  0.05,
+                  0.18,
+                  0.15
+                ],
+                "depth": "overlay"
+              }
+            ],
+            "embedding_keys": [
+              "actor:she",
+              "object:water and gives it",
+              "motive:Bob"
+            ],
+            "embedding_dims": {
+              "actor:she": 81,
+              "object:water and gives it": 81,
+              "motive:Bob": 81
+            },
+            "camera": "medium_shot",
+            "lighting": "natural",
+            "motion": "object_exchange"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.8456707000732422,
+      "srps": [
+        {
+          "actor": 0.542896714030637,
+          "object": 0.14285714285714288,
+          "recipient": 0.0,
+          "motive": 0.0,
+          "location": 1.0,
+          "manner": 1.0,
+          "SRPS": 0.32572813562500863
+        },
+        {
+          "actor": 0.3554093266554555,
+          "object": 0.5513178464199714,
+          "recipient": 1.0,
+          "motive": 0.0,
+          "location": 1.0,
+          "manner": 1.0,
+          "SRPS": 0.5622227259344023
+        }
+      ],
+      "avg_srps": 0.44397543077970547
+    }
+  },
+  {
+    "label": "Complex \u2014 All roles",
+    "passed": true,
+    "result": {
+      "label": "Complex \u2014 All roles",
+      "input": "John urgently sends Mary the important document in the office because she needs it for the meeting.",
+      "parse_time_ms": 0.21529197692871094,
+      "num_events": 1,
+      "entities": {
+        "John urgently": "Person",
+        "Mary": "Person",
+        "important document": "Object"
+      },
+      "connectives": [],
+      "cd_frames": [
+        {
+          "event": 0,
+          "primitive": "ATRANS",
+          "actor": "John urgently",
+          "object": "important document",
+          "recipient": "Mary",
+          "motive": "she needs it for the meeting",
+          "manner": "",
+          "location": "",
+          "temporal": "in the office",
+          "confidence": 1.0
+        }
+      ],
+      "cg_time_ms": 0.14019012451171875,
+      "cg_stats": {
+        "num_events": 1,
+        "total_nodes": 5,
+        "total_edges": 4,
+        "entity_count": 3,
+        "primitives_used": [
+          "ATRANS"
+        ],
+        "avg_confidence": 1.0
+      },
+      "cg_data": {
+        "num_events": 1,
+        "entities": {
+          "John urgently": "Person",
+          "Mary": "Person",
+          "important document": "Object"
+        },
+        "connectives": [],
+        "graphs": [
+          {
+            "event_index": 0,
+            "primitive": "ATRANS",
+            "nodes": [
+              {
+                "id": "Action_0",
+                "label": "ATRANS(sends)",
+                "type": "Action",
+                "category": "Transfer of abstract relationship (possession, ownership)",
+                "kg_id": null
+              },
+              {
+                "id": "Actor_12fda0",
+                "label": "John urgently",
+                "type": "Person",
+                "category": "HumanMale",
+                "kg_id": "Q7560"
+              },
+              {
+                "id": "Object_5d06d3",
+                "label": "important document",
+                "type": "Object",
+                "category": "Unknown",
+                "kg_id": null
+              },
+              {
+                "id": "Recipient_e39e74",
+                "label": "Mary",
+                "type": "Person",
+                "category": "HumanFemale",
+                "kg_id": "Q7440"
+              },
+              {
+                "id": "Motive_10afe1",
+                "label": "she needs it for the meeting",
+                "type": "Concept",
+                "category": "Motive",
+                "kg_id": null
+              }
+            ],
+            "edges": [
+              {
+                "source": "Actor_12fda0",
+                "target": "Action_0",
+                "relation": "Agent",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Object_5d06d3",
+                "relation": "Theme",
+                "weight": 1.0
+              },
+              {
+                "source": "Action_0",
+                "target": "Recipient_e39e74",
+                "relation": "Recipient",
+                "weight": 1.0
+              },
+              {
+                "source": "Motive_10afe1",
+                "target": "Action_0",
+                "relation": "Cause",
+                "weight": 1.0
+              }
+            ],
+            "visual_properties": {
+              "scene_type": "interaction",
+              "camera": "medium_shot",
+              "lighting": "natural",
+              "motion_type": "object_exchange",
+              "typical_duration_s": 3.0
+            },
+            "confidence": 1.0
+          }
+        ],
+        "unified_nodes": 5,
+        "unified_edges": 4
+      },
+      "conditioning_time_ms": 0.17118453979492188,
+      "video_script": {
+        "title": "John Urgently Sends Important Document",
+        "total_duration": 3.0,
+        "frames": [
+          {
+            "event": 0,
+            "primitive": "ATRANS",
+            "structured_prompt": "John urgently transfers important document to Mary because she needs it for the meeting. [medium shot, natural lighting]",
+            "simplified_prompt": "John urgently sends mary important document because she needs it for the meeting.",
+            "duration_s": 3.0,
+            "confidence": 1.0,
+            "layout": [
+              {
+                "entity": "ATRANS(sends)",
+                "role": "Action",
+                "type": "Action",
+                "bbox": [
+                  0.3,
+                  0.3,
+                  0.4,
+                  0.4
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "John urgently",
+                "role": "Actor",
+                "type": "Person",
+                "bbox": [
+                  0.15,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "important document",
+                "role": "Object",
+                "type": "Object",
+                "bbox": [
+                  0.37,
+                  0.45,
+                  0.26,
+                  0.35
+                ],
+                "depth": "midground"
+              },
+              {
+                "entity": "Mary",
+                "role": "Recipient",
+                "type": "Person",
+                "bbox": [
+                  0.6,
+                  0.2,
+                  0.25,
+                  0.6
+                ],
+                "depth": "foreground"
+              },
+              {
+                "entity": "she needs it for the meeting",
+                "role": "Motive",
+                "type": "Concept",
+                "bbox": [
+                  0.8,
+                  0.05,
+                  0.18,
+                  0.15
+                ],
+                "depth": "overlay"
+              }
+            ],
+            "embedding_keys": [
+              "actor:John urgently",
+              "object:important document",
+              "recipient:Mary",
+              "motive:she needs it for the meeting"
+            ],
+            "embedding_dims": {
+              "actor:John urgently": 81,
+              "object:important document": 81,
+              "recipient:Mary": 81,
+              "motive:she needs it for the meeting": 81
+            },
+            "camera": "medium_shot",
+            "lighting": "natural",
+            "motion": "object_exchange"
+          }
+        ]
+      },
+      "total_pipeline_ms": 0.5576610565185547,
+      "srps": [
+        {
+          "actor": 0.4303314829119353,
+          "object": 0.8073911222578978,
+          "recipient": 1.0,
+          "motive": 0.0,
+          "location": 1.0,
+          "manner": 1.0,
+          "SRPS": 0.6524637995836517
+        }
+      ],
+      "avg_srps": 0.6524637995836517
+    }
+  }
+]

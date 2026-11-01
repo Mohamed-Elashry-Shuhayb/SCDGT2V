@@ -1,0 +1,10 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+A mixture of bf16 and non-bf16 filenames will be loaded.
+Loaded bf16 filenames:
+[transformer/diffusion_pytorch_model.bf16-00002-of-00003.safetensors, vae/diffusion_pytorch_model.bf16.safetensors, transformer/diffusion_pytorch_model.safetensors.index.bf16.json, transformer/diffusion_pytorch_model.bf16-00001-of-00003.safetensors, transformer/diffusion_pytorch_model.bf16-00003-of-00003.safetensors]
+Loaded non-bf16 filenames:
+[text_encoder/model-00004-of-00004.safetensors, text_encoder/model-00002-of-00002.safetensors, text_encoder/model-00003-of-00004.safetensors, text_encoder/model-00001-of-00002.safetensors, text_encoder/model-00001-of-00004.safetensors, text_encoder/model-00002-of-00004.safetensors, text_encoder/model.safetensors.index.json
+If this behavior is not expected, please check your folder structure.
+⏳ Loading Mochi-1 (genmo/mochi-1-preview, bf16)...
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:  10%|▉         | 2/21 [00:00<00:06,  2.96it/s]Fetching 21 files:  19%|█▉        | 4/21 [12:52<1:04:20, 227.07s/it]Fetching 21 files:  29%|██▊       | 6/21 [13:12<32:00, 128.04s/it]  

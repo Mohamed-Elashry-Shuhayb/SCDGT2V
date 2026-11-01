@@ -1,0 +1,129 @@
+
+============================================================
+INPUT: "John hit Mary by throwing a stick at her."
+============================================================
+Detected 5 CD frames (Causal Chain):
+
+  Step 0 [INSTRUMENT]
+  ├─ Primitive : MOVE
+  ├─ Action    : throwing
+  ├─ Actor     : John
+  ├─ Object    : a stick
+  ├─ Recipient : —
+  ├─ Body Part : arm
+  └─ Confidence: 70%
+
+  Step 1 [INSTRUMENT]
+  ├─ Primitive : PROPEL
+  ├─ Action    : throwing
+  ├─ Actor     : John
+  ├─ Object    : a stick
+  ├─ Recipient : —
+  └─ Confidence: 70%
+
+  Step 2 [INSTRUMENT]
+  ├─ Primitive : PTRANS
+  ├─ Action    : throwing
+  ├─ Actor     : John
+  ├─ Object    : a stick
+  ├─ Recipient : —
+  └─ Confidence: 70%
+
+  Step 3 [INSTRUMENT]
+  ├─ Primitive : MOVE
+  ├─ Action    : hit
+  ├─ Actor     : John
+  ├─ Object    : Mary
+  ├─ Recipient : —
+  ├─ Body Part : arm
+  └─ Confidence: 70%
+
+  Step 4 [MAIN RESULT]
+  ├─ Primitive : PROPEL
+  ├─ Action    : hit
+  ├─ Actor     : John
+  ├─ Object    : Mary
+  ├─ Recipient : —
+  └─ Confidence: 70%
+
+============================================================
+INPUT: "John kicks the ball into the goal."
+============================================================
+Detected 3 CD frames (Causal Chain):
+
+  Step 0 [INSTRUMENT]
+  ├─ Primitive : MOVE
+  ├─ Action    : kicks
+  ├─ Actor     : John
+  ├─ Object    : ball into the goal
+  ├─ Recipient : —
+  ├─ Body Part : foot
+  └─ Confidence: 70%
+
+  Step 1 [INSTRUMENT]
+  ├─ Primitive : PROPEL
+  ├─ Action    : kicks
+  ├─ Actor     : John
+  ├─ Object    : ball into the goal
+  ├─ Recipient : —
+  └─ Confidence: 70%
+
+  Step 2 [MAIN RESULT]
+  ├─ Primitive : PTRANS
+  ├─ Action    : kicks
+  ├─ Actor     : John
+  ├─ Object    : ball into the goal
+  ├─ Recipient : —
+  └─ Confidence: 70%
+
+============================================================
+INPUT: "Alice gives Bob the book because he needs to study."
+============================================================
+Detected 3 CD frames (Causal Chain):
+
+  Step 0 [INSTRUMENT]
+  ├─ Primitive : GRASP
+  ├─ Action    : gives
+  ├─ Actor     : Alice
+  ├─ Object    : book
+  ├─ Recipient : Bob
+  ├─ Body Part : hand
+  └─ Motive    : he needs to study
+
+  Step 1 [INSTRUMENT]
+  ├─ Primitive : ATRANS
+  ├─ Action    : gives
+  ├─ Actor     : Alice
+  ├─ Object    : book
+  ├─ Recipient : Bob
+  └─ Motive    : he needs to study
+
+  Step 2 [MAIN RESULT]
+  ├─ Primitive : PTRANS
+  ├─ Action    : gives
+  ├─ Actor     : Alice
+  ├─ Object    : book
+  ├─ Recipient : Bob
+  └─ Motive    : he needs to study
+
+============================================================
+INPUT: "David runs quickly to the park."
+============================================================
+Detected 2 CD frames (Causal Chain):
+
+  Step 0 [INSTRUMENT]
+  ├─ Primitive : MOVE
+  ├─ Action    : runs
+  ├─ Actor     : David
+  ├─ Object    : —
+  ├─ Recipient : —
+  ├─ Body Part : legs
+  └─ Motive    : park
+
+  Step 1 [MAIN RESULT]
+  ├─ Primitive : PTRANS
+  ├─ Action    : runs
+  ├─ Actor     : David
+  ├─ Object    : —
+  ├─ Recipient : —
+  └─ Motive    : park

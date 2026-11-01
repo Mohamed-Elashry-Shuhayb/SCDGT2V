@@ -1,0 +1,79 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+A mixture of bf16 and non-bf16 filenames will be loaded.
+Loaded bf16 filenames:
+[transformer/diffusion_pytorch_model.bf16-00002-of-00003.safetensors, transformer/diffusion_pytorch_model.safetensors.index.bf16.json, transformer/diffusion_pytorch_model.bf16-00003-of-00003.safetensors, transformer/diffusion_pytorch_model.bf16-00001-of-00003.safetensors, vae/diffusion_pytorch_model.bf16.safetensors]
+Loaded non-bf16 filenames:
+[text_encoder/model.safetensors.index.json, text_encoder/model-00002-of-00002.safetensors, text_encoder/model-00004-of-00004.safetensors, text_encoder/model-00003-of-00004.safetensors, text_encoder/model-00001-of-00002.safetensors, text_encoder/model-00001-of-00004.safetensors, text_encoder/model-00002-of-00004.safetensors
+If this behavior is not expected, please check your folder structure.
+
+====================================================================================================
+  EXP 2: Mochi A/B TESTING
+====================================================================================================
+
+  Test cases: 12
+  Variants per case: 2 (baseline + SCDG-enriched)
+  Total videos: 24
+  Resolution: 848×480, 37 frames @ 30 fps
+====================================================================================================
+
+
+⏳ Loading Mochi model (genmo/mochi-1-preview, bf16)...
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:  38%|███▊      | 8/21 [03:02<04:56, 22.82s/it]Fetching 21 files: 100%|██████████| 21/21 [03:02<00:00,  8.69s/it]
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/219 [00:00<?, ?it/s][A
+Loading weights:   3%|▎         | 7/219 [00:00<00:05, 39.19it/s][A
+Loading weights:   8%|▊         | 17/219 [00:00<00:03, 63.60it/s][A
+Loading weights:  11%|█▏        | 25/219 [00:00<00:03, 58.94it/s][A
+Loading weights:  16%|█▌        | 34/219 [00:00<00:02, 65.14it/s][A
+Loading weights:  20%|█▉        | 43/219 [00:00<00:02, 66.30it/s][A
+Loading weights:  24%|██▎       | 52/219 [00:00<00:02, 65.89it/s][A
+Loading weights:  28%|██▊       | 61/219 [00:00<00:02, 66.10it/s][A
+Loading weights:  32%|███▏      | 70/219 [00:01<00:02, 68.80it/s][A
+Loading weights:  36%|███▌      | 79/219 [00:01<00:02, 66.88it/s][A
+Loading weights:  40%|████      | 88/219 [00:01<00:01, 66.25it/s][A
+Loading weights:  44%|████▍     | 97/219 [00:01<00:01, 65.70it/s][A
+Loading weights:  48%|████▊     | 106/219 [00:01<00:01, 70.13it/s][A
+Loading weights:  69%|██████▉   | 152/219 [00:01<00:00, 167.19it/s][A
+Loading weights:  78%|███████▊  | 171/219 [00:01<00:00, 156.45it/s][A
+Loading weights:  86%|████████▌ | 188/219 [00:02<00:00, 119.81it/s][A
+Loading weights:  93%|█████████▎| 203/219 [00:02<00:00, 105.68it/s][A
+Loading weights:  99%|█████████▊| 216/219 [00:02<00:00, 87.08it/s] [ALoading weights: 100%|██████████| 219/219 [00:02<00:00, 85.34it/s]
+Loading pipeline components...:  40%|████      | 2/5 [00:02<00:04,  1.46s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s][A
+Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.09it/s][A
+Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  7.86it/s][ALoading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 11.42it/s]
+Loading pipeline components...:  60%|██████    | 3/5 [00:03<00:01,  1.03it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  2.11it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:03<00:00,  1.50it/s]
+/home/tahaluf/Desktop/Elashry/scdg_t2v/venv/lib/python3.12/site-packages/diffusers/pipelines/mochi/pipeline_mochi.py:423: FutureWarning: `enable_vae_tiling` is deprecated and will be removed in version 0.40.0. Calling `enable_vae_tiling()` on a `MochiPipeline` is deprecated and this method will be removed in a future version. Please use `pipe.vae.enable_tiling()`.
+  deprecate(
+   ✅ VAE tiling + model CPU offload enabled
+✅ Mochi loaded successfully
+
+[1/24] A01 (A/role-binding) - baseline
+     Prompt: John throws ball to Mary who catches and throws to David...
+   Generating: 'John throws ball to Mary who catches and throws to David...'
+  0%|          | 0/30 [00:00<?, ?it/s]  3%|▎         | 1/30 [02:54<1:24:26, 174.70s/it]  7%|▋         | 2/30 [03:04<36:21, 77.93s/it]    10%|█         | 3/30 [03:15<21:09, 47.01s/it] 13%|█▎        | 4/30 [03:25<14:04, 32.49s/it] 17%|█▋        | 5/30 [03:35<10:11, 24.46s/it] 20%|██        | 6/30 [03:45<07:50, 19.62s/it] 23%|██▎       | 7/30 [03:56<06:20, 16.55s/it] 27%|██▋       | 8/30 [04:06<05:19, 14.54s/it] 30%|███       | 9/30 [04:16<04:37, 13.21s/it] 33%|███▎      | 10/30 [04:26<04:06, 12.35s/it] 37%|███▋      | 11/30 [04:37<03:44, 11.80s/it] 40%|████      | 12/30 [04:48<03:26, 11.47s/it] 43%|████▎     | 13/30 [04:59<03:11, 11.29s/it] 47%|████▋     | 14/30 [05:10<02:58, 11.17s/it] 50%|█████     | 15/30 [05:21<02:47, 11.15s/it] 53%|█████▎    | 16/30 [05:32<02:36, 11.14s/it] 57%|█████▋    | 17/30 [05:43<02:25, 11.19s/it] 60%|██████    | 18/30 [05:54<02:14, 11.22s/it] 63%|██████▎   | 19/30 [06:06<02:04, 11.28s/it] 67%|██████▋   | 20/30 [06:17<01:53, 11.34s/it] 70%|███████   | 21/30 [06:29<01:42, 11.38s/it] 73%|███████▎  | 22/30 [06:40<01:30, 11.30s/it] 77%|███████▋  | 23/30 [06:51<01:18, 11.27s/it] 80%|████████  | 24/30 [07:02<01:07, 11.23s/it] 83%|████████▎ | 25/30 [07:13<00:56, 11.24s/it] 87%|████████▋ | 26/30 [07:24<00:44, 11.18s/it] 90%|█████████ | 27/30 [07:36<00:33, 11.19s/it] 93%|█████████▎| 28/30 [07:47<00:22, 11.19s/it] 97%|█████████▋| 29/30 [07:58<00:11, 11.17s/it]100%|██████████| 30/30 [08:09<00:00, 11.19s/it]100%|██████████| 30/30 [08:09<00:00, 16.32s/it]
+     ✅ Saved: A01_baseline.mp4 (37 frames, 659.4s)
+
+[2/24] A01 (A/role-binding) - scdg_enriched
+     Prompt: John propels a ball toward Mary in a smooth pass, who catches it gracefully and ...
+   Generating: 'John propels a ball toward Mary in a smooth pass, who catche...'
+  0%|          | 0/30 [00:00<?, ?it/s]  3%|▎         | 1/30 [00:40<19:31, 40.41s/it]  7%|▋         | 2/30 [00:50<10:33, 22.62s/it] 10%|█         | 3/30 [01:01<07:40, 17.06s/it] 13%|█▎        | 4/30 [01:11<06:18, 14.57s/it] 17%|█▋        | 5/30 [01:22<05:31, 13.27s/it] 20%|██        | 6/30 [01:33<05:01, 12.56s/it] 23%|██▎       | 7/30 [01:45<04:39, 12.15s/it] 27%|██▋       | 8/30 [01:56<04:22, 11.95s/it] 30%|███       | 9/30 [02:08<04:08, 11.82s/it] 33%|███▎      | 10/30 [02:19<03:53, 11.66s/it] 37%|███▋      | 11/30 [02:30<03:38, 11.52s/it] 40%|████      | 12/30 [02:42<03:25, 11.43s/it] 43%|████▎     | 13/30 [02:53<03:13, 11.38s/it] 47%|████▋     | 14/30 [03:04<03:01, 11.33s/it] 50%|█████     | 15/30 [03:15<02:49, 11.29s/it] 53%|█████▎    | 16/30 [03:26<02:37, 11.28s/it] 57%|█████▋    | 17/30 [03:38<02:26, 11.23s/it] 60%|██████    | 18/30 [03:49<02:14, 11.23s/it] 63%|██████▎   | 19/30 [04:00<02:03, 11.26s/it] 67%|██████▋   | 20/30 [04:11<01:52, 11.26s/it] 70%|███████   | 21/30 [04:23<01:41, 11.31s/it] 73%|███████▎  | 22/30 [04:34<01:30, 11.31s/it] 77%|███████▋  | 23/30 [04:45<01:19, 11.31s/it] 80%|████████  | 24/30 [04:57<01:07, 11.30s/it] 83%|████████▎ | 25/30 [05:08<00:56, 11.32s/it] 87%|████████▋ | 26/30 [05:20<00:45, 11.36s/it] 90%|█████████ | 27/30 [05:31<00:34, 11.39s/it] 93%|█████████▎| 28/30 [05:43<00:22, 11.43s/it] 97%|█████████▋| 29/30 [05:54<00:11, 11.40s/it]100%|██████████| 30/30 [06:05<00:00, 11.43s/it]100%|██████████| 30/30 [06:05<00:00, 12.19s/it]
+     ✅ Saved: A01_scdg_enriched.mp4 (37 frames, 444.4s)
+
+[3/24] A02 (A/role-binding) - baseline
+     Prompt: Mary passes book to John who reads it...
+   Generating: 'Mary passes book to John who reads it...'
+  0%|          | 0/30 [00:00<?, ?it/s]  3%|▎         | 1/30 [00:27<13:16, 27.48s/it]  7%|▋         | 2/30 [00:37<08:04, 17.29s/it] 10%|█         | 3/30 [00:48<06:25, 14.27s/it] 13%|█▎        | 4/30 [00:59<05:37, 12.99s/it] 17%|█▋        | 5/30 [01:10<05:07, 12.31s/it] 20%|██        | 6/30 [01:21<04:47, 11.99s/it] 23%|██▎       | 7/30 [01:33<04:31, 11.82s/it] 27%|██▋       | 8/30 [01:44<04:16, 11.64s/it] 30%|███       | 9/30 [01:55<04:02, 11.56s/it] 33%|███▎      | 10/30 [02:07<03:49, 11.46s/it] 37%|███▋      | 11/30 [02:18<03:36, 11.41s/it] 40%|████      | 12/30 [02:29<03:25, 11.40s/it] 43%|████▎     | 13/30 [02:41<03:12, 11.34s/it] 47%|████▋     | 14/30 [02:52<03:01, 11.32s/it] 50%|█████     | 15/30 [03:03<02:49, 11.33s/it] 53%|█████▎    | 16/30 [03:14<02:38, 11.32s/it] 57%|█████▋    | 17/30 [03:26<02:27, 11.35s/it] 60%|██████    | 18/30 [03:37<02:16, 11.37s/it] 63%|██████▎   | 19/30 [03:49<02:05, 11.36s/it] 67%|██████▋   | 20/30 [04:00<01:53, 11.36s/it] 70%|███████   | 21/30 [04:11<01:42, 11.33s/it] 73%|███████▎  | 22/30 [04:23<01:30, 11.34s/it] 77%|███████▋  | 23/30 [04:34<01:19, 11.33s/it] 80%|████████  | 24/30 [04:45<01:07, 11.31s/it] 83%|████████▎ | 25/30 [04:57<00:56, 11.34s/it] 87%|████████▋ | 26/30 [05:08<00:45, 11.38s/it] 90%|█████████ | 27/30 [05:19<00:34, 11.39s/it] 93%|█████████▎| 28/30 [05:31<00:22, 11.39s/it] 97%|█████████▋| 29/30 [05:42<00:11, 11.39s/it]100%|██████████| 30/30 [05:54<00:00, 11.39s/it]100%|██████████| 30/30 [05:54<00:00, 11.81s/it]
+     ✅ Saved: A02_baseline.mp4 (37 frames, 408.5s)
+
+[4/24] A02 (A/role-binding) - scdg_enriched
+     Prompt: Mary hands the book to John with deliberate care, who accepts it and settles in ...
+   Generating: 'Mary hands the book to John with deliberate care, who accept...'
+  0%|          | 0/30 [00:00<?, ?it/s]  3%|▎         | 1/30 [00:26<13:02, 26.99s/it]  7%|▋         | 2/30 [00:37<07:58, 17.09s/it] 10%|█         | 3/30 [00:47<06:20, 14.09s/it] 13%|█▎        | 4/30 [00:58<05:34, 12.86s/it] 17%|█▋        | 5/30 [01:09<05:06, 12.25s/it] 20%|██        | 6/30 [01:21<04:47, 11.97s/it] 23%|██▎       | 7/30 [01:32<04:31, 11.78s/it] 27%|██▋       | 8/30 [01:44<04:16, 11.67s/it] 30%|███       | 9/30 [01:55<04:02, 11.56s/it] 33%|███▎      | 10/30 [02:06<03:49, 11.48s/it] 37%|███▋      | 11/30 [02:18<03:37, 11.45s/it] 40%|████      | 12/30 [02:29<03:26, 11.45s/it] 43%|████▎     | 13/30 [02:40<03:14, 11.42s/it] 47%|████▋     | 14/30 [02:52<03:02, 11.41s/it] 50%|█████     | 15/30 [03:03<02:51, 11.41s/it] 53%|█████▎    | 16/30 [03:15<02:40, 11.43s/it] 57%|█████▋    | 17/30 [03:26<02:28, 11.45s/it] 60%|██████    | 18/30 [03:38<02:17, 11.43s/it] 63%|██████▎   | 19/30 [03:49<02:05, 11.45s/it] 67%|██████▋   | 20/30 [04:00<01:54, 11.44s/it] 70%|███████   | 21/30 [04:12<01:42, 11.44s/it] 73%|███████▎  | 22/30 [04:23<01:31, 11.47s/it] 77%|███████▋  | 23/30 [04:35<01:20, 11.50s/it] 80%|████████  | 24/30 [04:47<01:09, 11.52s/it] 83%|████████▎ | 25/30 [04:58<00:57, 11.51s/it] 87%|████████▋ | 26/30 [05:10<00:46, 11.53s/it] 90%|█████████ | 27/30 [05:21<00:34, 11.54s/it] 93%|█████████▎| 28/30 [05:33<00:22, 11.49s/it] 97%|█████████▋| 29/30 [05:44<00:11, 11.53s/it]100%|██████████| 30/30 [05:56<00:00, 11.51s/it]100%|██████████| 30/30 [05:56<00:00, 11.87s/it]
+     ✅ Saved: A02_scdg_enriched.mp4 (37 frames, 410.3s)
+
+[5/24] A03 (A/role-binding) - baseline
+     Prompt: Alice gives Bob a pen. Bob writes and gives it back...
+   Generating: 'Alice gives Bob a pen. Bob writes and gives it back...'
+  0%|          | 0/30 [00:00<?, ?it/s]  3%|▎         | 1/30 [00:27<13:06, 27.12s/it]  7%|▋         | 2/30 [00:37<08:01, 17.19s/it] 10%|█         | 3/30 [00:48<06:26, 14.30s/it] 13%|█▎        | 4/30 [00:59<05:40, 13.08s/it]                                                                                                      

@@ -1,0 +1,74 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+████████████████████████████████████████████████████████████
+  SCDG-T2V Real Video Generation
+  Mode: real model
+  Device: cpu  |  Test cases: 3
+████████████████████████████████████████████████████████████
+
+============================================================
+  Running A/B scoring
+============================================================
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 7297.15it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 10290.20it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 8170.46it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+DEBUG: Fetching embedding for: ATRANS...
+DEBUG: Fetching embedding for: John gives Mary a bo...
+DEBUG: Fetching embedding for: ATRANS...
+DEBUG: Fetching embedding for: A man and a woman....
+DEBUG: Fetching embedding for: PTRANS...
+DEBUG: Fetching embedding for: Alice runs to the pa...
+DEBUG: Fetching embedding for: PTRANS...
+DEBUG: Fetching embedding for: A woman running....
+DEBUG: Fetching embedding for: GRASP...
+DEBUG: Fetching embedding for: Bob grabs the key....
+DEBUG: Fetching embedding for: GRASP...
+DEBUG: Fetching embedding for: A person reaching....
+
+████████████████████████████████████████████████████████████████████████
+  SCDG-T2V  A/B  Test  Report
+  Baseline (raw prompt) vs SCDG-T2V (structured conditioning)
+████████████████████████████████████████████████████████████████████████
+
+  ID    Cat             Prim      SRPS_B  SRPS_S  ΔSRPS   CLIP_B  CLIP_S  Verdict
+  ────────────────────────────────────────────────────────────────────
+  REAL-01  real            UNKNOWN    0.000   0.000  →0.000   0.236   0.242  SMALL GAIN
+  REAL-02  real            UNKNOWN    0.000   0.000  →0.000   0.098   0.121  SMALL GAIN
+  REAL-03  real            UNKNOWN    0.000   0.000  →0.000   0.434   0.441  SMALL GAIN
+
+  ────────────────────────────────────────────────────────────────────
+  AVERAGE                        0.000   0.000  +0.000   0.256   0.268
+
+  Summary
+    SRPS improvement  : +0.000  (0.000 → 0.000)
+    CLIP improvement  : +0.012  (0.256 → 0.268)
+    Prompt enrichment : 1.00x richer on average
+    Avg role slots    : 0.0 / 6 filled
+    Large gains (Δ≥0.3): 0/3 tests
+    Regressions       : 0/3 tests
+████████████████████████████████████████████████████████████████████████
+
+[ab_test] Results saved → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/real_ab.json
+
+  Results saved → /home/tahaluf/Desktop/Elashry/scdg_t2v/output/real_ab.json

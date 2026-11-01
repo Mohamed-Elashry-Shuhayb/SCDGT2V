@@ -1,0 +1,210 @@
+⏳ Loading Qwen/Qwen2.5-VL-7B-Instruct ...
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 5828.66it/s]
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 1/729 [00:17<3:36:06, 17.81s/it]Loading weights:   1%|          | 4/729 [00:18<44:31,  3.69s/it]  Loading weights:   1%|          | 5/729 [00:19<32:29,  2.69s/it]Loading weights:   2%|▏         | 12/729 [00:19<08:52,  1.35it/s]Loading weights:   2%|▏         | 16/729 [00:24<11:25,  1.04it/s]Loading weights:   4%|▍         | 29/729 [00:25<04:44,  2.46it/s]Loading weights:   4%|▍         | 30/729 [00:27<05:18,  2.19it/s]Loading weights:   5%|▍         | 34/729 [00:27<04:03,  2.85it/s]Loading weights:   5%|▍         | 36/729 [00:27<03:35,  3.21it/s]Loading weights:   5%|▌         | 40/729 [00:27<02:32,  4.53it/s]Loading weights:   6%|▌         | 42/729 [00:27<02:12,  5.19it/s]Loading weights:   6%|▋         | 46/729 [00:27<01:39,  6.85it/s]Loading weights:   7%|▋         | 48/729 [00:28<01:34,  7.23it/s]Loading weights:   7%|▋         | 50/729 [00:29<02:43,  4.15it/s]Loading weights:   7%|▋         | 54/729 [00:29<01:48,  6.22it/s]Loading weights:   8%|▊         | 58/729 [00:29<01:23,  8.02it/s]Loading weights:   8%|▊         | 60/729 [00:30<01:25,  7.86it/s]Loading weights:   9%|▉         | 64/729 [00:32<03:22,  3.28it/s]Loading weights:   9%|▉         | 66/729 [00:40<11:55,  1.08s/it]Loading weights:   9%|▉         | 67/729 [00:42<12:35,  1.14s/it]Loading weights:  13%|█▎        | 93/729 [00:47<04:03,  2.61it/s]Loading weights:  16%|█▌        | 118/729 [00:55<03:21,  3.04it/s]Loading weights:  18%|█▊        | 130/729 [00:58<03:08,  3.17it/s]Loading weights:  21%|██▏       | 156/729 [00:58<01:41,  5.66it/s]Loading weights:  22%|██▏       | 160/729 [01:00<02:00,  4.71it/s]Loading weights:  22%|██▏       | 163/729 [01:14<05:30,  1.71it/s]Loading weights:  29%|██▉       | 213/729 [01:14<01:38,  5.21it/s]Loading weights:  30%|███       | 221/729 [01:17<01:54,  4.42it/s]Loading weights:  31%|███       | 227/729 [01:21<02:12,  3.80it/s]Loading weights:  32%|███▏      | 234/729 [01:22<02:00,  4.11it/s]Loading weights:  33%|███▎      | 237/729 [01:29<03:42,  2.21it/s]Loading weights:  36%|███▌      | 259/729 [01:30<01:59,  3.95it/s]Loading weights:  38%|███▊      | 274/729 [01:32<01:33,  4.87it/s]Loading weights:  38%|███▊      | 274/729 [01:48<01:33,  4.87it/s]Loading weights:  39%|███▊      | 281/729 [01:48<04:22,  1.71it/s]Loading weights:  46%|████▌     | 334/729 [01:48<01:19,  4.96it/s]Loading weights:  47%|████▋     | 345/729 [01:49<01:10,  5.47it/s]Loading weights:  50%|█████     | 368/729 [01:50<00:47,  7.68it/s]Loading weights:  54%|█████▎    | 391/729 [01:50<00:32, 10.49it/s]Loading weights:  54%|█████▍    | 397/729 [01:50<00:29, 11.34it/s]Loading weights:  58%|█████▊    | 420/729 [01:50<00:17, 17.25it/s]Loading weights:  59%|█████▉    | 429/729 [01:52<00:25, 11.88it/s]Loading weights:  63%|██████▎   | 461/729 [01:52<00:12, 21.32it/s]Loading weights:  70%|███████   | 513/729 [01:53<00:05, 41.11it/s]Loading weights:  73%|███████▎  | 531/729 [01:53<00:05, 36.45it/s]Loading weights:  75%|███████▍  | 546/729 [01:54<00:04, 41.76it/s]Loading weights:  77%|███████▋  | 559/729 [01:55<00:05, 29.02it/s]Loading weights:  81%|████████  | 587/729 [01:55<00:04, 32.29it/s]Loading weights:  84%|████████▍ | 611/729 [01:56<00:03, 35.50it/s]Loading weights:  86%|████████▋ | 630/729 [01:56<00:02, 40.86it/s]Loading weights:  89%|████████▉ | 649/729 [01:56<00:01, 51.06it/s]Loading weights:  90%|█████████ | 659/729 [01:56<00:01, 49.79it/s]Loading weights:  91%|█████████▏| 667/729 [01:57<00:02, 26.03it/s]Loading weights:  96%|█████████▋| 703/729 [01:58<00:00, 48.98it/s]Loading weights:  98%|█████████▊| 717/729 [01:58<00:00, 51.55it/s]Loading weights: 100%|██████████| 729/729 [01:59<00:00, 32.99it/s]Loading weights: 100%|██████████| 729/729 [01:59<00:00,  6.12it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+✅ Qwen2.5-VL loaded
+  LTX-Video        A01 baseline      -> 1.0
+  LTX-Video        A01 scdg_enriched -> 0.0
+  LTX-Video        A02 baseline      -> 0.5
+  LTX-Video        A02 scdg_enriched -> 0.75
+  LTX-Video        A03 baseline      -> 0.8333333333333334
+  LTX-Video        A03 scdg_enriched -> 0.6666666666666666
+  LTX-Video        A04 baseline      -> None
+  LTX-Video        A04 scdg_enriched -> 0.5
+  LTX-Video        B01 baseline      -> None
+  LTX-Video        B01 scdg_enriched -> 0.875
+  LTX-Video        B02 baseline      -> None
+  LTX-Video        B02 scdg_enriched -> 0.25
+  LTX-Video        B03 baseline      -> 0.6666666666666666
+  LTX-Video        B03 scdg_enriched -> 1.0
+  LTX-Video        B04 baseline      -> 0.0
+  LTX-Video        B04 scdg_enriched -> 0.0
+  LTX-Video        C01 baseline      -> 0.0
+  LTX-Video        C01 scdg_enriched -> 1.0
+  LTX-Video        C02 baseline      -> None
+  LTX-Video        C02 scdg_enriched -> 1.0
+  LTX-Video        C03 baseline      -> None
+  LTX-Video        C03 scdg_enriched -> 0.5
+  LTX-Video        C05 baseline      -> 1.0
+  LTX-Video        C05 scdg_enriched -> 1.0
+  HunyuanVideo     A01 baseline      -> 1.0
+  HunyuanVideo     A01 scdg_enriched -> 1.0
+  HunyuanVideo     A02 baseline      -> 0.75
+  HunyuanVideo     A02 scdg_enriched -> 0.75
+  HunyuanVideo     A03 baseline      -> 1.0
+  HunyuanVideo     A03 scdg_enriched -> 1.0
+  HunyuanVideo     A04 baseline      -> 1.0
+  HunyuanVideo     A04 scdg_enriched -> 1.0
+  HunyuanVideo     B01 baseline      -> 0.875
+  HunyuanVideo     B01 scdg_enriched -> 0.875
+  HunyuanVideo     B02 baseline      -> 0.0
+  HunyuanVideo     B02 scdg_enriched -> 0.0
+  HunyuanVideo     B03 baseline      -> 1.0
+  HunyuanVideo     B03 scdg_enriched -> 1.0
+  HunyuanVideo     B04 baseline      -> 1.0
+  HunyuanVideo     B04 scdg_enriched -> 1.0
+  HunyuanVideo     C01 baseline      -> 1.0
+  HunyuanVideo     C01 scdg_enriched -> 1.0
+  HunyuanVideo     C02 baseline      -> 1.0
+  HunyuanVideo     C02 scdg_enriched -> 1.0
+  HunyuanVideo     C03 baseline      -> 1.0
+  HunyuanVideo     C03 scdg_enriched -> 1.0
+  HunyuanVideo     C05 baseline      -> 1.0
+  HunyuanVideo     C05 scdg_enriched -> 1.0
+  CogVideoX_5B     A01 baseline      -> 0.0
+  CogVideoX_5B     A01 scdg_enriched -> 1.0
+  CogVideoX_5B     A02 baseline      -> None
+  CogVideoX_5B     A02 scdg_enriched -> None
+  CogVideoX_5B     A03 baseline      -> None
+  CogVideoX_5B     A03 scdg_enriched -> None
+  CogVideoX_5B     A04 baseline      -> 0.0
+  CogVideoX_5B     A04 scdg_enriched -> 0.0
+  CogVideoX_5B     B01 baseline      -> 0.75
+  CogVideoX_5B     B01 scdg_enriched -> 0.625
+  CogVideoX_5B     B02 baseline      -> None
+  CogVideoX_5B     B02 scdg_enriched -> None
+  CogVideoX_5B     B03 baseline      -> None
+  CogVideoX_5B     B03 scdg_enriched -> None
+  CogVideoX_5B     B04 baseline      -> 0.0
+  CogVideoX_5B     B04 scdg_enriched -> 0.0
+  CogVideoX_5B     C01 baseline      -> 0.5
+  CogVideoX_5B     C01 scdg_enriched -> 0.5
+  CogVideoX_5B     C02 baseline      -> None
+  CogVideoX_5B     C02 scdg_enriched -> None
+  CogVideoX_5B     C03 baseline      -> None
+  CogVideoX_5B     C03 scdg_enriched -> None
+  CogVideoX_5B     C05 baseline      -> 1.0
+  CogVideoX_5B     C05 scdg_enriched -> 1.0
+  Mochi            A01 baseline      -> 0.0
+  Mochi            A01 scdg_enriched -> 0.0
+  Mochi            A02 baseline      -> 0.75
+  Mochi            A02 scdg_enriched -> 0.5
+  Mochi            A03 baseline      -> 0.8333333333333334
+  Mochi            A03 scdg_enriched -> 1.0
+  Mochi            A04 baseline      -> 1.0
+  Mochi            A04 scdg_enriched -> 0.75
+  Mochi            B01 baseline      -> 0.625
+  Mochi            B01 scdg_enriched -> 0.875
+  Mochi            B02 baseline      -> 0.25
+  Mochi            B02 scdg_enriched -> 0.375
+  Mochi            B03 baseline      -> 0.3333333333333333
+  Mochi            B03 scdg_enriched -> 0.6666666666666666
+  Mochi            B04 baseline      -> 0.25
+  Mochi            B04 scdg_enriched -> 0.375
+  Mochi            C01 baseline      -> 0.0
+  Mochi            C01 scdg_enriched -> 1.0
+  Mochi            C02 baseline      -> 1.0
+  Mochi            C02 scdg_enriched -> 1.0
+  Mochi            C03 baseline      -> 1.0
+  Mochi            C03 scdg_enriched -> 1.0
+  Mochi            C05 baseline      -> 1.0
+  Mochi            C05 scdg_enriched -> 1.0
+  Wan2.1-1.3B      A01 baseline      -> 0.0
+  Wan2.1-1.3B      A01 scdg_enriched -> 0.0
+  Wan2.1-1.3B      A02 baseline      -> 1.0
+  Wan2.1-1.3B      A02 scdg_enriched -> 0.0
+  Wan2.1-1.3B      A03 baseline      -> 1.0
+  Wan2.1-1.3B      A03 scdg_enriched -> 1.0
+  Wan2.1-1.3B      A04 baseline      -> 1.0
+  Wan2.1-1.3B      A04 scdg_enriched -> 0.75
+  Wan2.1-1.3B      B01 baseline      -> 0.625
+  Wan2.1-1.3B      B01 scdg_enriched -> 1.0
+  Wan2.1-1.3B      B02 baseline      -> 0.875
+  Wan2.1-1.3B      B02 scdg_enriched -> 0.875
+  Wan2.1-1.3B      B03 baseline      -> 0.6666666666666666
+  Wan2.1-1.3B      B03 scdg_enriched -> 0.8333333333333334
+  Wan2.1-1.3B      B04 baseline      -> 0.0
+  Wan2.1-1.3B      B04 scdg_enriched -> 0.25
+  Wan2.1-1.3B      C01 baseline      -> 0.0
+  Wan2.1-1.3B      C01 scdg_enriched -> 1.0
+  Wan2.1-1.3B      C02 baseline      -> 0.5
+  Wan2.1-1.3B      C02 scdg_enriched -> 1.0
+  Wan2.1-1.3B      C03 baseline      -> 1.0
+  Wan2.1-1.3B      C03 scdg_enriched -> 1.0
+  Wan2.1-1.3B      C05 baseline      -> 1.0
+  Wan2.1-1.3B      C05 scdg_enriched -> 1.0
+  Wan2.2-TI2V-5B   A01 baseline      -> 0.0
+  Wan2.2-TI2V-5B   A01 scdg_enriched -> 1.0
+  Wan2.2-TI2V-5B   A02 baseline      -> 0.5
+  Wan2.2-TI2V-5B   A02 scdg_enriched -> 0.0
+  Wan2.2-TI2V-5B   A03 baseline      -> 0.0
+  Wan2.2-TI2V-5B   A03 scdg_enriched -> 0.3333333333333333
+  Wan2.2-TI2V-5B   A04 baseline      -> 0.5
+  Wan2.2-TI2V-5B   A04 scdg_enriched -> 0.5
+  Wan2.2-TI2V-5B   B01 baseline      -> 0.0
+  Wan2.2-TI2V-5B   B01 scdg_enriched -> 0.5
+  Wan2.2-TI2V-5B   B02 baseline      -> 0.875
+  Wan2.2-TI2V-5B   B02 scdg_enriched -> 0.25
+  Wan2.2-TI2V-5B   B03 baseline      -> 1.0
+  Wan2.2-TI2V-5B   B03 scdg_enriched -> 0.8333333333333334
+  Wan2.2-TI2V-5B   B04 baseline      -> 0.625
+  Wan2.2-TI2V-5B   B04 scdg_enriched -> 0.375
+  Wan2.2-TI2V-5B   C01 baseline      -> None
+  Wan2.2-TI2V-5B   C01 scdg_enriched -> 0.75
+  Wan2.2-TI2V-5B   C02 baseline      -> None
+  Wan2.2-TI2V-5B   C02 scdg_enriched -> 1.0
+  Wan2.2-TI2V-5B   C03 baseline      -> 1.0
+  Wan2.2-TI2V-5B   C03 scdg_enriched -> 0.5
+  Wan2.2-TI2V-5B   C05 baseline      -> None
+  Wan2.2-TI2V-5B   C05 scdg_enriched -> 1.0
+  Wan2.2-A14B      A01 baseline      -> 1.0
+  Wan2.2-A14B      A01 scdg_enriched -> 0.0
+  Wan2.2-A14B      A02 baseline      -> 0.5
+  Wan2.2-A14B      A02 scdg_enriched -> 1.0
+  Wan2.2-A14B      A03 baseline      -> 1.0
+  Wan2.2-A14B      A03 scdg_enriched -> 1.0
+  Wan2.2-A14B      A04 baseline      -> 0.5
+  Wan2.2-A14B      A04 scdg_enriched -> 1.0
+  Wan2.2-A14B      B01 baseline      -> 0.75
+  Wan2.2-A14B      B01 scdg_enriched -> 0.625
+  Wan2.2-A14B      B02 baseline      -> 0.875
+  Wan2.2-A14B      B02 scdg_enriched -> 0.875
+  Wan2.2-A14B      B03 baseline      -> 1.0
+  Wan2.2-A14B      B03 scdg_enriched -> 1.0
+  Wan2.2-A14B      B04 baseline      -> 0.75
+  Wan2.2-A14B      B04 scdg_enriched -> 0.375
+  Wan2.2-A14B      C01 baseline      -> None
+  Wan2.2-A14B      C01 scdg_enriched -> 1.0
+  Wan2.2-A14B      C02 baseline      -> 0.5
+  Wan2.2-A14B      C02 scdg_enriched -> 1.0
+  Wan2.2-A14B      C03 baseline      -> 1.0
+  Wan2.2-A14B      C03 scdg_enriched -> 1.0
+  Wan2.2-A14B      C05 baseline      -> 0.0
+  Wan2.2-A14B      C05 scdg_enriched -> 1.0
+  LTX-2            A01 baseline      -> 0.0
+  LTX-2            A01 scdg_enriched -> 1.0
+  LTX-2            A02 baseline      -> 0.5
+  LTX-2            A02 scdg_enriched -> 1.0
+  LTX-2            A03 baseline      -> 0.3333333333333333
+  LTX-2            A03 scdg_enriched -> 1.0
+  LTX-2            A04 baseline      -> 0.5
+  LTX-2            A04 scdg_enriched -> 0.5
+  LTX-2            B01 baseline      -> 0.25
+  LTX-2            B01 scdg_enriched -> 0.875
+  LTX-2            B02 baseline      -> 0.875
+  LTX-2            B02 scdg_enriched -> 0.25
+  LTX-2            B03 baseline      -> 0.3333333333333333
+  LTX-2            B03 scdg_enriched -> 1.0
+  LTX-2            B04 baseline      -> 0.375
+  LTX-2            B04 scdg_enriched -> 0.5
+  LTX-2            C01 baseline      -> 0.75
+  LTX-2            C01 scdg_enriched -> 1.0
+  LTX-2            C02 baseline      -> 0.75
+  LTX-2            C02 scdg_enriched -> 1.0
+  LTX-2            C03 baseline      -> 1.0
+  LTX-2            C03 scdg_enriched -> 1.0
+  LTX-2            C05 baseline      -> None
+  LTX-2            C05 scdg_enriched -> 1.0
+
+✅ Saved -> exp2_outputs/mllm_scores.json
+
+=== SCDG vs baseline (role-preservation, higher=better) ===
+  LTX-Video        baseline=0.5714285714285714 scdg=0.6284722222222222 delta=+0.057
+  HunyuanVideo     baseline=0.8854166666666666 scdg=0.8854166666666666 delta=+0.0
+  CogVideoX_5B     baseline=0.375 scdg=0.5208333333333334 delta=+0.146
+  Mochi            baseline=0.5868055555555556 scdg=0.7118055555555555 delta=+0.125
+  Wan2.1-1.3B      baseline=0.638888888888889 scdg=0.7256944444444445 delta=+0.087
+  Wan2.2-TI2V-5B   baseline=0.5 scdg=0.5868055555555556 delta=+0.087
+  Wan2.2-A14B      baseline=0.7159090909090909 scdg=0.8229166666666666 delta=+0.107
+  LTX-2            baseline=0.5151515151515151 scdg=0.84375 delta=+0.329

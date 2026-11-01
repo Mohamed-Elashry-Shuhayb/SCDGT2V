@@ -1,0 +1,6 @@
+[queue] waiting for Mochi to finish...
+[queue] Mochi done. Starting Wan runs...
+==================== WAN_MODEL=2.1-1.3B ====================
+run_exp2_wan_queue.sh: line 11: 560670 Killed                  WAN_MODEL=$KEY python3 exp2_local_ab_wan.py > "exp2_wan_${KEY}.log" 2>&1
+[queue] finished 2.1-1.3B (mp4: 0)
+==================== WAN_MODEL=2.2-TI2V-5B ====================

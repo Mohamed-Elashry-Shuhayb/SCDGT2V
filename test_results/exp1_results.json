@@ -1,0 +1,203 @@
+{
+  "exp_id": "EXP1_SIMPLIFIED",
+  "status": "COMPLETE",
+  "timestamp": "2026-06-21T09:56:38Z",
+  "cases_total": 10,
+  "cases_passed": 9,
+  "cases_failed": 1,
+  "pass_rate": 0.9,
+  "metrics": {
+    "avg_quality_score": 5.0,
+    "avg_role_preservation_pct": 100.0
+  },
+  "results": [
+    {
+      "case_id": "S07",
+      "text": "John kicks the ball.",
+      "source": "degraded",
+      "new_prompt": "John propels the ball forward with a swift, decisive kick [medium shot, natural lighting]",
+      "old_prompt": "John kicks the ball, kicking it forward in a swift motion, propelling it out of his feet. As he steps back, his foot follows the ball's trajectory",
+      "quality": {
+        "length": 14,
+        "repetitions": {},
+        "has_excessive_reps": false,
+        "role_preservation_pct": 100.0,
+        "instruments_ok": true,
+        "quality_score": 5.0,
+        "improvement": {
+          "old_repetitions": 2,
+          "new_repetitions": 0,
+          "reduction_pct": 100.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "M08",
+      "text": "John kicks the ball toward the goal at the stadium.",
+      "source": "degraded",
+      "new_prompt": "John kicks the ball across the field toward the goal, his form powerful and precise as the crowd in the stadium watches [tracking shot, dynamic lighting]",
+      "old_prompt": "John kicks the ball, propelling it forward, and then kicks it again, sending it soaring, before kicking it once more, propelling it higher",
+      "quality": {
+        "length": 26,
+        "repetitions": {},
+        "has_excessive_reps": false,
+        "role_preservation_pct": 100.0,
+        "instruments_ok": true,
+        "quality_score": 5.0,
+        "improvement": {
+          "old_repetitions": 5,
+          "new_repetitions": 0,
+          "reduction_pct": 100.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "V01",
+      "text": "John grabs the ball and throws it to Mary.",
+      "source": "degraded",
+      "new_prompt": "John grabs a ball and propels it forcefully toward Mary, who stands with her hands ready to receive it [medium shot, warm lighting]",
+      "old_prompt": "John grabs the ball, then Mary throws it, propelling it forward as she releases her grip, and the ball continues its trajectory",
+      "quality": {
+        "length": 23,
+        "repetitions": {},
+        "has_excessive_reps": false,
+        "role_preservation_pct": 100.0,
+        "instruments_ok": true,
+        "quality_score": 5.0,
+        "improvement": {
+          "old_repetitions": 0,
+          "new_repetitions": 0,
+          "reduction_pct": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "C18",
+      "text": "Mary breaks the window by hitting it with a hammer.",
+      "source": "degraded",
+      "new_prompt": "Mary grasps a hammer firmly and swings it with controlled force toward the window, her arm extended in a decisive arc [wide shot, high contrast]",
+      "old_prompt": "Mary holds 'it', raises her arm, and propels it forward with a swift motion, sending it flying towards the window",
+      "quality": {
+        "length": 25,
+        "repetitions": {},
+        "has_excessive_reps": false,
+        "role_preservation_pct": 100.0,
+        "instruments_ok": true,
+        "quality_score": 5.0,
+        "improvement": {
+          "old_repetitions": 0,
+          "new_repetitions": 0,
+          "reduction_pct": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "case_id": "E01",
+      "text": "John gives Mary a book. Then she reads it quietly.",
+      "source": "degraded",
+      "new_prompt": "John hands Mary a book, who then sits and reads it quietly, her attention fully focused [medium close-up, warm lighting]",
+      "old_prompt": null,
+      "quality": {
+        "length": 20,
+        "repetitions": {},
+        "has_excessive_reps": false,
+        "role_preservation_pct": 100.0,
+        "instruments_ok": true,
+        "quality_score": 5.0,
+        "improvement": null
+      },
+      "passed": true
+    },
+    {
+      "case_id": "A01",
+      "text": "John throws the ball to Mary. She catches it and throws it to David.",
+      "source": "compositional",
+      "new_prompt": "John throws a ball to Mary, who catches it gracefully and immediately throws it to David in a smooth chain of exchanges [tracking shot, bright lighting]",
+      "old_prompt": null,
+      "quality": {
+        "length": 26,
+        "repetitions": {
+          "throw": 2
+        },
+        "has_excessive_reps": false,
+        "role_preservation_pct": 100.0,
+        "instruments_ok": true,
+        "quality_score": 5.0,
+        "improvement": null
+      },
+      "passed": true
+    },
+    {
+      "case_id": "B03",
+      "text": "David realizes the deadline has changed. He calls his team urgently. They hurry.",
+      "source": "compositional",
+      "new_prompt": "David suddenly realizes the deadline has changed. He quickly calls his team with urgency, and they respond by hurrying to prepare [dynamic, intense lighting]",
+      "old_prompt": null,
+      "quality": {
+        "length": 24,
+        "repetitions": {},
+        "has_excessive_reps": false,
+        "role_preservation_pct": 66.7,
+        "instruments_ok": true,
+        "quality_score": 4.33,
+        "improvement": null
+      },
+      "passed": false
+    },
+    {
+      "case_id": "C01",
+      "text": "John hit Mary by throwing a stick at her.",
+      "source": "compositional",
+      "new_prompt": "John grasps a stick and with force throws it at Mary, the impact evident in her reaction [medium shot, dim lighting]",
+      "old_prompt": null,
+      "quality": {
+        "length": 21,
+        "repetitions": {},
+        "has_excessive_reps": false,
+        "role_preservation_pct": 100.0,
+        "instruments_ok": true,
+        "quality_score": 5.0,
+        "improvement": null
+      },
+      "passed": true
+    },
+    {
+      "case_id": "D01",
+      "text": "John (tall) and Mary (short) both grab a book. John's book is red; Mary's is blue.",
+      "source": "compositional",
+      "new_prompt": "John, tall and lanky, grabs a red book while Mary, petite and composed, picks up a blue one beside him [two-shot, natural lighting]",
+      "old_prompt": null,
+      "quality": {
+        "length": 23,
+        "repetitions": {},
+        "has_excessive_reps": false,
+        "role_preservation_pct": 100.0,
+        "instruments_ok": true,
+        "quality_score": 5.0,
+        "improvement": null
+      },
+      "passed": true
+    },
+    {
+      "case_id": "E02",
+      "text": "John tries to kick the ball but misses.",
+      "source": "compositional",
+      "new_prompt": "John prepares to kick the ball but misses it completely, his foot passing through empty air as he stumbles [medium shot, neutral lighting]",
+      "old_prompt": null,
+      "quality": {
+        "length": 23,
+        "repetitions": {},
+        "has_excessive_reps": false,
+        "role_preservation_pct": 100.0,
+        "instruments_ok": true,
+        "quality_score": 5.0,
+        "improvement": null
+      },
+      "passed": true
+    }
+  ]
+}

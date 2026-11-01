@@ -1,0 +1,218 @@
+
+██████████████████████████████████████████████████████████████████████
+  SCDG-T2V Parser Comparison: v1 (regex) vs v2 (spaCy)
+██████████████████████████████████████████████████████████████████████
+
+── ORIGINAL TEST CASES (both should pass) ──
+
+══════════════════════════════════════════════════════════════════════
+  v1 (regex) — Original Tests
+══════════════════════════════════════════════════════════════════════
+
+  ✓ ATRANS — Simple
+    Input: John gives Mary a book in the kitchen.
+    → GRASP/hand [instr] → actor=John, obj=book, recip=Mary
+    → ATRANS [instr] → actor=John, obj=book, recip=Mary
+    → PTRANS → actor=John, obj=book, recip=Mary
+
+  ✓ PTRANS — Movement
+    Input: Mary runs quickly to the park.
+    → MOVE/legs [instr] → actor=Mary, manner=quickly, motive=park
+    → PTRANS → actor=Mary, manner=quickly, motive=park
+
+  ✓ MTRANS — Comm
+    Input: David tells Alice about the meeting urgently.
+    → SPEAK [instr] → actor=David, obj=about the meeting, recip=Alice, manner=urgently
+    → MTRANS → actor=David, obj=about the meeting, recip=Alice, manner=urgently
+
+  ✓ PROPEL — Force
+    Input: John kicks the ball toward the goal.
+    → MOVE/foot [instr] → actor=John, obj=ball toward the goal
+    → PROPEL [instr] → actor=John, obj=ball toward the goal
+    → PTRANS → actor=John, obj=ball toward the goal
+
+  ✓ INGEST — Eating
+    Input: Alice eats the food slowly at the table.
+    → GRASP/hand [instr] → actor=Alice, obj=food table, manner=slowly
+    → MOVE/jaw [instr] → actor=Alice, obj=food table, manner=slowly
+    → INGEST → actor=Alice, obj=food table, manner=slowly
+
+  ✓ GRASP — Manipulation
+    Input: John grabs the key from the bag.
+    → MOVE/hand [instr] → actor=John, obj=key from the bag
+    → GRASP → actor=John, obj=key from the bag
+
+  ✓ ATTEND — Perception
+    Input: Mary watches the game carefully.
+    → ATTEND/eyes [instr] → actor=Mary, obj=game, manner=carefully
+    → MTRANS → actor=Mary, obj=game, manner=carefully
+
+  ✓ SPEAK — Utterance
+    Input: David whispers to Mary in the library.
+    → SPEAK [instr] → actor=David, motive=Mary in the library
+    → MTRANS → actor=David, motive=Mary in the library
+
+  ✓ Multi-event
+    Input: John gives Mary a book. Then she reads it quietly in the library.
+    → GRASP/hand [instr] → actor=John, obj=book, recip=Mary
+    → ATRANS [instr] → actor=John, obj=book, recip=Mary
+    → PTRANS → actor=John, obj=book, recip=Mary
+    → ATTEND → actor=she, obj=it, manner=quietly
+
+  ✓ Instrumental
+    Input: John hit Mary by throwing a stick at her.
+    → MOVE/arm [instr] → actor=John, obj=a stick
+    → PROPEL [instr] → actor=John, obj=a stick
+    → PTRANS [instr] → actor=John, obj=a stick
+    → MOVE/arm [instr] → actor=John, obj=Mary
+    → PROPEL → actor=John, obj=Mary
+
+  Result: 10/10 passed
+
+══════════════════════════════════════════════════════════════════════
+  v2 (spaCy) — Original Tests
+══════════════════════════════════════════════════════════════════════
+
+  ✓ ATRANS — Simple
+    Input: John gives Mary a book in the kitchen.
+    → GRASP/hand [instr] → actor=John, obj=book in the kitchen, recip=Mary
+    → ATRANS [instr] → actor=John, obj=book in the kitchen, recip=Mary
+    → PTRANS → actor=John, obj=book in the kitchen, recip=Mary
+
+  ✓ PTRANS — Movement
+    Input: Mary runs quickly to the park.
+    → MOVE/legs [instr] → actor=Mary, recip=park, manner=quickly
+    → PTRANS → actor=Mary, recip=park, manner=quickly
+
+  ✓ MTRANS — Comm
+    Input: David tells Alice about the meeting urgently.
+    → SPEAK [instr] → actor=David, obj=Alice, manner=urgently
+    → MTRANS → actor=David, obj=Alice, manner=urgently
+
+  ✓ PROPEL — Force
+    Input: John kicks the ball toward the goal.
+    → MOVE/foot [instr] → actor=John, obj=ball
+    → PROPEL [instr] → actor=John, obj=ball
+    → PTRANS → actor=John, obj=ball
+
+  ✓ INGEST — Eating
+    Input: Alice eats the food slowly at the table.
+    → GRASP/hand [instr] → actor=Alice, obj=food, loc=at table, manner=slowly
+    → MOVE/jaw [instr] → actor=Alice, obj=food, loc=at table, manner=slowly
+    → INGEST → actor=Alice, obj=food, loc=at table, manner=slowly
+
+  ✓ GRASP — Manipulation
+    Input: John grabs the key from the bag.
+    → MOVE/hand [instr] → actor=John, obj=key from the bag
+    → GRASP → actor=John, obj=key from the bag
+
+  ✓ ATTEND — Perception
+    Input: Mary watches the game carefully.
+    → ATTEND/eyes [instr] → actor=Mary, obj=game, manner=carefully
+    → MTRANS → actor=Mary, obj=game, manner=carefully
+
+  ✓ SPEAK — Utterance
+    Input: David whispers to Mary in the library.
+    → SPEAK [instr] → actor=David, recip=Mary, loc=in library
+    → MTRANS → actor=David, recip=Mary, loc=in library
+
+  ✓ Multi-event
+    Input: John gives Mary a book. Then she reads it quietly in the library.
+    → GRASP/hand [instr] → actor=John, obj=book, recip=Mary
+    → ATRANS [instr] → actor=John, obj=book, recip=Mary
+    → PTRANS → actor=John, obj=book, recip=Mary
+    → ATTEND → actor=she, obj=it, loc=in library, manner=quietly
+
+  ✓ Instrumental
+    Input: John hit Mary by throwing a stick at her.
+    → MOVE/arm [instr] → actor=John, obj=hit arm, loc=toward Mary
+    → GRASP [instr] → actor=John, obj=a stick, loc=in his hand
+    → PROPEL [instr] → actor=John, obj=stick, loc=toward Mary
+    → GRASP → actor=the stick, obj=Mary head
+
+  Result: 10/10 passed
+
+── HARD TEST CASES (v1 expected to fail) ──
+
+══════════════════════════════════════════════════════════════════════
+  v1 (regex) — Hard Tests
+══════════════════════════════════════════════════════════════════════
+
+  ✓ Passive voice
+    Input: The book was given to Mary by John.
+    → GRASP/hand [instr] → actor=book was, motive=Mary by John
+    → ATRANS [instr] → actor=book was, motive=Mary by John
+    → PTRANS → actor=book was, motive=Mary by John
+
+  ✓ Pronoun
+    Input: She gives him the letter quickly.
+    → GRASP/hand [instr] → actor=She, obj=him the letter, manner=quickly
+    → ATRANS [instr] → actor=She, obj=him the letter, manner=quickly
+    → PTRANS → actor=She, obj=him the letter, manner=quickly
+
+  ✓ Relative clause
+    Input: The man who runs the company gives Mary a book.
+    → GRASP/hand [instr] → actor=man who runs the company, obj=book, recip=Mary
+    → ATRANS [instr] → actor=man who runs the company, obj=book, recip=Mary
+    → PTRANS → actor=man who runs the company, obj=book, recip=Mary
+
+  ✓ 3 actors
+    Input: Alice throws the ball to Bob while Charlie watches.
+    → PROPEL → actor=Alice, obj=ball, motive=Bob
+    → ATTEND/eyes [instr] → actor=Charlie
+    → MTRANS → actor=Charlie
+
+  ✓ Complex causal
+    Input: John pushes the cart because the engine broke down.
+    → MOVE/hands [instr] → actor=John, obj=cart, motive=engine broke down
+    → PROPEL [instr] → actor=John, obj=cart, motive=engine broke down
+    → PTRANS → actor=John, obj=cart, motive=engine broke down
+
+  Result: 5/5 passed
+
+══════════════════════════════════════════════════════════════════════
+  v2 (spaCy) — Hard Tests
+══════════════════════════════════════════════════════════════════════
+
+  ✓ Passive voice
+    Input: The book was given to Mary by John.
+    → GRASP/hand [instr] → actor=John, obj=book, recip=to Mary
+    → ATRANS [instr] → actor=John, obj=book, recip=to Mary
+    → PTRANS → actor=John, obj=book, recip=to Mary
+
+  ✓ Pronoun
+    Input: She gives him the letter quickly.
+    → GRASP/hand [instr] → actor=She, obj=letter, recip=him, manner=quickly
+    → ATRANS [instr] → actor=She, obj=letter, recip=him, manner=quickly
+    → PTRANS → actor=She, obj=letter, recip=him, manner=quickly
+
+  ✓ Relative clause
+    Input: The man who runs the company gives Mary a book.
+    → GRASP/hand [instr] → actor=man who the company, obj=book, recip=Mary
+    → ATRANS [instr] → actor=man who the company, obj=book, recip=Mary
+    → PTRANS → actor=man who the company, obj=book, recip=Mary
+
+  ✓ 3 actors
+    Input: Alice throws the ball to Bob while Charlie watches.
+    → MOVE/arm [instr] → actor=Alice, obj=ball, recip=Bob
+    → PROPEL [instr] → actor=Alice, obj=ball, recip=Bob
+    → PTRANS → actor=Alice, obj=ball, recip=Bob
+    → ATTEND/eyes [instr] → actor=Charlie
+    → MTRANS → actor=Charlie
+
+  ✓ Complex causal
+    Input: John pushes the cart because the engine broke down.
+    → MOVE/hands [instr] → actor=John, obj=cart, motive=engine down
+    → PROPEL [instr] → actor=John, obj=cart, motive=engine down
+    → PTRANS → actor=John, obj=cart, motive=engine down
+    → UNKNOWN → actor=engine
+
+  Result: 5/5 passed
+
+══════════════════════════════════════════════════════════════════════
+  SUMMARY
+══════════════════════════════════════════════════════════════════════
+  v1 original: 10/10   hard: 5/5
+  v2 original: 10/10   hard: 5/5
+══════════════════════════════════════════════════════════════════════
+

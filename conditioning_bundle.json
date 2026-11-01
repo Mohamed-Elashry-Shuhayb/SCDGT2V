@@ -1,0 +1,69 @@
+{
+  "title": "John Gives Book (and 1 more event)",
+  "total_duration_s": 5.5,
+  "total_frames": 44,
+  "num_events": 2,
+  "entity_map": {
+    "John": "Person",
+    "Mary": "Person",
+    "book": "Object",
+    "she": "Person",
+    "it": "Object"
+  },
+  "frames": [
+    {
+      "index": 0,
+      "primitive": "ATRANS",
+      "confidence": 0.85,
+      "structured_prompt": "John transfers book to Mary. [medium shot, natural lighting]",
+      "simplified_prompt": "John gives mary book.",
+      "cfg_scale": 7.5,
+      "spatial_masks": "shape=(4, 64, 64) dtype=float32",
+      "mask_labels": [
+        "Action",
+        "Object",
+        "Actor",
+        "Recipient"
+      ],
+      "entity_kv": "shape=(3, 768) dtype=float32",
+      "entity_labels": [
+        "actor:John",
+        "object:book",
+        "recipient:Mary"
+      ],
+      "duration_s": 3.0,
+      "num_frames": 24,
+      "camera_hint": "medium_shot",
+      "lighting_hint": "natural",
+      "motion_hint": "object_exchange",
+      "noise_schedule": "linear"
+    },
+    {
+      "index": 1,
+      "primitive": "ATTEND",
+      "confidence": 0.7,
+      "structured_prompt": "she attends to it using someone in a quietly. [pov shot, natural lighting]",
+      "simplified_prompt": "She reads it.",
+      "cfg_scale": 7.5,
+      "spatial_masks": "shape=(4, 64, 64) dtype=float32",
+      "mask_labels": [
+        "Action",
+        "Object",
+        "Manner",
+        "Actor"
+      ],
+      "entity_kv": "shape=(3, 768) dtype=float32",
+      "entity_labels": [
+        "actor:she",
+        "object:it",
+        "manner:quietly"
+      ],
+      "duration_s": 2.5,
+      "num_frames": 20,
+      "camera_hint": "pov_shot",
+      "lighting_hint": "natural",
+      "motion_hint": "directed_attention",
+      "noise_schedule": "linear"
+    }
+  ]
+}

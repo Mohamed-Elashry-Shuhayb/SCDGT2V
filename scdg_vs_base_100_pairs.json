@@ -1,0 +1,702 @@
+[
+  {
+    "id": "S01",
+    "level": "L1_SIMPLE",
+    "category": "ATRANS",
+    "base_prompt": "John gives Mary a book.",
+    "scdg_prompt": "John grasps the book, then hands it to Mary in a smooth, fluid motion, as if passing an object from one hand to the other [DOLLY, NATURAL lighting]"
+  },
+  {
+    "id": "S02",
+    "level": "L1_SIMPLE",
+    "category": "PTRANS",
+    "base_prompt": "Alice runs to the park.",
+    "scdg_prompt": "Alice runs through the park, her footsteps echoing off the trees as she dashes towards the playground [Dolly In, Bright lighting]"
+  },
+  {
+    "id": "S03",
+    "level": "L1_SIMPLE",
+    "category": "GRASP",
+    "base_prompt": "Bob grabs the key.",
+    "scdg_prompt": "Bob walks towards the table, grabs the key, and immediately grasps it firmly with his hand [Dutch, Soft lighting]"
+  },
+  {
+    "id": "S04",
+    "level": "L1_SIMPLE",
+    "category": "ATTEND",
+    "base_prompt": "Mary watches the game.",
+    "scdg_prompt": "Mary attentively watches the game, her focus unwavering as she observes every move [Dutch, Soft lighting]"
+  },
+  {
+    "id": "S05",
+    "level": "L1_SIMPLE",
+    "category": "SPEAK",
+    "base_prompt": "David shouts loudly.",
+    "scdg_prompt": "David shouts loudly, then immediately shouts again, his voice echoing through the space, building intensity as he emphasizes his words [Dutch, harsh lighting]"
+  },
+  {
+    "id": "S06",
+    "level": "L1_SIMPLE",
+    "category": "INGEST",
+    "base_prompt": "Alice eats an apple.",
+    "scdg_prompt": "Alice grasps the apple, takes a bite, and continues eating as she moves towards a nearby chair, the apple slowly disappearing as she chews [DOLLIE, NATURAL lighting]"
+  },
+  {
+    "id": "S07",
+    "level": "L1_SIMPLE",
+    "category": "PROPEL",
+    "base_prompt": "John kicks the ball.",
+    "scdg_prompt": "John kicks the ball, kicking it forward in a swift motion, propelling it out of his feet. As he steps back, his foot follows the ball's trajectory, creating a fluid motion [DOLLY, NATURAL lighting]"
+  },
+  {
+    "id": "S08",
+    "level": "L1_SIMPLE",
+    "category": "MOVE",
+    "base_prompt": "Mary waves her hand.",
+    "scdg_prompt": "Mary waves her hand in a circular motion, her arm extended, as she attends to the gesture. She then moves closer to herself, her hand still in motion, and finally transfers her hand to herself, her arm relaxing [Dolly, Soft lighting]"
+  },
+  {
+    "id": "S09",
+    "level": "L1_SIMPLE",
+    "category": "MBUILD",
+    "base_prompt": "The student thinks.",
+    "scdg_prompt": "The student sits at a cluttered desk, staring at a blank page. She pauses, her brow furrowed in concentration. Her hand hesitates, then begins to write, slow and deliberate, as if the words themselves are uncertain [Dolly In, Softbox lighting]"
+  },
+  {
+    "id": "S10",
+    "level": "L1_SIMPLE",
+    "category": "MTRANS",
+    "base_prompt": "David tells Sarah the news.",
+    "scdg_prompt": "David stands before Sarah, unfolds the news, and begins to tell her its contents, his hands gesturing emphatically as he speaks. As he shares the information, his eyes lock onto Sarah's, conveying urgency and importance [Dutch, Dim lighting]"
+  },
+  {
+    "id": "S11",
+    "level": "L1_SIMPLE",
+    "category": "EXPEL",
+    "base_prompt": "The child cries.",
+    "scdg_prompt": "The child cries."
+  },
+  {
+    "id": "S12",
+    "level": "L1_SIMPLE",
+    "category": "PTRANS",
+    "base_prompt": "Bob walks to the store.",
+    "scdg_prompt": "Bob walks into the store, his footsteps echoing off the walls as he moves purposefully towards the checkout counter [ESTABLISHING, INTENSE lighting]"
+  },
+  {
+    "id": "S13",
+    "level": "L1_SIMPLE",
+    "category": "GRASP",
+    "base_prompt": "Alice holds the cup.",
+    "scdg_prompt": "Alice grasps the cup in her hand, her fingers closing around its rim. She holds it loosely, her wrist relaxed, as she takes a sip from its edge. Her eyes lock onto the cup, her gaze steady, as she savors the liquid [DOLLIES, WARM lighting]"
+  },
+  {
+    "id": "S14",
+    "level": "L1_SIMPLE",
+    "category": "ATTEND",
+    "base_prompt": "John sees the car.",
+    "scdg_prompt": "John approaches the car, his eyes locking onto its sleek design. He takes a step closer, his hand extended as if to touch the vehicle, his gaze never leaving its surface [PAN, HIGH lighting]"
+  },
+  {
+    "id": "S15",
+    "level": "L1_SIMPLE",
+    "category": "INGEST",
+    "base_prompt": "Mary drinks water.",
+    "scdg_prompt": "Mary grasps the water bottle and brings it to her lips, her eyes locking onto the glass. She takes a refreshing sip, closing her eyes in satisfaction as the cool liquid touches her tongue [STATIONARY, WARM lighting]"
+  },
+  {
+    "id": "S16",
+    "level": "L1_SIMPLE",
+    "category": "PROPEL",
+    "base_prompt": "Bob throws the ball.",
+    "scdg_prompt": "Bob throws the ball, propelling it forward, as he throws it again, and once more, his arm completes the motion, releasing the ball [Dutch, Bright lighting]"
+  },
+  {
+    "id": "S17",
+    "level": "L1_SIMPLE",
+    "category": "ATRANS",
+    "base_prompt": "Sarah sends a letter.",
+    "scdg_prompt": "Sarah walks to the mailbox, opens the letter and reads it, then walks back to the house, closes the mailbox, and drops the letter on the porch, sending it through the slot [DOLLY, NATURAL lighting]"
+  },
+  {
+    "id": "S18",
+    "level": "L1_SIMPLE",
+    "category": "SPEAK",
+    "base_prompt": "Alice whispers.",
+    "scdg_prompt": "Alice whispers, her words barely audible, as she gently pushes the door open, a soft whisper escaping her lips, inviting the unseen space to enter [DOLLY IN, SOFT NATURAL lighting]"
+  },
+  {
+    "id": "S19",
+    "level": "L1_SIMPLE",
+    "category": "MOVE",
+    "base_prompt": "John nods his head.",
+    "scdg_prompt": "John slowly nods his head, his eyes never leaving the subject, as if absorbing every detail [DOLLY, MEDIUM lighting]"
+  },
+  {
+    "id": "S20",
+    "level": "L1_SIMPLE",
+    "category": "PTRANS",
+    "base_prompt": "The dog runs.",
+    "scdg_prompt": "The dog runs, darting across the room, then suddenly transitions into a new path, continuing to run [DYNAMIC, WARM lighting]"
+  },
+  {
+    "id": "M01",
+    "level": "L2_MODERATE",
+    "category": "ATRANS",
+    "base_prompt": "John gives Mary a book in the kitchen.",
+    "scdg_prompt": "John approaches Mary in the kitchen, grasping a book. He hands it to her, and then adjusts his grip, ensuring she receives it. Mary takes the book, and John completes the transfer, maintaining eye contact [DYNAMIC, Natural lighting]"
+  },
+  {
+    "id": "M02",
+    "level": "L2_MODERATE",
+    "category": "PTRANS",
+    "base_prompt": "Alice runs quickly to the park because she is late.",
+    "scdg_prompt": "Alice quickly runs towards the park, then rapidly passes through it, her face set with determination as she rushes to make up for being late [tracking, bright lighting]"
+  },
+  {
+    "id": "M03",
+    "level": "L2_MODERATE",
+    "category": "MTRANS",
+    "base_prompt": "David tells Sarah about the meeting urgently.",
+    "scdg_prompt": "David urgently approaches Sarah, his face tense. He tells her a crucial message, his words tumbling out in a rush. As he speaks, he swiftly moves closer, his eyes locked on hers, the gravity of his words drawing her in [Dutch, Bright lighting]"
+  },
+  {
+    "id": "M04",
+    "level": "L2_MODERATE",
+    "category": "MBUILD",
+    "base_prompt": "The student thinks carefully about the problem.",
+    "scdg_prompt": "The student carefully examines the problem, furrowing brows in concentration. Their eyes scan the equations, searching for a solution. Slowly, a lightbulb moment dawns, and they nod to themselves, confident in their discovery [Dolly, Softbox lighting]"
+  },
+  {
+    "id": "M05",
+    "level": "L2_MODERATE",
+    "category": "INGEST",
+    "base_prompt": "Alice eats the food slowly at the table.",
+    "scdg_prompt": "Alice slowly grasps a food item at the table and begins to eat, her eyes closed in concentration. She moves her head in small, deliberate motions, savoring each bite, her lips pursed in enjoyment [STATIC, SOFT lighting]"
+  },
+  {
+    "id": "M06",
+    "level": "L2_MODERATE",
+    "category": "ATTEND",
+    "base_prompt": "Mary watches the game carefully in the stadium.",
+    "scdg_prompt": "Mary carefully watches the game in the stadium, her eyes fixed intently on the screen. As the players move, she reacts with equal focus, her attention unwavering [Dutch, neutral lighting]"
+  },
+  {
+    "id": "M07",
+    "level": "L2_MODERATE",
+    "category": "SPEAK",
+    "base_prompt": "David whispers to Mary about the secret in the library.",
+    "scdg_prompt": "David whispers the secret to Mary in the library, then discreetly moves the book back onto the shelf, his eyes locked on Mary's curious expression [Dutch, Soft lighting]"
+  },
+  {
+    "id": "M08",
+    "level": "L2_MODERATE",
+    "category": "PROPEL",
+    "base_prompt": "John kicks the ball toward the goal at the stadium.",
+    "scdg_prompt": "John kicks the ball, propelling it into the air, and then kicks it again, sending it soaring, before kicking it once more, propelling it higher [Dutch, Bright lighting]"
+  },
+  {
+    "id": "M09",
+    "level": "L2_MODERATE",
+    "category": "GRASP",
+    "base_prompt": "Bob grabs the key quickly from the bag.",
+    "scdg_prompt": "Bob grabs the key quickly, then quickly grabs the key again, his hands moving swiftly as he clutches it to his chest [Dutch, high lighting]"
+  },
+  {
+    "id": "M10",
+    "level": "L2_MODERATE",
+    "category": "ATRANS",
+    "base_prompt": "Sarah sends the letter to John because he needs it for work.",
+    "scdg_prompt": "Sarah hands John a letter, and he takes it, as she sends it. He looks at the letter, and suddenly needs to get to work, as she sends it again [DOLLIES, INTENSE lighting]"
+  },
+  {
+    "id": "M11",
+    "level": "L2_MODERATE",
+    "category": "PTRANS",
+    "base_prompt": "Mary walks slowly to the garden in the morning.",
+    "scdg_prompt": "Mary slowly walks through the garden in the morning, her footsteps gentle on the dewy grass. She continues to walk, entering the garden, her movement fluid and unhurried [Dolly In, Natural lighting]"
+  },
+  {
+    "id": "M12",
+    "level": "L2_MODERATE",
+    "category": "MOVE",
+    "base_prompt": "Alice waves her hand happily at David in the park.",
+    "scdg_prompt": "Alice happily waves her hand in the park, then attends to it as if it's a friend, finally moving her hand as if to say goodbye [DOLLIE, Natural lighting]"
+  },
+  {
+    "id": "M13",
+    "level": "L2_MODERATE",
+    "category": "INGEST",
+    "base_prompt": "Bob drinks coffee carefully at the cafe.",
+    "scdg_prompt": "The protagonist, Alex, grasps the glass in hand, and takes a sip, her eyes closing in satisfaction. She savors the liquid, her gaze never leaving the glass. The movement is slow, deliberate, and intimate, as if relishing the simple pleasure of a warm drink on a chilly evening [Dolly, Warm lighting]"
+  },
+  {
+    "id": "M14",
+    "level": "L2_MODERATE",
+    "category": "ATTEND",
+    "base_prompt": "John listens carefully to the music in the room.",
+    "scdg_prompt": "John carefully listens to the music in the room, his eyes closed in rapt attention. He leans forward, his face inches from the sound, as if absorbing every note [Dolly In, Warm lighting]"
+  },
+  {
+    "id": "M15",
+    "level": "L2_MODERATE",
+    "category": "SPEAK",
+    "base_prompt": "Sarah calls loudly to Bob across the street.",
+    "scdg_prompt": "Sarah calls loudly across the street, her voice carrying to Bob, who looks up from his conversation. He raises an eyebrow, intrigued, as she speaks passionately, her words hanging in the air, drawing Bob's attention [ pans, bright lighting]"
+  },
+  {
+    "id": "M16",
+    "level": "L2_MODERATE",
+    "category": "MBUILD",
+    "base_prompt": "The doctor decides quickly about the treatment in the hospital.",
+    "scdg_prompt": "The doctor quickly decides on a treatment, grasping the chart and scanning it swiftly. With a decisive nod, they begin administering the treatment, moving swiftly and efficiently. The doctor's focus is intense as they work to save the patient's life, every movement precise and urgent [STATIONARY, INTENSE lighting]"
+  },
+  {
+    "id": "M17",
+    "level": "L2_MODERATE",
+    "category": "GRASP",
+    "base_prompt": "Mary catches the ball carefully at the field.",
+    "scdg_prompt": "Mary carefully bends down and grasps the ball at the field, her eyes locked on it. With a swift motion, she catches the ball, her arm outstretched and her body balanced. The ball bounces off her palm, and she stands up, triumphant, the field stretching out behind her [Dutch, Natural lighting]"
+  },
+  {
+    "id": "M18",
+    "level": "L2_MODERATE",
+    "category": "PROPEL",
+    "base_prompt": "David pushes the box firmly into the room.",
+    "scdg_prompt": "David pushes the box, propelling it forward, then continues to push, slowly moving the box across the floor [Dolly, Bright lighting]"
+  },
+  {
+    "id": "M19",
+    "level": "L2_MODERATE",
+    "category": "EXPEL",
+    "base_prompt": "The child cries loudly in the room.",
+    "scdg_prompt": "The child cries out in anguish, arms flailing wildly as they hurl themselves onto the bed, slamming the door shut behind them in a dramatic gesture of defiance. The room falls silent, except for the child's ragged breathing, as they confront the turmoil within [medium shot, natural lighting]"
+  },
+  {
+    "id": "M20",
+    "level": "L2_MODERATE",
+    "category": "ATRANS",
+    "base_prompt": "John urgently delivers the document to Sarah in the office.",
+    "scdg_prompt": "John delivers a document to Sarah, who takes it with a sense of urgency, as they stand in the office, his face tense with importance [STATIC, NEUTRAL lighting]"
+  },
+  {
+    "id": "V01",
+    "level": "L3_MULTI_VERB",
+    "category": "GRASP+PROPEL",
+    "base_prompt": "John grabs the ball and throws it to Mary.",
+    "scdg_prompt": "John grabs the ball, then Mary throws it, propelling it forward as she releases her grip, and the ball continues its trajectory out of frame [PAN, DIM lighting]"
+  },
+  {
+    "id": "V02",
+    "level": "L3_MULTI_VERB",
+    "category": "PTRANS+ATRANS",
+    "base_prompt": "Alice runs to the store and buys water.",
+    "scdg_prompt": "Alice runs into the store, her feet pounding the pavement. She bursts through the doors and sprints down the aisle, grabbing a bottle of water and tossing it into her bag. With a swift motion, she purchases another bottle, the cashier's hands closing around the item as she makes her selection [Dutch, Bright lighting]"
+  },
+  {
+    "id": "V03",
+    "level": "L3_MULTI_VERB",
+    "category": "GRASP+ATRANS",
+    "base_prompt": "Bob picks up the key and gives it to Sarah.",
+    "scdg_prompt": "Bob picks up the key and begins to grasp it tightly. He then hands it to Sarah, transferring it to her hands, and finally hands it to her again, solidifying the handover [Dutch, Softbox lighting]"
+  },
+  {
+    "id": "V04",
+    "level": "L3_MULTI_VERB",
+    "category": "ATTEND+SPEAK",
+    "base_prompt": "Mary watches the movie and talks about it.",
+    "scdg_prompt": "Mary sits alone in a dimly lit room, intently watching a movie on her laptop screen. Her eyes are fixed on the screen as she becomes fully immersed in the film, her face a picture of concentration [ FIXED, DIM lighting]"
+  },
+  {
+    "id": "V05",
+    "level": "L3_MULTI_VERB",
+    "category": "PTRANS+INGEST",
+    "base_prompt": "David walks to the kitchen and eats lunch.",
+    "scdg_prompt": "David walks into the kitchen, where he walks to the table. He picks up his lunch and begins to eat, taking a bite, then another, savoring his meal [Dutch, Soft lighting]"
+  },
+  {
+    "id": "V06",
+    "level": "L3_MULTI_VERB",
+    "category": "SPEAK+MTRANS",
+    "base_prompt": "Sarah calls John and tells him the news.",
+    "scdg_prompt": "Sarah calls John, who receives the news, then delivers it to him, his expression gravely serious [Dutch, Dim lighting]"
+  },
+  {
+    "id": "V07",
+    "level": "L3_MULTI_VERB",
+    "category": "GRASP+PTRANS",
+    "base_prompt": "Alice grabs her bag and runs to the bus.",
+    "scdg_prompt": "Alice grabs her bag, then swiftly runs as the bus zooms past, narrowly missing her [Dutch, High lighting]"
+  },
+  {
+    "id": "V08",
+    "level": "L3_MULTI_VERB",
+    "category": "PROPEL+ATTEND",
+    "base_prompt": "John kicks the ball and watches it fly.",
+    "scdg_prompt": "John kicks the ball, propelling it forward. As it rolls away, he attends to it, watching intently as it continues to move, his eyes following its trajectory [DOLLY, NEUTRAL lighting]"
+  },
+  {
+    "id": "V09",
+    "level": "L3_MULTI_VERB",
+    "category": "INGEST+SPEAK",
+    "base_prompt": "Bob eats dinner and talks to Mary.",
+    "scdg_prompt": "Bob grasps the dinner, Mary watches, and Bob begins to eat, savoring each bite as he moves closer to Mary, their eyes locked in a warm moment of shared pleasure [Dolly, Warm lighting]"
+  },
+  {
+    "id": "V10",
+    "level": "L3_MULTI_VERB",
+    "category": "PTRANS+GRASP",
+    "base_prompt": "Mary walks to the desk and grabs the phone.",
+    "scdg_prompt": "Mary walks to the desk, where she walks again, then suddenly grabs the phone [Dutch, Soft lighting]"
+  },
+  {
+    "id": "V11",
+    "level": "L3_MULTI_VERB",
+    "category": "MOVE+ATTEND",
+    "base_prompt": "David raises his hand and looks at the board.",
+    "scdg_prompt": "David raises his hand, then attends to the board, his gaze lingering. He momentarily moves his attention back to his hand, his eyes still fixed on the board [Dutch, Neutral lighting]"
+  },
+  {
+    "id": "V12",
+    "level": "L3_MULTI_VERB",
+    "category": "GRASP+INGEST",
+    "base_prompt": "Alice picks up the cup and drinks coffee.",
+    "scdg_prompt": "Alice picks the cup, picks up the coffee, and drinks from it, her eyes closing in satisfaction as the warmth spreads through her hands [Dutch, Warm lighting]"
+  },
+  {
+    "id": "V13",
+    "level": "L3_MULTI_VERB",
+    "category": "PROPEL+PTRANS",
+    "base_prompt": "John pushes the cart and walks to the exit.",
+    "scdg_prompt": "John pushes the cart, propelling it forward. He then pushes again, and the cart moves with him. As they approach the exit, John continues to push, and the cart rolls out, with the door opening as the recipient walks out [DOLLIE, NATURAL lighting]"
+  },
+  {
+    "id": "V14",
+    "level": "L3_MULTI_VERB",
+    "category": "ATRANS+SPEAK",
+    "base_prompt": "Sarah gives Bob a gift and says happy birthday.",
+    "scdg_prompt": "Sarah grasps the gift, hands it to Bob, and passes it again, as the gift suddenly transforms into a loud 'Happy Birthday' message, which then changes into a cheerful voice shouting 'Happy Birthday' again [POV, BRIGHT lighting]"
+  },
+  {
+    "id": "V15",
+    "level": "L3_MULTI_VERB",
+    "category": "ATTEND+MBUILD",
+    "base_prompt": "Mary reads the book and thinks about the story.",
+    "scdg_prompt": "Mary sits in a cozy room, holding a worn book. She reads, her eyes scanning the pages, her brow furrowed in concentration. As she pauses, she begins to think about the story, a look of introspection crossing her face, her mind lost in the narrative [Dutch, Warm lighting]"
+  },
+  {
+    "id": "V16",
+    "level": "L3_MULTI_VERB",
+    "category": "PTRANS+ATTEND",
+    "base_prompt": "Bob drives to the beach and watches the sunset.",
+    "scdg_prompt": "Bob drives along the beach, stopping as the breathtaking sunset comes into view. He watches in awe, mesmerized by the vibrant colors, as the sky transforms into a kaleidoscope of oranges and pinks. Time stands still as Bob is fully absorbed in the majestic scene [PANORAMIC, golden hour lighting]"
+  },
+  {
+    "id": "V17",
+    "level": "L3_MULTI_VERB",
+    "category": "GRASP+ATRANS",
+    "base_prompt": "David grabs the letter and hands it to Alice.",
+    "scdg_prompt": "David grabs the letter, his hand closing around it tightly. He then grabs the letter again, a hint of urgency in his actions. As he hands the letter to Alice, their fingers touch, a brief moment of connection before she takes it from him [Dutch, Warm lighting]"
+  },
+  {
+    "id": "V18",
+    "level": "L3_MULTI_VERB",
+    "category": "SPEAK+MOVE",
+    "base_prompt": "Sarah shouts at John and waves her arms.",
+    "scdg_prompt": "Sarah shouts and waves her arms at John, then waves again as she steps back, her arms still moving in a circular motion [Dutch, Bright lighting]"
+  },
+  {
+    "id": "V19",
+    "level": "L3_MULTI_VERB",
+    "category": "PTRANS+SPEAK",
+    "base_prompt": "Alice walks into the room and calls for help.",
+    "scdg_prompt": "Alice walks into the room, then walks further, as if searching for something. She pauses, looks around, and calls out for help [PAN, DIM lighting]"
+  },
+  {
+    "id": "V20",
+    "level": "L3_MULTI_VERB",
+    "category": "INGEST+PTRANS",
+    "base_prompt": "Bob drinks water and runs to the finish line.",
+    "scdg_prompt": "Bob grasps water and raises it to his lips. He drinks, his eyes closing in satisfaction. Suddenly, he sprints towards the finish line, crossing it with a triumphant smile, as the crowd cheers [Dutch, bright lighting]"
+  },
+  {
+    "id": "E01",
+    "level": "L4_MULTI_EVENT",
+    "category": "ATRANS+ATTEND",
+    "base_prompt": "John gives Mary a book. Then she reads it quietly.",
+    "scdg_prompt": "John gives the book to Mary, who quietly reads it, as John hands over the book again, then hands it once more, the gesture repeated, Mary's eyes fixed on the pages [Dutch, soft lighting]"
+  },
+  {
+    "id": "E02",
+    "level": "L4_MULTI_EVENT",
+    "category": "PTRANS+ATRANS",
+    "base_prompt": "Alice runs to the store. She buys water and gives it to Bob.",
+    "scdg_prompt": "Alice runs to the store, dodges a cart, and runs past the counter. She grabs a bottle of water and gives it to Bob, who takes a sip. She gives the water to Bob again, and he takes another sip as Alice gives it to him once more [Dolly, Natural lighting]"
+  },
+  {
+    "id": "E03",
+    "level": "L4_MULTI_EVENT",
+    "category": "SPEAK+MBUILD",
+    "base_prompt": "David tells Sarah about the problem. She thinks about it carefully.",
+    "scdg_prompt": "David carefully holds up a small, intricately carved box, his eyes locked on Sarah. He tells her a story, his words pouring out with emotion, as he tells her the box's secrets. She listens intently, her expression thoughtful, as David's eyes sparkle with conviction [DOLLY, WARM lighting]"
+  },
+  {
+    "id": "E04",
+    "level": "L4_MULTI_EVENT",
+    "category": "GRASP+PTRANS",
+    "base_prompt": "Bob grabs his bag. He walks quickly to the bus stop.",
+    "scdg_prompt": "Bob grabs his bag, then quickly walks to the bus stop, grabbing it again as he hurries [Dutch, Natural lighting]"
+  },
+  {
+    "id": "E05",
+    "level": "L4_MULTI_EVENT",
+    "category": "PROPEL+ATTEND",
+    "base_prompt": "John kicks the ball toward the goal. Mary watches it go in.",
+    "scdg_prompt": "John kicks the ball, propelling it forward. As it moves, he kicks again, propelling it further. The ball kicks back, and Mary watches from a distance. Meanwhile, the ball goes in the opposite direction, continuing to move [Dutch, Bright lighting]"
+  },
+  {
+    "id": "E06",
+    "level": "L4_MULTI_EVENT",
+    "category": "INGEST+SPEAK",
+    "base_prompt": "Alice eats dinner at the table. Later she calls her mother.",
+    "scdg_prompt": "Alice sits alone at the table, grasping her dinner as she takes a bite. Her eyes light up with pleasure, moving to her mouth to take another bite. As she eats, her expression softens, and she begins to call out to her mother, 'Mom, I'm home!' [Dutch, Warm lighting]"
+  },
+  {
+    "id": "E07",
+    "level": "L4_MULTI_EVENT",
+    "category": "PTRANS+GRASP+ATRANS",
+    "base_prompt": "David walks to the office. He picks up the document. Then he gives it to Sarah.",
+    "scdg_prompt": "David walks into the office, then he walks towards Sarah, picking a document as he goes. He grasps it tightly, then hands it to Sarah, who receives it, and finally hands it back to him [Dutch, Neutral lighting]"
+  },
+  {
+    "id": "E08",
+    "level": "L4_MULTI_EVENT",
+    "category": "ATTEND+SPEAK",
+    "base_prompt": "Mary watches the news on TV. Then she tells Bob about it.",
+    "scdg_prompt": "Mary sits on the couch, watches the news on TV, her expression changing with each update. She turns to Bob and tells him, her words pouring out as she shares her growing concern. Her body language conveys urgency, her voice filled with conviction, as she continues to address him [Dutch, Dim lighting]"
+  },
+  {
+    "id": "E09",
+    "level": "L4_MULTI_EVENT",
+    "category": "MBUILD+SPEAK",
+    "base_prompt": "The teacher thinks about the lesson. She explains it to the students.",
+    "scdg_prompt": "The teacher stands at the front of the classroom, looking thoughtful as she thinks about the lesson. She begins to explain the concept, gesturing to the students, who lean in to listen intently [Dutch, softbox lighting]"
+  },
+  {
+    "id": "E10",
+    "level": "L4_MULTI_EVENT",
+    "category": "GRASP+PROPEL",
+    "base_prompt": "John picks up the stone. He throws it into the river.",
+    "scdg_prompt": "John picks the stone, then He throws it, propelling it forward as he releases his grip [Dutch, Neutral lighting]"
+  },
+  {
+    "id": "E11",
+    "level": "L4_MULTI_EVENT",
+    "category": "PTRANS+INGEST",
+    "base_prompt": "Sarah walks to the restaurant. She orders food and eats slowly.",
+    "scdg_prompt": "Sarah walks slowly to the restaurant, where she walks inside, then approaches a table. She slowly orders food, takes her time eating, and continues to eat, savoring each bite [DOLLIE, WARM lighting]"
+  },
+  {
+    "id": "E12",
+    "level": "L4_MULTI_EVENT",
+    "category": "ATRANS+ATTEND",
+    "base_prompt": "Bob sends Alice a photo. She looks at it and smiles.",
+    "scdg_prompt": "Bob walks towards Alice, handing her a photo, then hands it again, before turning to gaze at the photo as she takes a closer look [DOLLIE, SOFT lighting]"
+  },
+  {
+    "id": "E13",
+    "level": "L4_MULTI_EVENT",
+    "category": "MOVE+SPEAK",
+    "base_prompt": "David raises his hand in class. He asks the teacher a question.",
+    "scdg_prompt": "David raises his hand in class, then asks the teacher a question, his eyes locked on the educator's face [Dutch, warm lighting]"
+  },
+  {
+    "id": "E14",
+    "level": "L4_MULTI_EVENT",
+    "category": "GRASP+PTRANS",
+    "base_prompt": "Alice catches the ball at the game. She runs to celebrate.",
+    "scdg_prompt": "Alice catches a ball at the game, then She runs and runs, finally bursting into joyful celebration [DOLLY, NEON lighting]"
+  },
+  {
+    "id": "E15",
+    "level": "L4_MULTI_EVENT",
+    "category": "SPEAK+PTRANS",
+    "base_prompt": "Mary yells to Bob from the window. He runs to the house.",
+    "scdg_prompt": "Mary yells through the window as he runs towards the house, his feet pounding the ground in a frantic sprint. His hands grasp the door handle, and with a burst of speed, he rushes inside [Dutch, bright lighting]"
+  },
+  {
+    "id": "E16",
+    "level": "L4_MULTI_EVENT",
+    "category": "INGEST+MBUILD",
+    "base_prompt": "The student drinks coffee. Then he thinks about the exam.",
+    "scdg_prompt": "A student, sipping coffee, looks up and contemplates an exam, eyes narrowing in focus as he weighs his next move [POV, INTENSE lighting]"
+  },
+  {
+    "id": "E17",
+    "level": "L4_MULTI_EVENT",
+    "category": "PTRANS+ATRANS",
+    "base_prompt": "John drives to the bank. He deposits money.",
+    "scdg_prompt": "John drives to the bank, He gets out, and deposits money [DYNAMIC, NATURAL lighting]"
+  },
+  {
+    "id": "E18",
+    "level": "L4_MULTI_EVENT",
+    "category": "ATTEND+GRASP",
+    "base_prompt": "Sarah watches the bird in the garden. She reaches out to touch it.",
+    "scdg_prompt": "Sarah watches as the bird in the garden begins to flit about, her eyes fixed intently. She reaches out a hand, and her fingers brush against the bird's soft feathers, touching its gentle form [DOLLIE, SOFT lighting]"
+  },
+  {
+    "id": "E19",
+    "level": "L4_MULTI_EVENT",
+    "category": "PROPEL+ATTEND",
+    "base_prompt": "Bob pushes the door open. He sees a surprise party inside.",
+    "scdg_prompt": "Bob pushes the door, propelling it open. He steps inside to see a surprise party, his eyes widening in surprise [Dutch, Bright lighting]"
+  },
+  {
+    "id": "E20",
+    "level": "L4_MULTI_EVENT",
+    "category": "SPEAK+ATRANS",
+    "base_prompt": "David asks Sarah for help. She gives him a pen.",
+    "scdg_prompt": "David approaches Sarah, who hands him a pen. He takes it, and she hands it to him again, each time giving him the pen. They exchange a brief, awkward glance before she drops the pen and steps back, leaving David to hold it [Dutch, Softbox lighting]"
+  },
+  {
+    "id": "C01",
+    "level": "L5_COMPLEX",
+    "category": "INSTRUMENTAL",
+    "base_prompt": "John hit Mary by throwing a stick at her.",
+    "scdg_prompt": "John moves toward Mary, grasping a stick in his hand. With a surge of energy, he propels the stick toward Mary's head, causing her to flinch. As she recoils, the stick touches her forehead, sending shockwaves through her eyes [Dutch, Softbox lighting]"
+  },
+  {
+    "id": "C02",
+    "level": "L5_COMPLEX",
+    "category": "MULTI_CHAIN",
+    "base_prompt": "John gives Mary a book. Then she reads it quietly. Later David tells John the results.",
+    "scdg_prompt": "John quietly hands Mary a book, who hands it back to John, as David quietly reads it. David then gathers the results and hands them to John, who receives them with interest [Dutch, Soft lighting]"
+  },
+  {
+    "id": "C03",
+    "level": "L5_COMPLEX",
+    "category": "CAUSAL",
+    "base_prompt": "Alice runs to the store because she needs food. Then she buys water and gives it to Bob.",
+    "scdg_prompt": "Alice runs to the store, grabs a bottle of water, and gives it to Bob, who thanks her. As she turns back, she needs some food, prompting her to run back to the store and grab a snack [Dutch, Bright lighting]"
+  },
+  {
+    "id": "C04",
+    "level": "L5_COMPLEX",
+    "category": "NESTED_MOTIVE",
+    "base_prompt": "John urgently sends Mary the important document in the office because she needs it for the meeting.",
+    "scdg_prompt": "John frantically rushes to Mary's office, holds out the urgent document, and delivers it to her with a hasty gesture. She opens the document, scans its contents, and her expression turns grave, implying she urgently needs to review it during the meeting [Dutch, Neutral lighting]"
+  },
+  {
+    "id": "C05",
+    "level": "L5_COMPLEX",
+    "category": "MULTI_CHAIN",
+    "base_prompt": "David watches the game on TV. He jumps up and shouts when his team scores. Then he calls Sarah to celebrate.",
+    "scdg_prompt": "David watches as the game on TV intensifies. He jumps up, shouting in excitement. Sarah calls out to him, her voice rising in response. The room erupts into a joyful celebration, with David and Sarah sharing a triumphant moment [ORBITING, DRAMATIC lighting]"
+  },
+  {
+    "id": "C06",
+    "level": "L5_COMPLEX",
+    "category": "INSTRUMENTAL",
+    "base_prompt": "Bob opens the door by pushing the handle down.",
+    "scdg_prompt": "Bob pushes the handle, propelling it forward, then smoothly transitions it into the door, grasping the handle as it opens [Dutch, Softbox lighting]"
+  },
+  {
+    "id": "C07",
+    "level": "L5_COMPLEX",
+    "category": "CAUSAL_CHAIN",
+    "base_prompt": "Mary sees the fire in the kitchen. She grabs the extinguisher and puts it out. Then she calls the fire department.",
+    "scdg_prompt": "Mary sees the fire in the kitchen. She grabs the extinguisher and puts it down beside the flames. Seizing the moment, she calls the fire department [Dutch, High Contrast lighting]"
+  },
+  {
+    "id": "C08",
+    "level": "L5_COMPLEX",
+    "category": "NESTED_CLAUSES",
+    "base_prompt": "The teacher who thinks carefully about the lesson explains it to the students who listen eagerly.",
+    "scdg_prompt": "The teacher carefully holds up the lesson material, explaining complex concepts to the eager students. As she gestures, her hands move with emphasis, illustrating key points. The students lean forward, engaged, as she effortlessly weaves together intricate ideas, their faces illuminated with understanding [medium shot, natural lighting]"
+  },
+  {
+    "id": "C09",
+    "level": "L5_COMPLEX",
+    "category": "MULTI_MOTIVE",
+    "base_prompt": "John gives Sarah the key because she needs to unlock the office so she can retrieve the files.",
+    "scdg_prompt": "John hands Sarah the key to unlock the office, allowing her to access the files she needs [ESTABLISHING, INTRO lighting]"
+  },
+  {
+    "id": "C10",
+    "level": "L5_COMPLEX",
+    "category": "CAUSAL_CHAIN",
+    "base_prompt": "Alice hears the alarm. She runs to the exit quickly. Bob grabs her hand and they escape together.",
+    "scdg_prompt": "Alice hears the alarm and quickly runs towards the exit. Bob quickly grabs her hand as they both make a swift escape, their faces tense with urgency, as the alarm blares in the background [Dutch, High Contrast lighting]"
+  },
+  {
+    "id": "C11",
+    "level": "L5_COMPLEX",
+    "category": "INSTRUMENTAL",
+    "base_prompt": "David cuts the paper by using scissors carefully.",
+    "scdg_prompt": "David swiftly cuts the paper, propelling it across the table with a swift motion, sending shreds flying in all directions [Dutch, Bright lighting]"
+  },
+  {
+    "id": "C12",
+    "level": "L5_COMPLEX",
+    "category": "MULTI_CHAIN",
+    "base_prompt": "Sarah picks up the phone and calls John. He listens carefully and writes down the address. Then he drives to the location.",
+    "scdg_prompt": "Sarah picks her phone, carefully listens, and then writes as he drives [Dutch, Soft lighting]"
+  },
+  {
+    "id": "C13",
+    "level": "L5_COMPLEX",
+    "category": "NESTED_TEMPORAL",
+    "base_prompt": "While Mary reads the book in the library, David quietly walks in and whispers to her about the meeting.",
+    "scdg_prompt": "Mary sits, reads in library, as David walks in, then walks past her. Unbeknownst to David, her whispers fill the air. She whispers to a meeting, her voice carried by the space, as he disappears into the distance [Dolly, Softbox lighting]"
+  },
+  {
+    "id": "C14",
+    "level": "L5_COMPLEX",
+    "category": "CAUSAL",
+    "base_prompt": "Because the alarm rings, John grabs his bag and runs out of the house to the car.",
+    "scdg_prompt": "John grabs his bag as the car runs past, the bag swinging in his hand as he stumbles forward [TRACKING, NATURAL lighting]"
+  },
+  {
+    "id": "C15",
+    "level": "L5_COMPLEX",
+    "category": "MULTI_AGENT",
+    "base_prompt": "John throws the ball to Mary. She catches it and kicks it to David. He picks it up and runs home.",
+    "scdg_prompt": "John throws the ball to Mary, who then kicks it to David. David kicks it again, and He picks it up. As they run towards home, the ball is propelled towards the house, coming to a stop just before the door [Dolly, Softbox lighting]"
+  },
+  {
+    "id": "C16",
+    "level": "L5_COMPLEX",
+    "category": "NESTED_MOTIVE",
+    "base_prompt": "The doctor examines the patient carefully because she suspects an infection so that she can prescribe the right medication.",
+    "scdg_prompt": "The doctor carefully examines the patient, suspecting an infection. She analyzes the symptoms, then prescribes the right medication, ensuring a cure [STATIC, NEUTRAL lighting]"
+  },
+  {
+    "id": "C17",
+    "level": "L5_COMPLEX",
+    "category": "MULTI_CHAIN",
+    "base_prompt": "Bob walks into the cafe. He orders coffee and sits down. A woman walks over and introduces herself.",
+    "scdg_prompt": "Bob walks into the cafe, takes a seat, and sits down. He gestures to another patron, a woman, who walks over, and introduces herself as she takes a seat nearby [Dutch, warm lighting]"
+  },
+  {
+    "id": "C18",
+    "level": "L5_COMPLEX",
+    "category": "INSTRUMENTAL",
+    "base_prompt": "Mary breaks the window by hitting it with a hammer to escape the fire.",
+    "scdg_prompt": "Mary holds 'it', raises her arm, and propels it forward with a swift motion, sending it flying towards the window. As the object hits the glass, the window shatters, and Mary's arm drops, her expression a mix of surprise and concern [Dolly, High Contrast lighting]"
+  },
+  {
+    "id": "C19",
+    "level": "L5_COMPLEX",
+    "category": "CAUSAL_CHAIN",
+    "base_prompt": "John reads the email. He realizes the deadline has changed. He calls his team urgently and tells them to hurry.",
+    "scdg_prompt": "John reads his email, and He realizes a change in the deadline. He calls his team urgently, telling them the news, which makes them hurry [Dutch, Bright lighting]"
+  },
+  {
+    "id": "C20",
+    "level": "L5_COMPLEX",
+    "category": "MULTI_AGENT",
+    "base_prompt": "Alice cooks dinner in the kitchen while Bob sets the table. Then they eat together and talk about their day.",
+    "scdg_prompt": "Alice cooks dinner, as Bob sets the table. They eat together, moving to a new spot. They continue eating together, savoring their meal. As they finish, they share a conversation about their day [DOLLIES, WARM lighting]"
+  }
+]

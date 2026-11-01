@@ -1,0 +1,219 @@
+{
+  "exp_id": "EXP4",
+  "status": "COMPLETE",
+  "timestamp": "2026-06-21T09:57:45Z",
+  "cases_total": 5,
+  "cases_passed": 0,
+  "metrics": {
+    "avg_correct_srps": 0.6,
+    "avg_swapped_srps": 0.59,
+    "avg_hallucinated_srps": 0.0,
+    "avg_discrimination_gap": 0.01,
+    "metric_valid": false
+  },
+  "results": [
+    {
+      "case_id": "TC1",
+      "original": "John gives Mary a book.",
+      "roles": {
+        "actor": "John",
+        "recipient": "Mary",
+        "object": "book"
+      },
+      "variant_scores": {
+        "correct": {
+          "text": "John hands Mary a book.",
+          "srps": 0.8,
+          "role_scores": {
+            "actor": 1.0,
+            "recipient": 1.0,
+            "object": 1.0
+          }
+        },
+        "role_swapped": {
+          "text": "Mary hands John a book.",
+          "srps": 0.8,
+          "role_scores": {
+            "actor": 1.0,
+            "recipient": 1.0,
+            "object": 1.0
+          }
+        },
+        "hallucinated": {
+          "text": "Alice gives Bob a pen.",
+          "srps": 0.0,
+          "role_scores": {
+            "actor": 0.0,
+            "recipient": 0.0,
+            "object": 0.0
+          }
+        }
+      },
+      "discrimination": {
+        "correct_vs_swapped_gap": 0.0,
+        "correct_vs_hallucinated_gap": 0.8,
+        "passes": false
+      }
+    },
+    {
+      "case_id": "TC2",
+      "original": "Alice runs to the park.",
+      "roles": {
+        "actor": "Alice",
+        "location": "park"
+      },
+      "variant_scores": {
+        "correct": {
+          "text": "Alice quickly runs to the park.",
+          "srps": 0.4,
+          "role_scores": {
+            "actor": 1.0,
+            "location": 1.0
+          }
+        },
+        "role_swapped": {
+          "text": "The park runs to Alice.",
+          "srps": 0.4,
+          "role_scores": {
+            "actor": 1.0,
+            "location": 1.0
+          }
+        },
+        "hallucinated": {
+          "text": "Bob walks to the store.",
+          "srps": 0.0,
+          "role_scores": {
+            "actor": 0.0,
+            "location": 0.0
+          }
+        }
+      },
+      "discrimination": {
+        "correct_vs_swapped_gap": 0.0,
+        "correct_vs_hallucinated_gap": 0.4,
+        "passes": false
+      }
+    },
+    {
+      "case_id": "TC3",
+      "original": "Mary breaks the window with a hammer.",
+      "roles": {
+        "actor": "Mary",
+        "object": "window"
+      },
+      "variant_scores": {
+        "correct": {
+          "text": "Mary strikes the window with a hammer.",
+          "srps": 0.6,
+          "role_scores": {
+            "actor": 1.0,
+            "object": 1.0
+          }
+        },
+        "role_swapped": {
+          "text": "The window breaks Mary.",
+          "srps": 0.6,
+          "role_scores": {
+            "actor": 1.0,
+            "object": 1.0
+          }
+        },
+        "hallucinated": {
+          "text": "John fixes the door.",
+          "srps": 0.0,
+          "role_scores": {
+            "actor": 0.0,
+            "object": 0.0
+          }
+        }
+      },
+      "discrimination": {
+        "correct_vs_swapped_gap": 0.0,
+        "correct_vs_hallucinated_gap": 0.6,
+        "passes": false
+      }
+    },
+    {
+      "case_id": "TC4",
+      "original": "David tells Sarah the news.",
+      "roles": {
+        "actor": "David",
+        "recipient": "Sarah"
+      },
+      "variant_scores": {
+        "correct": {
+          "text": "David informs Sarah about the news.",
+          "srps": 0.55,
+          "role_scores": {
+            "actor": 1.0,
+            "recipient": 1.0
+          }
+        },
+        "role_swapped": {
+          "text": "Sarah tells David the news.",
+          "srps": 0.55,
+          "role_scores": {
+            "actor": 1.0,
+            "recipient": 1.0
+          }
+        },
+        "hallucinated": {
+          "text": "Alice speaks to Bob.",
+          "srps": 0.0,
+          "role_scores": {
+            "actor": 0.0,
+            "recipient": 0.0
+          }
+        }
+      },
+      "discrimination": {
+        "correct_vs_swapped_gap": 0.0,
+        "correct_vs_hallucinated_gap": 0.55,
+        "passes": false
+      }
+    },
+    {
+      "case_id": "TC5",
+      "original": "The student carefully studies the material.",
+      "roles": {
+        "actor": "student",
+        "manner": "carefully",
+        "object": "material"
+      },
+      "variant_scores": {
+        "correct": {
+          "text": "The student carefully examines the material.",
+          "srps": 0.65,
+          "role_scores": {
+            "actor": 1.0,
+            "manner": 1.0,
+            "object": 1.0
+          }
+        },
+        "role_swapped": {
+          "text": "The material studies the student.",
+          "srps": 0.6,
+          "role_scores": {
+            "actor": 1.0,
+            "manner": 0.0,
+            "object": 1.0
+          }
+        },
+        "hallucinated": {
+          "text": "The teacher quickly reads the book.",
+          "srps": 0.0,
+          "role_scores": {
+            "actor": 0.0,
+            "manner": 0.0,
+            "object": 0.0
+          }
+        }
+      },
+      "discrimination": {
+        "correct_vs_swapped_gap": 0.05,
+        "correct_vs_hallucinated_gap": 0.65,
+        "passes": false
+      }
+    }
+  ]
+}

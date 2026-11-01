@@ -1,0 +1,219 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+⏳ Loading DINOv2 + CLIP ...
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 2901.71it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 193/398 [00:00<00:00, 1928.76it/s]Loading weights:  97%|█████████▋| 386/398 [00:00<00:00, 1687.24it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 1737.11it/s]
+[1mCLIPModel LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                  | Status     |  | 
+-------------------------------------+------------+--+-
+text_model.embeddings.position_ids   | UNEXPECTED |  | 
+vision_model.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+✅ loaded
+  LTX-Video        A01 baseline      subj=0.757 bg=0.934 flick=0.810 dyn=8.33
+  LTX-Video        A01 scdg_enriched subj=0.835 bg=0.918 flick=0.876 dyn=9.04
+  LTX-Video        A02 baseline      subj=0.993 bg=0.998 flick=1.000 dyn=0.00
+  LTX-Video        A02 scdg_enriched subj=0.803 bg=0.937 flick=0.921 dyn=2.90
+  LTX-Video        A03 baseline      subj=0.884 bg=0.964 flick=0.945 dyn=2.70
+  LTX-Video        A03 scdg_enriched subj=0.853 bg=0.959 flick=0.913 dyn=8.48
+  LTX-Video        A04 baseline      subj=0.881 bg=0.971 flick=0.934 dyn=3.26
+  LTX-Video        A04 scdg_enriched subj=0.827 bg=0.936 flick=0.922 dyn=3.90
+  LTX-Video        B01 baseline      subj=0.737 bg=0.929 flick=0.897 dyn=5.36
+  LTX-Video        B01 scdg_enriched subj=0.661 bg=0.873 flick=0.786 dyn=4.51
+  LTX-Video        B02 baseline      subj=0.978 bg=0.991 flick=0.983 dyn=0.32
+  LTX-Video        B02 scdg_enriched subj=0.985 bg=0.985 flick=0.968 dyn=1.67
+  LTX-Video        B03 baseline      subj=0.931 bg=0.953 flick=0.948 dyn=1.80
+  LTX-Video        B03 scdg_enriched subj=0.951 bg=0.955 flick=0.918 dyn=9.18
+  LTX-Video        B04 baseline      subj=0.775 bg=0.954 flick=0.902 dyn=0.01
+  LTX-Video        B04 scdg_enriched subj=0.970 bg=0.958 flick=0.951 dyn=4.40
+  LTX-Video        C01 baseline      subj=0.770 bg=0.939 flick=0.949 dyn=4.19
+  LTX-Video        C01 scdg_enriched subj=0.658 bg=0.879 flick=0.774 dyn=7.47
+  LTX-Video        C02 baseline      subj=0.839 bg=0.959 flick=0.973 dyn=1.61
+  LTX-Video        C02 scdg_enriched subj=0.806 bg=0.939 flick=0.923 dyn=3.74
+  LTX-Video        C03 baseline      subj=0.858 bg=0.947 flick=0.922 dyn=3.05
+  LTX-Video        C03 scdg_enriched subj=0.756 bg=0.919 flick=0.956 dyn=2.36
+  LTX-Video        C05 baseline      subj=0.698 bg=0.896 flick=0.792 dyn=11.53
+  LTX-Video        C05 scdg_enriched subj=0.701 bg=0.880 flick=0.772 dyn=8.73
+  HunyuanVideo     A01 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     A01 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     A02 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     A02 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     A03 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     A03 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     A04 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     A04 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     B01 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     B01 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     B02 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     B02 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     B03 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     B03 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     B04 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     B04 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     C01 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     C01 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     C02 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     C02 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     C03 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     C03 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     C05 baseline      subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  HunyuanVideo     C05 scdg_enriched subj=1.000 bg=1.000 flick=1.000 dyn=0.00
+  CogVideoX_5B     A01 baseline      subj=0.822 bg=0.908 flick=0.917 dyn=10.89
+  CogVideoX_5B     A01 scdg_enriched subj=0.780 bg=0.933 flick=0.954 dyn=6.86
+  CogVideoX_5B     A02 baseline      subj=0.997 bg=0.998 flick=0.999 dyn=0.02
+  CogVideoX_5B     A02 scdg_enriched subj=0.990 bg=0.996 flick=1.000 dyn=0.00
+  CogVideoX_5B     A03 baseline      subj=0.983 bg=0.992 flick=0.999 dyn=0.00
+  CogVideoX_5B     A03 scdg_enriched subj=0.993 bg=0.995 flick=0.999 dyn=0.00
+  CogVideoX_5B     A04 baseline      subj=0.942 bg=0.991 flick=1.000 dyn=0.00
+  CogVideoX_5B     A04 scdg_enriched subj=0.988 bg=0.998 flick=1.000 dyn=0.00
+  CogVideoX_5B     B01 baseline      subj=0.912 bg=0.966 flick=0.977 dyn=1.59
+  CogVideoX_5B     B01 scdg_enriched subj=0.875 bg=0.922 flick=0.975 dyn=0.15
+  CogVideoX_5B     B02 baseline      subj=0.982 bg=0.996 flick=1.000 dyn=0.00
+  CogVideoX_5B     B02 scdg_enriched subj=0.988 bg=0.998 flick=1.000 dyn=0.00
+  CogVideoX_5B     B03 baseline      subj=0.991 bg=1.000 flick=1.000 dyn=0.00
+  CogVideoX_5B     B03 scdg_enriched subj=0.985 bg=0.997 flick=1.000 dyn=0.00
+  CogVideoX_5B     B04 baseline      subj=0.990 bg=0.997 flick=0.999 dyn=0.00
+  CogVideoX_5B     B04 scdg_enriched subj=0.974 bg=0.997 flick=0.999 dyn=0.02
+  CogVideoX_5B     C01 baseline      subj=0.664 bg=0.917 flick=0.953 dyn=2.49
+  CogVideoX_5B     C01 scdg_enriched subj=0.799 bg=0.943 flick=0.970 dyn=1.47
+  CogVideoX_5B     C02 baseline      subj=0.986 bg=0.998 flick=1.000 dyn=0.00
+  CogVideoX_5B     C02 scdg_enriched subj=0.987 bg=1.000 flick=1.000 dyn=0.00
+  CogVideoX_5B     C03 baseline      subj=0.987 bg=0.993 flick=0.999 dyn=0.00
+  CogVideoX_5B     C03 scdg_enriched subj=0.997 bg=0.999 flick=0.999 dyn=0.00
+  CogVideoX_5B     C05 baseline      subj=0.860 bg=0.944 flick=0.956 dyn=3.91
+  CogVideoX_5B     C05 scdg_enriched subj=0.883 bg=0.953 flick=0.993 dyn=0.59
+  Mochi            A01 baseline      subj=0.864 bg=0.945 flick=0.950 dyn=5.51
+  Mochi            A01 scdg_enriched subj=0.874 bg=0.933 flick=0.892 dyn=5.69
+  Mochi            A02 baseline      subj=0.934 bg=0.984 flick=0.970 dyn=2.26
+  Mochi            A02 scdg_enriched subj=0.889 bg=0.970 flick=0.978 dyn=0.42
+  Mochi            A03 baseline      subj=0.933 bg=0.980 flick=0.986 dyn=0.99
+  Mochi            A03 scdg_enriched subj=0.955 bg=0.982 flick=0.975 dyn=1.60
+  Mochi            A04 baseline      subj=0.862 bg=0.960 flick=0.982 dyn=0.83
+  Mochi            A04 scdg_enriched subj=0.779 bg=0.948 flick=0.983 dyn=0.42
+  Mochi            B01 baseline      subj=0.826 bg=0.940 flick=0.973 dyn=0.93
+  Mochi            B01 scdg_enriched subj=0.761 bg=0.924 flick=0.966 dyn=0.26
+  Mochi            B02 baseline      subj=0.991 bg=0.995 flick=0.995 dyn=0.27
+  Mochi            B02 scdg_enriched subj=0.951 bg=0.985 flick=0.994 dyn=0.37
+  Mochi            B03 baseline      subj=0.955 bg=0.983 flick=0.985 dyn=0.76
+  Mochi            B03 scdg_enriched subj=0.989 bg=0.984 flick=0.988 dyn=0.76
+  Mochi            B04 baseline      subj=0.979 bg=0.988 flick=0.992 dyn=0.58
+  Mochi            B04 scdg_enriched subj=0.960 bg=0.982 flick=0.990 dyn=0.57
+  Mochi            C01 baseline      subj=0.879 bg=0.942 flick=0.939 dyn=6.22
+  Mochi            C01 scdg_enriched subj=0.774 bg=0.918 flick=0.941 dyn=1.04
+  Mochi            C02 baseline      subj=0.862 bg=0.957 flick=0.984 dyn=1.21
+  Mochi            C02 scdg_enriched subj=0.863 bg=0.950 flick=0.965 dyn=2.59
+  Mochi            C03 baseline      subj=0.977 bg=0.992 flick=0.990 dyn=0.48
+  Mochi            C03 scdg_enriched subj=0.926 bg=0.980 flick=0.983 dyn=0.39
+  Mochi            C05 baseline      subj=0.910 bg=0.943 flick=0.972 dyn=1.56
+  Mochi            C05 scdg_enriched subj=0.934 bg=0.979 flick=0.987 dyn=0.76
+  Wan2.1-1.3B      A01 baseline      subj=0.828 bg=0.934 flick=0.907 dyn=6.54
+  Wan2.1-1.3B      A01 scdg_enriched subj=0.892 bg=0.948 flick=0.929 dyn=7.62
+  Wan2.1-1.3B      A02 baseline      subj=0.877 bg=0.946 flick=0.950 dyn=3.36
+  Wan2.1-1.3B      A02 scdg_enriched subj=0.818 bg=0.959 flick=0.964 dyn=3.07
+  Wan2.1-1.3B      A03 baseline      subj=0.948 bg=0.967 flick=0.930 dyn=3.28
+  Wan2.1-1.3B      A03 scdg_enriched subj=0.967 bg=0.979 flick=0.973 dyn=1.87
+  Wan2.1-1.3B      A04 baseline      subj=0.864 bg=0.931 flick=0.923 dyn=5.52
+  Wan2.1-1.3B      A04 scdg_enriched subj=0.827 bg=0.926 flick=0.926 dyn=3.14
+  Wan2.1-1.3B      B01 baseline      subj=0.921 bg=0.952 flick=0.929 dyn=6.90
+  Wan2.1-1.3B      B01 scdg_enriched subj=0.780 bg=0.910 flick=0.944 dyn=3.06
+  Wan2.1-1.3B      B02 baseline      subj=0.968 bg=0.983 flick=0.956 dyn=2.68
+  Wan2.1-1.3B      B02 scdg_enriched subj=0.924 bg=0.976 flick=0.958 dyn=3.63
+  Wan2.1-1.3B      B03 baseline      subj=0.957 bg=0.967 flick=0.955 dyn=3.23
+  Wan2.1-1.3B      B03 scdg_enriched subj=0.902 bg=0.951 flick=0.943 dyn=4.12
+  Wan2.1-1.3B      B04 baseline      subj=0.869 bg=0.948 flick=0.947 dyn=3.03
+  Wan2.1-1.3B      B04 scdg_enriched subj=0.942 bg=0.974 flick=0.967 dyn=2.43
+  Wan2.1-1.3B      C01 baseline      subj=0.795 bg=0.905 flick=0.909 dyn=5.85
+  Wan2.1-1.3B      C01 scdg_enriched subj=0.736 bg=0.906 flick=0.933 dyn=5.93
+  Wan2.1-1.3B      C02 baseline      subj=0.822 bg=0.917 flick=0.923 dyn=5.82
+  Wan2.1-1.3B      C02 scdg_enriched subj=0.824 bg=0.924 flick=0.939 dyn=4.32
+  Wan2.1-1.3B      C03 baseline      subj=0.855 bg=0.935 flick=0.925 dyn=5.51
+  Wan2.1-1.3B      C03 scdg_enriched subj=0.836 bg=0.958 flick=0.935 dyn=6.13
+  Wan2.1-1.3B      C05 baseline      subj=0.896 bg=0.922 flick=0.923 dyn=5.46
+  Wan2.1-1.3B      C05 scdg_enriched subj=0.772 bg=0.898 flick=0.911 dyn=9.45
+  Wan2.2-TI2V-5B   A01 baseline      subj=0.850 bg=0.915 flick=0.840 dyn=13.12
+  Wan2.2-TI2V-5B   A01 scdg_enriched subj=0.703 bg=0.838 flick=0.810 dyn=11.41
+  Wan2.2-TI2V-5B   A02 baseline      subj=0.972 bg=0.974 flick=0.968 dyn=2.01
+  Wan2.2-TI2V-5B   A02 scdg_enriched subj=0.894 bg=0.953 flick=0.978 dyn=1.33
+  Wan2.2-TI2V-5B   A03 baseline      subj=0.923 bg=0.968 flick=0.902 dyn=5.84
+  Wan2.2-TI2V-5B   A03 scdg_enriched subj=0.901 bg=0.968 flick=0.945 dyn=2.56
+  Wan2.2-TI2V-5B   A04 baseline      subj=0.890 bg=0.947 flick=0.927 dyn=5.43
+  Wan2.2-TI2V-5B   A04 scdg_enriched subj=0.861 bg=0.946 flick=0.942 dyn=5.29
+  Wan2.2-TI2V-5B   B01 baseline      subj=0.790 bg=0.926 flick=0.914 dyn=6.16
+  Wan2.2-TI2V-5B   B01 scdg_enriched subj=0.839 bg=0.936 flick=0.871 dyn=6.00
+  Wan2.2-TI2V-5B   B02 baseline      subj=0.977 bg=0.986 flick=0.958 dyn=2.93
+  Wan2.2-TI2V-5B   B02 scdg_enriched subj=0.881 bg=0.956 flick=0.952 dyn=3.96
+  Wan2.2-TI2V-5B   B03 baseline      subj=0.934 bg=0.960 flick=0.937 dyn=3.45
+  Wan2.2-TI2V-5B   B03 scdg_enriched subj=0.926 bg=0.955 flick=0.890 dyn=11.34
+  Wan2.2-TI2V-5B   B04 baseline      subj=0.953 bg=0.971 flick=0.968 dyn=2.02
+  Wan2.2-TI2V-5B   B04 scdg_enriched subj=0.969 bg=0.981 flick=0.979 dyn=1.46
+  Wan2.2-TI2V-5B   C01 baseline      subj=0.715 bg=0.923 flick=0.852 dyn=7.17
+  Wan2.2-TI2V-5B   C01 scdg_enriched subj=0.690 bg=0.881 flick=0.807 dyn=7.30
+  Wan2.2-TI2V-5B   C02 baseline      subj=0.910 bg=0.947 flick=0.897 dyn=9.49
+  Wan2.2-TI2V-5B   C02 scdg_enriched subj=0.779 bg=0.927 flick=0.864 dyn=9.38
+  Wan2.2-TI2V-5B   C03 baseline      subj=0.871 bg=0.958 flick=0.915 dyn=3.48
+  Wan2.2-TI2V-5B   C03 scdg_enriched subj=0.911 bg=0.964 flick=0.955 dyn=3.06
+  Wan2.2-TI2V-5B   C05 baseline      subj=0.859 bg=0.900 flick=0.829 dyn=9.11
+  Wan2.2-TI2V-5B   C05 scdg_enriched subj=0.778 bg=0.810 flick=0.765 dyn=8.95
+  Wan2.2-A14B      A01 baseline      subj=0.793 bg=0.905 flick=0.769 dyn=13.61
+  Wan2.2-A14B      A01 scdg_enriched subj=0.832 bg=0.916 flick=0.770 dyn=12.88
+  Wan2.2-A14B      A02 baseline      subj=0.916 bg=0.966 flick=0.904 dyn=5.75
+  Wan2.2-A14B      A02 scdg_enriched subj=0.882 bg=0.948 flick=0.942 dyn=3.14
+  Wan2.2-A14B      A03 baseline      subj=0.934 bg=0.952 flick=0.940 dyn=4.07
+  Wan2.2-A14B      A03 scdg_enriched subj=0.946 bg=0.983 flick=0.892 dyn=8.30
+  Wan2.2-A14B      A04 baseline      subj=0.905 bg=0.955 flick=0.945 dyn=4.79
+  Wan2.2-A14B      A04 scdg_enriched subj=0.776 bg=0.927 flick=0.943 dyn=4.24
+  Wan2.2-A14B      B01 baseline      subj=0.897 bg=0.940 flick=0.867 dyn=9.33
+  Wan2.2-A14B      B01 scdg_enriched subj=0.897 bg=0.924 flick=0.946 dyn=6.74
+  Wan2.2-A14B      B02 baseline      subj=0.961 bg=0.970 flick=0.890 dyn=10.68
+  Wan2.2-A14B      B02 scdg_enriched subj=0.948 bg=0.976 flick=0.926 dyn=7.79
+  Wan2.2-A14B      B03 baseline      subj=0.939 bg=0.973 flick=0.838 dyn=8.79
+  Wan2.2-A14B      B03 scdg_enriched subj=0.891 bg=0.951 flick=0.942 dyn=6.52
+  Wan2.2-A14B      B04 baseline      subj=0.980 bg=0.976 flick=0.979 dyn=0.93
+  Wan2.2-A14B      B04 scdg_enriched subj=0.931 bg=0.965 flick=0.997 dyn=0.04
+  Wan2.2-A14B      C01 baseline      subj=0.806 bg=0.936 flick=0.897 dyn=6.41
+  Wan2.2-A14B      C01 scdg_enriched subj=0.727 bg=0.880 flick=0.852 dyn=12.29
+  Wan2.2-A14B      C02 baseline      subj=0.867 bg=0.955 flick=0.820 dyn=14.01
+  Wan2.2-A14B      C02 scdg_enriched subj=0.972 bg=0.970 flick=0.950 dyn=3.49
+  Wan2.2-A14B      C03 baseline      subj=0.951 bg=0.962 flick=0.912 dyn=4.95
+  Wan2.2-A14B      C03 scdg_enriched subj=0.894 bg=0.964 flick=0.915 dyn=8.28
+  Wan2.2-A14B      C05 baseline      subj=0.960 bg=0.952 flick=0.876 dyn=14.78
+  Wan2.2-A14B      C05 scdg_enriched subj=0.952 bg=0.982 flick=0.977 dyn=1.14
+  LTX-2            A01 baseline      subj=0.905 bg=0.951 flick=0.961 dyn=4.09
+  LTX-2            A01 scdg_enriched subj=0.844 bg=0.903 flick=0.883 dyn=10.19
+  LTX-2            A02 baseline      subj=0.760 bg=0.872 flick=0.888 dyn=4.60
+  LTX-2            A02 scdg_enriched subj=0.914 bg=0.977 flick=0.973 dyn=2.46
+  LTX-2            A03 baseline      subj=0.996 bg=0.997 flick=0.995 dyn=0.27
+  LTX-2            A03 scdg_enriched subj=0.946 bg=0.975 flick=0.966 dyn=2.32
+  LTX-2            A04 baseline      subj=0.912 bg=0.965 flick=0.944 dyn=4.19
+  LTX-2            A04 scdg_enriched subj=0.929 bg=0.967 flick=0.979 dyn=1.29
+  LTX-2            B01 baseline      subj=0.947 bg=0.967 flick=0.970 dyn=3.64
+  LTX-2            B01 scdg_enriched subj=0.687 bg=0.893 flick=0.924 dyn=1.87
+  LTX-2            B02 baseline      subj=0.984 bg=0.994 flick=0.995 dyn=0.23
+  LTX-2            B02 scdg_enriched subj=0.985 bg=0.989 flick=0.973 dyn=1.83
+  LTX-2            B03 baseline      subj=0.995 bg=0.986 flick=0.973 dyn=2.29
+  LTX-2            B03 scdg_enriched subj=0.973 bg=0.978 flick=0.981 dyn=1.67
+  LTX-2            B04 baseline      subj=0.984 bg=0.982 flick=0.977 dyn=2.05
+  LTX-2            B04 scdg_enriched subj=0.959 bg=0.983 flick=0.969 dyn=1.95
+  LTX-2            C01 baseline      subj=0.879 bg=0.961 flick=0.987 dyn=1.28
+  LTX-2            C01 scdg_enriched subj=0.894 bg=0.954 flick=0.947 dyn=6.70
+  LTX-2            C02 baseline      subj=0.902 bg=0.975 flick=0.989 dyn=1.13
+  LTX-2            C02 scdg_enriched subj=0.914 bg=0.968 flick=0.982 dyn=1.53
+  LTX-2            C03 baseline      subj=0.857 bg=0.948 flick=0.936 dyn=2.81
+  LTX-2            C03 scdg_enriched subj=0.960 bg=0.990 flick=0.986 dyn=2.67
+  LTX-2            C05 baseline      subj=0.901 bg=0.938 flick=0.974 dyn=1.89
+  LTX-2            C05 scdg_enriched subj=0.916 bg=0.959 flick=0.963 dyn=2.82
+
+✅ Saved -> exp2_outputs/vbench_quality.json
+
+=== QUALITY: SCDG delta vs baseline (≈0 = quality preserved) ===
+Model              subj_Δ     bg_Δ  flick_Δ    dyn_Δ
+LTX-Video          -0.024   -0.025   -0.031   +2.017
+HunyuanVideo       +0.000   +0.000   +0.000   +0.000
+CogVideoX_5B       +0.010   +0.003   +0.007   -0.819
+Mochi              -0.026   -0.006   -0.006   -0.560
+Wan2.1-1.3B        -0.032   +0.000   +0.012   -0.199
+Wan2.2-TI2V-5B     -0.043   -0.022   -0.012   +0.153
+Wan2.2-A14B        -0.022   -0.005   +0.035   -1.937
+LTX-2              -0.008   -0.000   -0.005   +0.736

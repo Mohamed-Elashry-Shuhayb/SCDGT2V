@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ls *)",
+      "Bash(pandoc -t markdown Draft_8888.docx -o /tmp/claude-1000/-home-tahaluf-Desktop-Elashry-scdg-t2v/762c25b9-1423-481d-a04b-2f50c2bd0f9e/scratchpad/draft_current.md)",
+      "Bash(rtk wc *)",
+      "Bash(rtk grep *)"
+    ]
+  }
+}

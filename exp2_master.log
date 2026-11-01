@@ -1,0 +1,10 @@
+[master] ==== WAN_MODEL=2.1-1.3B ====
+[master] finished Wan 2.1-1.3B (mp4: 24)
+[master] ==== WAN_MODEL=2.2-TI2V-5B ====
+[master] finished Wan 2.2-TI2V-5B (mp4: 24)
+[master] ==== WAN_MODEL=2.2-A14B ====
+[master] finished Wan 2.2-A14B (mp4: 24)
+[master] ==== LTX-2 ====
+run_exp2_remaining.sh: line 13: 1813474 Killed                  python3 exp2_local_ab_ltx2.py > exp2_ltx2.log 2>&1
+[master] finished LTX-2 (mp4: 5)
+[master] ALL REMAINING MODELS COMPLETE
