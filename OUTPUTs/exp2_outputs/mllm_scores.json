@@ -1,0 +1,2880 @@
+{
+  "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "timestamp": "2026-06-30T14:06:41.342026",
+  "summary": {
+    "LTX-Video": {
+      "baseline_mean": 0.5714285714285714,
+      "scdg_mean": 0.6284722222222222,
+      "delta": 0.05704365079365081
+    },
+    "HunyuanVideo": {
+      "baseline_mean": 0.8854166666666666,
+      "scdg_mean": 0.8854166666666666,
+      "delta": 0.0
+    },
+    "CogVideoX_5B": {
+      "baseline_mean": 0.375,
+      "scdg_mean": 0.5208333333333334,
+      "delta": 0.14583333333333337
+    },
+    "Mochi": {
+      "baseline_mean": 0.5868055555555556,
+      "scdg_mean": 0.7118055555555555,
+      "delta": 0.12499999999999989
+    },
+    "Wan2.1-1.3B": {
+      "baseline_mean": 0.638888888888889,
+      "scdg_mean": 0.7256944444444445,
+      "delta": 0.08680555555555558
+    },
+    "Wan2.2-TI2V-5B": {
+      "baseline_mean": 0.5,
+      "scdg_mean": 0.5868055555555556,
+      "delta": 0.08680555555555558
+    },
+    "Wan2.2-A14B": {
+      "baseline_mean": 0.7159090909090909,
+      "scdg_mean": 0.8229166666666666,
+      "delta": 0.10700757575757569
+    },
+    "LTX-2": {
+      "baseline_mean": 0.5151515151515151,
+      "scdg_mean": 0.84375,
+      "delta": 0.32859848484848486
+    }
+  },
+  "results": [
+    {
+      "model": "LTX-Video",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.75,
+      "per_check": [
+        0.5,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.5, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.8333333333333334,
+      "per_check": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 1.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.6666666666666666,
+      "per_check": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.5, \"2\": 1.0, \"3\": 0.5}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.5,
+      "per_check": [
+        0.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "n_checks": 4,
+      "raw": "{}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "n_checks": 4,
+      "raw": "{}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.25,
+      "per_check": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.6666666666666666,
+      "per_check": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.5, \"2\": 0.5, \"3\": 1.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 0.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.75,
+      "per_check": [
+        1.0,
+        0.5
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.5}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.75,
+      "per_check": [
+        1.0,
+        0.5
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.5}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0, \"4\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0, \"4\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null,
+        null
+      ],
+      "n_checks": 3,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": null,
+      "per_check": [
+        null,
+        null,
+        null
+      ],
+      "n_checks": 3,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 0.0}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 0.0}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.75,
+      "per_check": [
+        1.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 1.0, \"4\": 0.5}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.625,
+      "per_check": [
+        1.0,
+        1.0,
+        0.0,
+        0.5
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.0, \"4\": 0.5}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "n_checks": 4,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": null,
+      "per_check": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "n_checks": 4,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null,
+        null
+      ],
+      "n_checks": 3,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": null,
+      "per_check": [
+        null,
+        null,
+        null
+      ],
+      "n_checks": 3,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.0}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.0}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.75,
+      "per_check": [
+        1.0,
+        0.5
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.5}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.8333333333333334,
+      "per_check": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.75,
+      "per_check": [
+        0.5,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.5, \"2\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.625,
+      "per_check": [
+        1.0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 0.5, \"4\": 0.5}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.25,
+      "per_check": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.375,
+      "per_check": [
+        1.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.3333333333333333,
+      "per_check": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.6666666666666666,
+      "per_check": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.25,
+      "per_check": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 0.5, \"2\": 0.5, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.375,
+      "per_check": [
+        1.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 0.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 0.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.75,
+      "per_check": [
+        0.5,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.5, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.625,
+      "per_check": [
+        1.0,
+        0.0,
+        1.0,
+        0.5
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.0, \"3\": 1.0, \"4\": 0.5}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0, \"4\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.6666666666666666,
+      "per_check": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.5, \"2\": 0.5, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.8333333333333334,
+      "per_check": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.25,
+      "per_check": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 0.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.3333333333333333,
+      "per_check": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 1.0, \"3\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.5,
+      "per_check": [
+        0.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.5,
+      "per_check": [
+        0.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.5,
+      "per_check": [
+        0.5,
+        1.0,
+        0.0,
+        0.5
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 0.5, \"2\": 1.0, \"3\": 0.0, \"4\": 0.5}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.25,
+      "per_check": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.8333333333333334,
+      "per_check": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.625,
+      "per_check": [
+        1.0,
+        1.0,
+        0.0,
+        0.5
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.0, \"4\": 0.5}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.375,
+      "per_check": [
+        1.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 0.75,
+      "per_check": [
+        1.0,
+        0.5
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.5}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 0.5,
+      "per_check": [
+        0.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.5,
+      "per_check": [
+        0.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.75,
+      "per_check": [
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.0, \"3\": 1.0, \"4\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.625,
+      "per_check": [
+        1.0,
+        1.0,
+        0.0,
+        0.5
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.0, \"4\": 0.5}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.75,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        0.5
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 0.5}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.375,
+      "per_check": [
+        1.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.0, \"2\": 0.0}"
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.0,
+      "per_check": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 0.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        0.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A02",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.3333333333333333,
+      "per_check": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "n_checks": 3,
+      "raw": "{\n  \"1\": 0.0,\n  \"2\": 1.0,\n  \"3\": 0.0\n}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A03",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 0.5,
+      "per_check": [
+        0.5,
+        0.5
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.5, \"2\": 0.5}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A04",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "scdg_enriched",
+      "score": 0.5,
+      "per_check": [
+        0.5,
+        0.5
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 0.5, \"2\": 0.5}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.25,
+      "per_check": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B01",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.875,
+      "per_check": [
+        1.0,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.5, \"4\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B02",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.25,
+      "per_check": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.3333333333333333,
+      "per_check": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 0.0, \"2\": 0.0, \"3\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B03",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "baseline",
+      "score": 0.375,
+      "per_check": [
+        1.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 0.5, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B04",
+      "tier": "B",
+      "category": "multi-event",
+      "variant": "scdg_enriched",
+      "score": 0.5,
+      "per_check": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "n_checks": 4,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 0.0, \"4\": 0.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 0.75,
+      "per_check": [
+        1.0,
+        0.5
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.5}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C01",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 0.75,
+      "per_check": [
+        1.0,
+        0.5
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 0.5}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C02",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C03",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "baseline",
+      "score": null,
+      "per_check": [
+        null,
+        null
+      ],
+      "n_checks": 2,
+      "raw": "{}"
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C05",
+      "tier": "C",
+      "category": "instrumental",
+      "variant": "scdg_enriched",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0
+      ],
+      "n_checks": 2,
+      "raw": "{\"1\": 1.0, \"2\": 1.0}"
+    }
+  ]
+}

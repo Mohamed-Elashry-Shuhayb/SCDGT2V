@@ -1,0 +1,28 @@
+{
+  "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "timestamp": "2026-06-30T13:31:04.634499",
+  "summary": {
+    "LTX-Video": {
+      "baseline_mean": 1.0,
+      "scdg_mean": null,
+      "delta": null
+    }
+  },
+  "results": [
+    {
+      "model": "LTX-Video",
+      "case_id": "A01",
+      "tier": "A",
+      "category": "role-binding",
+      "variant": "baseline",
+      "score": 1.0,
+      "per_check": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "n_checks": 3,
+      "raw": "{\"1\": 1.0, \"2\": 1.0, \"3\": 1.0}"
+    }
+  ]
+}
