@@ -1,0 +1,104 @@
+{
+  "rows": [
+    {
+      "model": "LTX-2",
+      "baseline": 0.5151515151515151,
+      "scdg": 0.84375,
+      "delta": 0.32859848484848486,
+      "params_b": 22.0,
+      "family": "LTX-2",
+      "arch": "DiT+audio",
+      "text_encoder": "T5-XXL",
+      "vae": "spatiotemporal",
+      "moe": false
+    },
+    {
+      "model": "CogVideoX_5B",
+      "baseline": 0.375,
+      "scdg": 0.5208333333333334,
+      "delta": 0.14583333333333337,
+      "params_b": 5.0,
+      "family": "CogVideoX",
+      "arch": "Expert-DiT",
+      "text_encoder": "T5-XXL",
+      "vae": "3D",
+      "moe": false
+    },
+    {
+      "model": "Mochi",
+      "baseline": 0.5868055555555556,
+      "scdg": 0.7118055555555555,
+      "delta": 0.12499999999999989,
+      "params_b": 10.0,
+      "family": "Mochi",
+      "arch": "AsymmDiT",
+      "text_encoder": "T5-XXL",
+      "vae": "3D",
+      "moe": false
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "baseline": 0.7159090909090909,
+      "scdg": 0.8229166666666666,
+      "delta": 0.10700757575757569,
+      "params_b": 14.0,
+      "family": "Wan2.2",
+      "arch": "MoE-DiT",
+      "text_encoder": "umT5-XXL",
+      "vae": "Wan-VAE",
+      "moe": true
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "baseline": 0.638888888888889,
+      "scdg": 0.7256944444444445,
+      "delta": 0.08680555555555558,
+      "params_b": 1.3,
+      "family": "Wan2.1",
+      "arch": "DiT",
+      "text_encoder": "umT5-XXL",
+      "vae": "Wan-VAE",
+      "moe": false
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "baseline": 0.5,
+      "scdg": 0.5868055555555556,
+      "delta": 0.08680555555555558,
+      "params_b": 5.0,
+      "family": "Wan2.2",
+      "arch": "DiT",
+      "text_encoder": "umT5-XXL",
+      "vae": "Wan2.2 HC-VAE",
+      "moe": false
+    },
+    {
+      "model": "LTX-Video",
+      "baseline": 0.5714285714285714,
+      "scdg": 0.6284722222222222,
+      "delta": 0.05704365079365081,
+      "params_b": 2.0,
+      "family": "LTX",
+      "arch": "DiT",
+      "text_encoder": "T5-XXL",
+      "vae": "spatiotemporal",
+      "moe": false
+    },
+    {
+      "model": "HunyuanVideo",
+      "baseline": 0.8854166666666666,
+      "scdg": 0.8854166666666666,
+      "delta": 0.0,
+      "params_b": 13.0,
+      "family": "Hunyuan",
+      "arch": "MMDiT dual",
+      "text_encoder": "MLLM+CLIP",
+      "vae": "Causal 3D",
+      "moe": false
+    }
+  ],
+  "correlations": {
+    "delta_vs_baseline": -0.5364627896524733,
+    "delta_vs_params": 0.6071441698329705
+  }
+}

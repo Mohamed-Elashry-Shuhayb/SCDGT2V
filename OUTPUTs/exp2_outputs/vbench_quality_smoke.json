@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-30T15:10:35.500097",
+  "dims": [
+    "subject_consistency",
+    "background_consistency",
+    "temporal_flickering",
+    "dynamic_degree"
+  ],
+  "summary": {
+    "LTX-Video": {
+      "subject_consistency": {
+        "baseline": 0.7565445303916931,
+        "scdg": null,
+        "delta": null
+      },
+      "background_consistency": {
+        "baseline": 0.9338040351867676,
+        "scdg": null,
+        "delta": null
+      },
+      "temporal_flickering": {
+        "baseline": 0.8102837651968002,
+        "scdg": null,
+        "delta": null
+      },
+      "dynamic_degree": {
+        "baseline": 8.331179587046305,
+        "scdg": null,
+        "delta": null
+      }
+    }
+  },
+  "results": [
+    {
+      "model": "LTX-Video",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.7565445303916931,
+      "background_consistency": 0.9338040351867676,
+      "temporal_flickering": 0.8102837651968002,
+      "dynamic_degree": 8.331179587046305
+    }
+  ]
+}

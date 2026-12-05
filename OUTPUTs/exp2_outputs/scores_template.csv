@@ -1,0 +1,5 @@
+case_id,tier,category,model,baseline_role_clarity,baseline_role_order,scdg_role_clarity,scdg_role_order,winner,notes
+A01,A,role-binding,LTX-Video,,,,,,
+A01,A,role-binding,HunyuanVideo,,,,,,
+A01,A,role-binding,CogVideoX_5B,,,,,,
+A02,A,role-binding,LTX-Video,,,,,,

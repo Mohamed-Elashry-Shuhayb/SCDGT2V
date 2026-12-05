@@ -1,0 +1,2109 @@
+{
+  "timestamp": "2026-06-30T15:16:40.717119",
+  "dims": [
+    "subject_consistency",
+    "background_consistency",
+    "temporal_flickering",
+    "dynamic_degree"
+  ],
+  "summary": {
+    "LTX-Video": {
+      "subject_consistency": {
+        "baseline": 0.8416583935419718,
+        "scdg": 0.8172414004802704,
+        "delta": -0.02441699306170142
+      },
+      "background_consistency": {
+        "baseline": 0.9528561035792033,
+        "scdg": 0.9282268285751343,
+        "delta": -0.024629275004068973
+      },
+      "temporal_flickering": {
+        "baseline": 0.9211533182072648,
+        "scdg": 0.8899016218880812,
+        "delta": -0.031251696319183564
+      },
+      "dynamic_degree": {
+        "baseline": 3.5135599949186926,
+        "scdg": 5.530730117857456,
+        "delta": 2.0171701229387637
+      }
+    },
+    "HunyuanVideo": {
+      "subject_consistency": {
+        "baseline": 0.9999999403953552,
+        "scdg": 0.9999999403953552,
+        "delta": 0.0
+      },
+      "background_consistency": {
+        "baseline": 0.9999999403953552,
+        "scdg": 0.9999999403953552,
+        "delta": 0.0
+      },
+      "temporal_flickering": {
+        "baseline": 1.0,
+        "scdg": 1.0,
+        "delta": 0.0
+      },
+      "dynamic_degree": {
+        "baseline": 0.0,
+        "scdg": 0.0,
+        "delta": 0.0
+      }
+    },
+    "CogVideoX_5B": {
+      "subject_consistency": {
+        "baseline": 0.9264073719580969,
+        "scdg": 0.9367035379012426,
+        "delta": 0.010296165943145752
+      },
+      "background_consistency": {
+        "baseline": 0.975035215417544,
+        "scdg": 0.9776589721441269,
+        "delta": 0.002623756726582882
+      },
+      "temporal_flickering": {
+        "baseline": 0.9832660960443415,
+        "scdg": 0.9906781169417324,
+        "delta": 0.007412020897390903
+      },
+      "dynamic_degree": {
+        "baseline": 1.5755266702180126,
+        "scdg": 0.7566930731803899,
+        "delta": -0.8188335970376227
+      }
+    },
+    "Mochi": {
+      "subject_consistency": {
+        "baseline": 0.9143433670202891,
+        "scdg": 0.8879719028870264,
+        "delta": -0.026371464133262634
+      },
+      "background_consistency": {
+        "baseline": 0.9674278150002161,
+        "scdg": 0.961365262667338,
+        "delta": -0.006062552332878113
+      },
+      "temporal_flickering": {
+        "baseline": 0.9764276049487913,
+        "scdg": 0.9701297074789181,
+        "delta": -0.006297897469873193
+      },
+      "dynamic_degree": {
+        "baseline": 1.7995446080134974,
+        "scdg": 1.2397050293317686,
+        "delta": -0.5598395786817287
+      }
+    },
+    "Wan2.1-1.3B": {
+      "subject_consistency": {
+        "baseline": 0.8833369414011637,
+        "scdg": 0.8515597333510717,
+        "delta": -0.03177720805009199
+      },
+      "background_consistency": {
+        "baseline": 0.9423296004533768,
+        "scdg": 0.9424074292182922,
+        "delta": 7.782876491546631e-05
+      },
+      "temporal_flickering": {
+        "baseline": 0.9313720781356096,
+        "scdg": 0.9435506192967296,
+        "delta": 0.012178541161119938
+      },
+      "dynamic_degree": {
+        "baseline": 4.765339554059836,
+        "scdg": 4.565934537185563,
+        "delta": -0.19940501687427314
+      }
+    },
+    "Wan2.2-TI2V-5B": {
+      "subject_consistency": {
+        "baseline": 0.8869687567154566,
+        "scdg": 0.8443714926640192,
+        "delta": -0.04259726405143738
+      },
+      "background_consistency": {
+        "baseline": 0.9480259021123251,
+        "scdg": 0.9262942125399908,
+        "delta": -0.02173168957233429
+      },
+      "temporal_flickering": {
+        "baseline": 0.9087997088208795,
+        "scdg": 0.8965411122577885,
+        "delta": -0.012258596563090918
+      },
+      "dynamic_degree": {
+        "baseline": 5.8509788044624855,
+        "scdg": 6.003485529290305,
+        "delta": 0.1525067248278198
+      }
+    },
+    "Wan2.2-A14B": {
+      "subject_consistency": {
+        "baseline": 0.9090676556030909,
+        "scdg": 0.8874203761418661,
+        "delta": -0.0216472794612248
+      },
+      "background_consistency": {
+        "baseline": 0.9534726391235987,
+        "scdg": 0.9488816062609354,
+        "delta": -0.004591032862663269
+      },
+      "temporal_flickering": {
+        "baseline": 0.8863265185306469,
+        "scdg": 0.9208919246254178,
+        "delta": 0.03456540609477088
+      },
+      "dynamic_degree": {
+        "baseline": 8.174858274228043,
+        "scdg": 6.237498298111313,
+        "delta": -1.9373599761167304
+      }
+    },
+    "LTX-2": {
+      "subject_consistency": {
+        "baseline": 0.9184640546639761,
+        "scdg": 0.9101846516132355,
+        "delta": -0.008279403050740597
+      },
+      "background_consistency": {
+        "baseline": 0.9614653289318085,
+        "scdg": 0.9613314419984818,
+        "delta": -0.0001338869333267212
+      },
+      "temporal_flickering": {
+        "baseline": 0.9657587705102438,
+        "scdg": 0.9604733906841526,
+        "delta": -0.00528537982609123
+      },
+      "dynamic_degree": {
+        "baseline": 2.3722751105514663,
+        "scdg": 3.1083897787663672,
+        "delta": 0.7361146682149009
+      }
+    }
+  },
+  "results": [
+    {
+      "model": "LTX-Video",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.7565445303916931,
+      "background_consistency": 0.9338040351867676,
+      "temporal_flickering": 0.8102837651968002,
+      "dynamic_degree": 8.331179587046305
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8348146080970764,
+      "background_consistency": 0.9177823662757874,
+      "temporal_flickering": 0.8760868012905121,
+      "dynamic_degree": 9.041218407948811
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9929884076118469,
+      "background_consistency": 0.9977704882621765,
+      "temporal_flickering": 0.9998739761358593,
+      "dynamic_degree": 4.540441993109804e-06
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8031306266784668,
+      "background_consistency": 0.9372757077217102,
+      "temporal_flickering": 0.9207756891846657,
+      "dynamic_degree": 2.8957417726516725
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.8836064338684082,
+      "background_consistency": 0.9643830060958862,
+      "temporal_flickering": 0.9451071545481682,
+      "dynamic_degree": 2.698024559020996
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8525654077529907,
+      "background_consistency": 0.9585207104682922,
+      "temporal_flickering": 0.9126604497432709,
+      "dynamic_degree": 8.477040249109269
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.8814196586608887,
+      "background_consistency": 0.9714516997337341,
+      "temporal_flickering": 0.9339468330144882,
+      "dynamic_degree": 3.2563096046447755
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8273731470108032,
+      "background_consistency": 0.9364241361618042,
+      "temporal_flickering": 0.9219851046800613,
+      "dynamic_degree": 3.9031182289123536
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.7371044158935547,
+      "background_consistency": 0.9285497665405273,
+      "temporal_flickering": 0.896742507815361,
+      "dynamic_degree": 5.361158084869385
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.6614066362380981,
+      "background_consistency": 0.8734169602394104,
+      "temporal_flickering": 0.7858593761920929,
+      "dynamic_degree": 4.505404142538707
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9778414964675903,
+      "background_consistency": 0.9906305074691772,
+      "temporal_flickering": 0.9825982134789228,
+      "dynamic_degree": 0.3198934723933538
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9846758842468262,
+      "background_consistency": 0.9854486584663391,
+      "temporal_flickering": 0.9679602608084679,
+      "dynamic_degree": 1.6696412086486816
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9306891560554504,
+      "background_consistency": 0.952694833278656,
+      "temporal_flickering": 0.9481982067227364,
+      "dynamic_degree": 1.8007905761400858
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9514642357826233,
+      "background_consistency": 0.9545009136199951,
+      "temporal_flickering": 0.9176514372229576,
+      "dynamic_degree": 9.177322912216187
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.7750838994979858,
+      "background_consistency": 0.9538724422454834,
+      "temporal_flickering": 0.9018335491418839,
+      "dynamic_degree": 0.010254436048368613
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9704068303108215,
+      "background_consistency": 0.9582338333129883,
+      "temporal_flickering": 0.9506289251148701,
+      "dynamic_degree": 4.396709521611531
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.7695693969726562,
+      "background_consistency": 0.9386080503463745,
+      "temporal_flickering": 0.9487455375492573,
+      "dynamic_degree": 4.19288862546285
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.6581724882125854,
+      "background_consistency": 0.8792089223861694,
+      "temporal_flickering": 0.774050772190094,
+      "dynamic_degree": 7.468941911061605
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8391400575637817,
+      "background_consistency": 0.9593768119812012,
+      "temporal_flickering": 0.9727837182581425,
+      "dynamic_degree": 1.611044912536939
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8058339953422546,
+      "background_consistency": 0.9390179514884949,
+      "temporal_flickering": 0.9229708015918732,
+      "dynamic_degree": 3.7356943527857465
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8581211566925049,
+      "background_consistency": 0.9468047022819519,
+      "temporal_flickering": 0.9219291657209396,
+      "dynamic_degree": 3.0538865367571515
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7558480501174927,
+      "background_consistency": 0.9188581705093384,
+      "temporal_flickering": 0.9557003565132618,
+      "dynamic_degree": 2.363541086514791
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.697792112827301,
+      "background_consistency": 0.8963268995285034,
+      "temporal_flickering": 0.7917971909046173,
+      "dynamic_degree": 11.52728500366211
+    },
+    {
+      "model": "LTX-Video",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7012048959732056,
+      "background_consistency": 0.8800336122512817,
+      "temporal_flickering": 0.7724894881248474,
+      "dynamic_degree": 8.73438762029012
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "HunyuanVideo",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9999999403953552,
+      "background_consistency": 0.9999999403953552,
+      "temporal_flickering": 1.0,
+      "dynamic_degree": 0.0
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.8222197890281677,
+      "background_consistency": 0.9079092144966125,
+      "temporal_flickering": 0.9166511595249176,
+      "dynamic_degree": 10.890302697817484
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7803040146827698,
+      "background_consistency": 0.933241069316864,
+      "temporal_flickering": 0.9536566138267517,
+      "dynamic_degree": 6.857243617375691
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9968114495277405,
+      "background_consistency": 0.997950553894043,
+      "temporal_flickering": 0.9992804827052169,
+      "dynamic_degree": 0.019196453938881555
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9902555346488953,
+      "background_consistency": 0.9961278438568115,
+      "temporal_flickering": 0.9996045521984342,
+      "dynamic_degree": 4.797378577829174e-06
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9833295941352844,
+      "background_consistency": 0.9923743605613708,
+      "temporal_flickering": 0.9994945047073998,
+      "dynamic_degree": 1.4874180487822742e-05
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9926137924194336,
+      "background_consistency": 0.9954005479812622,
+      "temporal_flickering": 0.9991310436744243,
+      "dynamic_degree": 2.5680873871891663e-08
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9421793818473816,
+      "background_consistency": 0.9914276599884033,
+      "temporal_flickering": 0.9997677454084624,
+      "dynamic_degree": 8.920351877653351e-05
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9880118370056152,
+      "background_consistency": 0.9983665943145752,
+      "temporal_flickering": 0.9995106508722529,
+      "dynamic_degree": 2.091401935710261e-05
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9121577143669128,
+      "background_consistency": 0.9661269187927246,
+      "temporal_flickering": 0.9769349172711372,
+      "dynamic_degree": 1.5938314735889434
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8754947185516357,
+      "background_consistency": 0.9221258163452148,
+      "temporal_flickering": 0.9754322990775108,
+      "dynamic_degree": 0.14726743350426355
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9816144704818726,
+      "background_consistency": 0.9959408044815063,
+      "temporal_flickering": 0.9995015586027876,
+      "dynamic_degree": 4.884036055348891e-06
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9876386523246765,
+      "background_consistency": 0.9980928301811218,
+      "temporal_flickering": 0.9997326963930391,
+      "dynamic_degree": 1.2669740378138765e-05
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9912890195846558,
+      "background_consistency": 0.9997477531433105,
+      "temporal_flickering": 0.9999346195982071,
+      "dynamic_degree": 5.89054807278444e-06
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9849675893783569,
+      "background_consistency": 0.9966765642166138,
+      "temporal_flickering": 0.9996873113850597,
+      "dynamic_degree": 3.795984851725128e-06
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9899152517318726,
+      "background_consistency": 0.9968250393867493,
+      "temporal_flickering": 0.9994725116994232,
+      "dynamic_degree": 1.4381364902268009e-05
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9744778275489807,
+      "background_consistency": 0.9974894523620605,
+      "temporal_flickering": 0.9992960660601966,
+      "dynamic_degree": 0.015236798867893716
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.6638129353523254,
+      "background_consistency": 0.916996419429779,
+      "temporal_flickering": 0.9530062042176723,
+      "dynamic_degree": 2.488864024480184
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7992615699768066,
+      "background_consistency": 0.9425658583641052,
+      "temporal_flickering": 0.9696468710899353,
+      "dynamic_degree": 1.4733135809501012
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9857468008995056,
+      "background_consistency": 0.998050332069397,
+      "temporal_flickering": 0.9995413955475669,
+      "dynamic_degree": 1.5681280031761466e-05
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9870866537094116,
+      "background_consistency": 0.999918520450592,
+      "temporal_flickering": 0.9999711687050876,
+      "dynamic_degree": 4.419880648735368e-06
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9874855279922485,
+      "background_consistency": 0.9929015636444092,
+      "temporal_flickering": 0.9994789530755952,
+      "dynamic_degree": 0.00010821999388213043
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9968950152397156,
+      "background_consistency": 0.9987800121307373,
+      "temporal_flickering": 0.9994294342468493,
+      "dynamic_degree": 6.789403996663169e-05
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8603265285491943,
+      "background_consistency": 0.9441719651222229,
+      "temporal_flickering": 0.9561291001737118,
+      "dynamic_degree": 3.913872257868449
+    },
+    {
+      "model": "CogVideoX_5B",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8834352493286133,
+      "background_consistency": 0.9531225562095642,
+      "temporal_flickering": 0.9930386957712471,
+      "dynamic_degree": 0.5871409307420739
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.8635944128036499,
+      "background_consistency": 0.9453443288803101,
+      "temporal_flickering": 0.9495125338435173,
+      "dynamic_degree": 5.514705149332682
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.874299168586731,
+      "background_consistency": 0.933085024356842,
+      "temporal_flickering": 0.8921450674533844,
+      "dynamic_degree": 5.692368237177531
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9341734051704407,
+      "background_consistency": 0.9842591881752014,
+      "temporal_flickering": 0.9704433996230364,
+      "dynamic_degree": 2.263233729203542
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8885493874549866,
+      "background_consistency": 0.9703807830810547,
+      "temporal_flickering": 0.9781902860850096,
+      "dynamic_degree": 0.41552626093228656
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9332473874092102,
+      "background_consistency": 0.9796983599662781,
+      "temporal_flickering": 0.9855130640789866,
+      "dynamic_degree": 0.9855815947055817
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9550822377204895,
+      "background_consistency": 0.982116162776947,
+      "temporal_flickering": 0.9746811185032129,
+      "dynamic_degree": 1.6044519980748495
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.8619136810302734,
+      "background_consistency": 0.959602415561676,
+      "temporal_flickering": 0.9818112887442112,
+      "dynamic_degree": 0.8318165302276611
+    },
+    {
+      "model": "Mochi",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7792673110961914,
+      "background_consistency": 0.9480544924736023,
+      "temporal_flickering": 0.9828023351728916,
+      "dynamic_degree": 0.4182423658668995
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.8258026838302612,
+      "background_consistency": 0.9398078322410583,
+      "temporal_flickering": 0.9731964971870184,
+      "dynamic_degree": 0.929386705160141
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7611269354820251,
+      "background_consistency": 0.9238116145133972,
+      "temporal_flickering": 0.9660620130598545,
+      "dynamic_degree": 0.2629431487992406
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9912967085838318,
+      "background_consistency": 0.994705080986023,
+      "temporal_flickering": 0.9950777501799166,
+      "dynamic_degree": 0.2718382676442464
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9513760209083557,
+      "background_consistency": 0.9853271842002869,
+      "temporal_flickering": 0.9938673772849143,
+      "dynamic_degree": 0.3677510807911555
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9550442099571228,
+      "background_consistency": 0.9834062457084656,
+      "temporal_flickering": 0.9848269782960415,
+      "dynamic_degree": 0.7555461297432582
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9889200925827026,
+      "background_consistency": 0.9841328263282776,
+      "temporal_flickering": 0.9877914199605584,
+      "dynamic_degree": 0.7580283164978028
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9793541431427002,
+      "background_consistency": 0.9884917736053467,
+      "temporal_flickering": 0.9917117357254028,
+      "dynamic_degree": 0.5763114839792252
+    },
+    {
+      "model": "Mochi",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9603540897369385,
+      "background_consistency": 0.9821891188621521,
+      "temporal_flickering": 0.9896236527711153,
+      "dynamic_degree": 0.5727536976337433
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8792452812194824,
+      "background_consistency": 0.9423262476921082,
+      "temporal_flickering": 0.9389803893864155,
+      "dynamic_degree": 6.215124813715617
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.774168074131012,
+      "background_consistency": 0.918220043182373,
+      "temporal_flickering": 0.9407341219484806,
+      "dynamic_degree": 1.0371838847796122
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8615075945854187,
+      "background_consistency": 0.9571278095245361,
+      "temporal_flickering": 0.9840222951024771,
+      "dynamic_degree": 1.2134958465894063
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8627924919128418,
+      "background_consistency": 0.9503714442253113,
+      "temporal_flickering": 0.9647426158189774,
+      "dynamic_degree": 2.5893154382705688
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9765358567237854,
+      "background_consistency": 0.9917296171188354,
+      "temporal_flickering": 0.9899972034618258,
+      "dynamic_degree": 0.47860014537970225
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9258167743682861,
+      "background_consistency": 0.9795469045639038,
+      "temporal_flickering": 0.9834773894399405,
+      "dynamic_degree": 0.3942248071233431
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9104050397872925,
+      "background_consistency": 0.9426348805427551,
+      "temporal_flickering": 0.9720381237566471,
+      "dynamic_degree": 1.558894900480906
+    },
+    {
+      "model": "Mochi",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9339102506637573,
+      "background_consistency": 0.9791475534439087,
+      "temporal_flickering": 0.9874390922486782,
+      "dynamic_degree": 0.7636711160341899
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.828376829624176,
+      "background_consistency": 0.9335387945175171,
+      "temporal_flickering": 0.9069730192422867,
+      "dynamic_degree": 6.5387214660644535
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8920579552650452,
+      "background_consistency": 0.9482790231704712,
+      "temporal_flickering": 0.928842268884182,
+      "dynamic_degree": 7.621454461415609
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.8770983815193176,
+      "background_consistency": 0.9463160037994385,
+      "temporal_flickering": 0.9502999559044838,
+      "dynamic_degree": 3.3619659900665284
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8183988332748413,
+      "background_consistency": 0.958673894405365,
+      "temporal_flickering": 0.9636070616543293,
+      "dynamic_degree": 3.065786075592041
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9476925134658813,
+      "background_consistency": 0.9670844078063965,
+      "temporal_flickering": 0.9299988448619843,
+      "dynamic_degree": 3.283256865044435
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9670577049255371,
+      "background_consistency": 0.9793918132781982,
+      "temporal_flickering": 0.9725123383104801,
+      "dynamic_degree": 1.8746264298756918
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.8642866611480713,
+      "background_consistency": 0.9314138293266296,
+      "temporal_flickering": 0.9226911514997482,
+      "dynamic_degree": 5.515617068608602
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8265184164047241,
+      "background_consistency": 0.9257894158363342,
+      "temporal_flickering": 0.9260120615363121,
+      "dynamic_degree": 3.1415196816126505
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9206527471542358,
+      "background_consistency": 0.9518856406211853,
+      "temporal_flickering": 0.9293446913361549,
+      "dynamic_degree": 6.900551223754883
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7803100943565369,
+      "background_consistency": 0.9097223281860352,
+      "temporal_flickering": 0.94419189915061,
+      "dynamic_degree": 3.0645752906799317
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9678617119789124,
+      "background_consistency": 0.9829826951026917,
+      "temporal_flickering": 0.9560253471136093,
+      "dynamic_degree": 2.6775993506113687
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9238457679748535,
+      "background_consistency": 0.9758912920951843,
+      "temporal_flickering": 0.9578215703368187,
+      "dynamic_degree": 3.6336982170740764
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9573184251785278,
+      "background_consistency": 0.9670334458351135,
+      "temporal_flickering": 0.9551163204014301,
+      "dynamic_degree": 3.2284870704015094
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9022530317306519,
+      "background_consistency": 0.9508845210075378,
+      "temporal_flickering": 0.9431978799402714,
+      "dynamic_degree": 4.123824342091878
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.8692371845245361,
+      "background_consistency": 0.9483687281608582,
+      "temporal_flickering": 0.9472312517464161,
+      "dynamic_degree": 3.031569719314575
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9417245984077454,
+      "background_consistency": 0.9736456274986267,
+      "temporal_flickering": 0.9674180969595909,
+      "dynamic_degree": 2.4332687497138976
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.7952156662940979,
+      "background_consistency": 0.9054765701293945,
+      "temporal_flickering": 0.9085756540298462,
+      "dynamic_degree": 5.854457632700602
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7357304096221924,
+      "background_consistency": 0.9062104821205139,
+      "temporal_flickering": 0.9332469254732132,
+      "dynamic_degree": 5.932526508967082
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8217617273330688,
+      "background_consistency": 0.9169332385063171,
+      "temporal_flickering": 0.9228899329900742,
+      "dynamic_degree": 5.824970976511637
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8237558007240295,
+      "background_consistency": 0.9244765639305115,
+      "temporal_flickering": 0.9390156753361225,
+      "dynamic_degree": 4.316222683588664
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8549703359603882,
+      "background_consistency": 0.9347140192985535,
+      "temporal_flickering": 0.9247456341981888,
+      "dynamic_degree": 5.506451654434204
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8355163335800171,
+      "background_consistency": 0.958314061164856,
+      "temporal_flickering": 0.9353215247392654,
+      "dynamic_degree": 6.130655352274577
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8955711126327515,
+      "background_consistency": 0.9222078323364258,
+      "temporal_flickering": 0.922573134303093,
+      "dynamic_degree": 5.460425631205241
+    },
+    {
+      "model": "Wan2.1-1.3B",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7715478539466858,
+      "background_consistency": 0.8976101279258728,
+      "temporal_flickering": 0.9114201292395592,
+      "dynamic_degree": 9.453056653340658
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.8503655791282654,
+      "background_consistency": 0.9146427512168884,
+      "temporal_flickering": 0.8396955281496048,
+      "dynamic_degree": 13.11768159866333
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7027118802070618,
+      "background_consistency": 0.8384501934051514,
+      "temporal_flickering": 0.8101999312639236,
+      "dynamic_degree": 11.40538511276245
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9719908833503723,
+      "background_consistency": 0.9741269946098328,
+      "temporal_flickering": 0.9683417603373528,
+      "dynamic_degree": 2.0097394744555155
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8937311172485352,
+      "background_consistency": 0.9532212018966675,
+      "temporal_flickering": 0.9779183249920607,
+      "dynamic_degree": 1.3338009377320608
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.922968327999115,
+      "background_consistency": 0.9682276844978333,
+      "temporal_flickering": 0.9023109152913094,
+      "dynamic_degree": 5.844613409042358
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9006674289703369,
+      "background_consistency": 0.9681814312934875,
+      "temporal_flickering": 0.9445456601679325,
+      "dynamic_degree": 2.56014661192894
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.8895269632339478,
+      "background_consistency": 0.9471349716186523,
+      "temporal_flickering": 0.9268786981701851,
+      "dynamic_degree": 5.433097378412882
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8612480163574219,
+      "background_consistency": 0.9458538293838501,
+      "temporal_flickering": 0.9418010152876377,
+      "dynamic_degree": 5.289262549082438
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.7898076176643372,
+      "background_consistency": 0.9255728125572205,
+      "temporal_flickering": 0.9143375903367996,
+      "dynamic_degree": 6.1568084239959715
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8388791084289551,
+      "background_consistency": 0.9359075427055359,
+      "temporal_flickering": 0.8713743537664413,
+      "dynamic_degree": 5.99691735903422
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9772868156433105,
+      "background_consistency": 0.986432671546936,
+      "temporal_flickering": 0.9578314460813999,
+      "dynamic_degree": 2.933155862490336
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8812724351882935,
+      "background_consistency": 0.9557307958602905,
+      "temporal_flickering": 0.9517949633300304,
+      "dynamic_degree": 3.9648433963457745
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9337798357009888,
+      "background_consistency": 0.9604299664497375,
+      "temporal_flickering": 0.9365021288394928,
+      "dynamic_degree": 3.4519202291965483
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9263077974319458,
+      "background_consistency": 0.9546526670455933,
+      "temporal_flickering": 0.8901097774505615,
+      "dynamic_degree": 11.340976476669312
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9526326656341553,
+      "background_consistency": 0.9710384607315063,
+      "temporal_flickering": 0.9675254374742508,
+      "dynamic_degree": 2.021492099761963
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9688495993614197,
+      "background_consistency": 0.9814074635505676,
+      "temporal_flickering": 0.9786203466355801,
+      "dynamic_degree": 1.4629114786783854
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.7150328755378723,
+      "background_consistency": 0.9233824014663696,
+      "temporal_flickering": 0.8518463224172592,
+      "dynamic_degree": 7.16627934773763
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.6898976564407349,
+      "background_consistency": 0.8805686831474304,
+      "temporal_flickering": 0.8074836134910583,
+      "dynamic_degree": 7.300020345052084
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9101290702819824,
+      "background_consistency": 0.9473128318786621,
+      "temporal_flickering": 0.8969423249363899,
+      "dynamic_degree": 9.48875716527303
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.779313325881958,
+      "background_consistency": 0.9274939298629761,
+      "temporal_flickering": 0.8643945157527924,
+      "dynamic_degree": 9.38031804561615
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8707850575447083,
+      "background_consistency": 0.958130419254303,
+      "temporal_flickering": 0.9148104265332222,
+      "dynamic_degree": 3.4827470461527508
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9112837910652161,
+      "background_consistency": 0.963621199131012,
+      "temporal_flickering": 0.9552882462739944,
+      "dynamic_degree": 3.0598899443944294
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8593193888664246,
+      "background_consistency": 0.8998788595199585,
+      "temporal_flickering": 0.828573927283287,
+      "dynamic_degree": 9.105453618367513
+    },
+    {
+      "model": "Wan2.2-TI2V-5B",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7782957553863525,
+      "background_consistency": 0.8104416131973267,
+      "temporal_flickering": 0.7649625986814499,
+      "dynamic_degree": 8.94735409418742
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.7928987741470337,
+      "background_consistency": 0.9051685929298401,
+      "temporal_flickering": 0.7688019573688507,
+      "dynamic_degree": 13.606868743896484
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8321489095687866,
+      "background_consistency": 0.9157881140708923,
+      "temporal_flickering": 0.7701545357704163,
+      "dynamic_degree": 12.883872858683269
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9157917499542236,
+      "background_consistency": 0.9657237529754639,
+      "temporal_flickering": 0.9036263525485992,
+      "dynamic_degree": 5.745690480868022
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.881600558757782,
+      "background_consistency": 0.9483938217163086,
+      "temporal_flickering": 0.9415337666869164,
+      "dynamic_degree": 3.136111529668172
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9337182641029358,
+      "background_consistency": 0.9518423080444336,
+      "temporal_flickering": 0.940301176160574,
+      "dynamic_degree": 4.0747464080651605
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9461510181427002,
+      "background_consistency": 0.9834899306297302,
+      "temporal_flickering": 0.8915228620171547,
+      "dynamic_degree": 8.297788723309834
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9051925539970398,
+      "background_consistency": 0.9545354247093201,
+      "temporal_flickering": 0.9454076290130615,
+      "dynamic_degree": 4.785346734523773
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.7756000757217407,
+      "background_consistency": 0.9271949529647827,
+      "temporal_flickering": 0.9431412741541862,
+      "dynamic_degree": 4.24383590221405
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.897061824798584,
+      "background_consistency": 0.9398183822631836,
+      "temporal_flickering": 0.8665747344493866,
+      "dynamic_degree": 9.328544187545777
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8973919153213501,
+      "background_consistency": 0.9240451455116272,
+      "temporal_flickering": 0.946072407066822,
+      "dynamic_degree": 6.741582854588827
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9605631232261658,
+      "background_consistency": 0.9699142575263977,
+      "temporal_flickering": 0.8897088393568993,
+      "dynamic_degree": 10.67988912264506
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.94830721616745,
+      "background_consistency": 0.975995659828186,
+      "temporal_flickering": 0.9260954558849335,
+      "dynamic_degree": 7.788631025950114
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9391187429428101,
+      "background_consistency": 0.9728988409042358,
+      "temporal_flickering": 0.8380250930786133,
+      "dynamic_degree": 8.794698397318522
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8911305665969849,
+      "background_consistency": 0.9505277276039124,
+      "temporal_flickering": 0.9421849809587002,
+      "dynamic_degree": 6.518205515543619
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9800386428833008,
+      "background_consistency": 0.9762654304504395,
+      "temporal_flickering": 0.9785359390079975,
+      "dynamic_degree": 0.9272775212923686
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9311250448226929,
+      "background_consistency": 0.965198814868927,
+      "temporal_flickering": 0.9970267417374998,
+      "dynamic_degree": 0.03728444762333917
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8061895966529846,
+      "background_consistency": 0.9361746311187744,
+      "temporal_flickering": 0.8967037424445152,
+      "dynamic_degree": 6.4129207015037535
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.727284848690033,
+      "background_consistency": 0.8799319267272949,
+      "temporal_flickering": 0.8517749607563019,
+      "dynamic_degree": 12.294512367248535
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8674601912498474,
+      "background_consistency": 0.9551313519477844,
+      "temporal_flickering": 0.8197876811027527,
+      "dynamic_degree": 14.011970233917236
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9715080261230469,
+      "background_consistency": 0.9696727991104126,
+      "temporal_flickering": 0.9496947601437569,
+      "dynamic_degree": 3.4860281070073444
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.950569212436676,
+      "background_consistency": 0.961849570274353,
+      "temporal_flickering": 0.9120638072490692,
+      "dynamic_degree": 4.94696192741394
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8944633603096008,
+      "background_consistency": 0.9642266631126404,
+      "temporal_flickering": 0.9145184382796288,
+      "dynamic_degree": 8.277421696980793
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9602091908454895,
+      "background_consistency": 0.9523491263389587,
+      "temporal_flickering": 0.8763812705874443,
+      "dynamic_degree": 14.78338483174642
+    },
+    {
+      "model": "Wan2.2-A14B",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9523329734802246,
+      "background_consistency": 0.9821137189865112,
+      "temporal_flickering": 0.9769829120486975,
+      "dynamic_degree": 1.1447045485178629
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.904949426651001,
+      "background_consistency": 0.9512839317321777,
+      "temporal_flickering": 0.9612627662718296,
+      "dynamic_degree": 4.092394081751506
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A01",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8442901968955994,
+      "background_consistency": 0.9025518298149109,
+      "temporal_flickering": 0.8832541331648827,
+      "dynamic_degree": 10.191019852956137
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.7600359320640564,
+      "background_consistency": 0.8724756240844727,
+      "temporal_flickering": 0.8875644207000732,
+      "dynamic_degree": 4.597606944168607
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A02",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9139991998672485,
+      "background_consistency": 0.9770144820213318,
+      "temporal_flickering": 0.9732025284320116,
+      "dynamic_degree": 2.464018201828003
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9962587356567383,
+      "background_consistency": 0.99691241979599,
+      "temporal_flickering": 0.9954597991891205,
+      "dynamic_degree": 0.27350507775942484
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A03",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9460931420326233,
+      "background_consistency": 0.9754115343093872,
+      "temporal_flickering": 0.9663148187100887,
+      "dynamic_degree": 2.321801149845123
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "baseline",
+      "subject_consistency": 0.9119593501091003,
+      "background_consistency": 0.965275764465332,
+      "temporal_flickering": 0.9436499886214733,
+      "dynamic_degree": 4.187006052335104
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "A04",
+      "tier": "A",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9290583729743958,
+      "background_consistency": 0.9674232006072998,
+      "temporal_flickering": 0.9789327010512352,
+      "dynamic_degree": 1.2897395888964336
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.946698009967804,
+      "background_consistency": 0.966679573059082,
+      "temporal_flickering": 0.9700325205922127,
+      "dynamic_degree": 3.639459570248922
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B01",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.6869049072265625,
+      "background_consistency": 0.8926413059234619,
+      "temporal_flickering": 0.9241356402635574,
+      "dynamic_degree": 1.865509816010793
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9844343066215515,
+      "background_consistency": 0.9936091899871826,
+      "temporal_flickering": 0.9952574539929628,
+      "dynamic_degree": 0.22590475132067997
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B02",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9851770401000977,
+      "background_consistency": 0.9892134666442871,
+      "temporal_flickering": 0.9731449391692877,
+      "dynamic_degree": 1.8291009624799093
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9952211380004883,
+      "background_consistency": 0.9863535165786743,
+      "temporal_flickering": 0.9726824052631855,
+      "dynamic_degree": 2.294823932647705
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B03",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9731191396713257,
+      "background_consistency": 0.9781050682067871,
+      "temporal_flickering": 0.9807458911091089,
+      "dynamic_degree": 1.6694455424944559
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "baseline",
+      "subject_consistency": 0.9835153818130493,
+      "background_consistency": 0.9821085333824158,
+      "temporal_flickering": 0.9770473055541515,
+      "dynamic_degree": 2.047213008006414
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "B04",
+      "tier": "B",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.959317684173584,
+      "background_consistency": 0.9827799797058105,
+      "temporal_flickering": 0.9690577983856201,
+      "dynamic_degree": 1.9507522841294607
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8786945939064026,
+      "background_consistency": 0.9614714980125427,
+      "temporal_flickering": 0.9872130006551743,
+      "dynamic_degree": 1.276208504041036
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C01",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.8942225575447083,
+      "background_consistency": 0.9539860486984253,
+      "temporal_flickering": 0.9469994939863682,
+      "dynamic_degree": 6.695762848854065
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.9016914367675781,
+      "background_consistency": 0.9754365682601929,
+      "temporal_flickering": 0.9885534001514316,
+      "dynamic_degree": 1.1306890507539114
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C02",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9141345024108887,
+      "background_consistency": 0.9679706692695618,
+      "temporal_flickering": 0.9817633647471666,
+      "dynamic_degree": 1.53414839108785
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.8571780920028687,
+      "background_consistency": 0.9478649497032166,
+      "temporal_flickering": 0.936285950243473,
+      "dynamic_degree": 2.8110535939534507
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C03",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9597604274749756,
+      "background_consistency": 0.9902838468551636,
+      "temporal_flickering": 0.9855342963710427,
+      "dynamic_degree": 2.6689619263013205
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "baseline",
+      "subject_consistency": 0.900932252407074,
+      "background_consistency": 0.9381123781204224,
+      "temporal_flickering": 0.9740962348878384,
+      "dynamic_degree": 1.891436759630839
+    },
+    {
+      "model": "LTX-2",
+      "case_id": "C05",
+      "tier": "C",
+      "variant": "scdg_enriched",
+      "subject_consistency": 0.9161386489868164,
+      "background_consistency": 0.958595871925354,
+      "temporal_flickering": 0.9625950828194618,
+      "dynamic_degree": 2.820416780312856
+    }
+  ]
+}
